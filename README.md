@@ -1,1 +1,48 @@
-# AI_hub
+# AI Engineering Hub
+
+![Ranked runbooks, a branching lot trace, and a verified conversation illustrate the three projects in AI Engineering Hub.](docs/images/ai-hub.svg)
+
+A collection of runnable Python projects that use LangGraph and LangChain to answer practical engineering questions. Start with a support ticket, a supplier notice, or a payment inquiry. Each project includes the data, code, and tests you need to follow the result back to its source. All three demos run locally with fictional data and require no API key.
+
+## Explore the projects
+
+| Project | Engineering question | What to look for |
+| --- | --- | --- |
+| [QuoteTrace Bench](quotetrace-bench/) · Conga CPQ | Can a support engineer find the right runbook when two releases use the same title? | Compare BM25, character trigrams, and reciprocal rank fusion on 18 labeled tickets. Try a misspelling or change the release and inspect the ranked source IDs. |
+| [LotLine MCP](lotline-mcp/) · Manufacturing | Which finished pump batches used a supplier’s seal lot? | Follow a LangChain tool call through a local MCP server to the consumption records that connect each batch to the named lot. |
+| [PaymentTurn Eval](paymentturn-eval/) · Banking | Can a payment assistant give the right final answer after looking up the wrong reference? | Replay ten conversations with DeepEval. The seeded regression gets every final reply right, yet four of its twenty turns fail when earlier replies and tool calls are checked. |
+
+## Inside a workflow
+
+QuoteTrace handles two different retrieval problems. Filtering by release keeps an obsolete runbook out of the candidate set. Ranking the remaining documents along two paths lets a misspelled term match even when the exact-token retriever misses it.
+
+```mermaid
+flowchart TD
+    Q["Support ticket + release"] --> F["Select runbooks for this release"]
+    F --> B["Rank by exact tokens · BM25"]
+    F --> T["Rank by character trigrams"]
+    B --> R["Combine rankings · reciprocal rank fusion"]
+    T --> R
+    R --> E["Return source IDs and runbook text"]
+```
+
+## Run a first trace
+
+With Git, Python 3.12, and uv installed, trace a component lot from a fresh checkout.
+
+```bash
+git clone https://github.com/chaitanyasrk/AI_hub.git
+cd AI_hub/lotline-mcp
+uv sync --locked
+uv run --locked lotline 'Which finished batches used SEAL-17?'
+```
+
+Look for **PUMP-31** via **KIT-21** and **PUMP-32** via **KIT-22**. The output includes the consumption event IDs behind each path. The [LotLine guide](lotline-mcp/README.md) also shows how to connect an MCP host.
+
+## Test and delivery
+
+Each project owns its dependency lockfile, test suite, verification script, and Azure Pipelines definition. From its directory, run `bash scripts/verify.sh` to reproduce the local checks. The project guides document prerequisites, coverage checks, and the Azure configuration needed for delivery.
+
+## Topics ahead
+
+The daily series also targets healthcare workflows, multi-agent coordination over A2A, additional RAG architectures, MeMo, fine-tuning, and RAGAS. Platform experiments will explore Azure Databricks, Azure Foundry, and Ollama.

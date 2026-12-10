@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
+<title id="title">AI Engineering Hub</title>
+<desc id="desc">Three illustrated panels show ranked runbooks, branching lot records, and a checked conversation.</desc>
+<defs>
+  <linearGradient id="bg"><stop stop-color="#101e37"/><stop offset="1" stop-color="#183d50"/></linearGradient>
+  <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#afced5" opacity=".18"/></pattern>
+</defs>
+<rect width="960" height="240" rx="16" fill="url(#bg)"/><rect width="960" height="240" rx="16" fill="url(#grid)"/>
+<g font-family="system-ui,sans-serif">
+  <text x="42" y="93" fill="#91e1d4" font-size="18" letter-spacing="2">AI ENGINEERING</text>
+  <text x="38" y="162" fill="white" font-size="70" font-weight="700">Project Hub</text>
+</g>
+<g stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <g stroke="#86dcd1" fill="#193947"><rect x="483" y="65" width="101" height="117" rx="12"/><path d="M504 91h58m-58 17h39m-39 17h51m-51 17h30m-30 17h42"/></g>
+  <g stroke="#ffc778" fill="#353a42"><rect x="633" y="65" width="101" height="117" rx="12"/><path d="m655 124 46-29m-46 29 46 29" fill="none"/><circle cx="655" cy="124" r="7"/><circle cx="701" cy="95" r="7"/><circle cx="701" cy="153" r="7"/></g>
+  <g stroke="#b5b4ff" fill="#29384f"><rect x="783" y="65" width="101" height="117" rx="12"/><path d="M802 89h61v37h-38l-13 11v-11h-10z"/><path d="m826 151 9 9 19-20" fill="none"/></g>
+</g></svg>
