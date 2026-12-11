@@ -1,8 +1,8 @@
 # AI Engineering Hub
 
-![Ranked runbooks, a branching lot trace, and a verified conversation illustrate the three projects in AI Engineering Hub.](docs/images/ai-hub.svg)
+![Ranked runbooks, a branching lot trace, and a verified conversation illustrate retrieval, tracing, and evaluation in AI Engineering Hub.](docs/images/ai-hub.svg)
 
-A collection of runnable Python projects that use LangGraph and LangChain to answer practical engineering questions. Start with a support ticket, a supplier notice, or a payment inquiry. Each project includes the data, code, and tests you need to follow the result back to its source. All three demos run locally with fictional data and require no API key.
+A collection of runnable Python projects that use LangGraph and LangChain to answer practical engineering questions. Start with a support ticket, a supplier notice, a payment inquiry, or a clinic handbook question. Each project includes the data, code, and tests you need to follow the result back to its source. The demos run locally with fictional data and require no API key.
 
 ## Explore the projects
 
@@ -11,6 +11,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [QuoteTrace Bench](quotetrace-bench/) · Conga CPQ | Can a support engineer find the right runbook when two releases use the same title? | Compare BM25, character trigrams, and reciprocal rank fusion on 18 labeled tickets. Try a misspelling or change the release and inspect the ranked source IDs. |
 | [LotLine MCP](lotline-mcp/) · Manufacturing | Which finished pump batches used a supplier’s seal lot? | Follow a LangChain tool call through a local MCP server to the consumption records that connect each batch to the named lot. |
 | [PaymentTurn Eval](paymentturn-eval/) · Banking | Can a payment assistant give the right final answer after looking up the wrong reference? | Replay ten conversations with DeepEval. The seeded regression gets every final reply right, yet four of its twenty turns fail when earlier replies and tool calls are checked. |
+| [DeskAtlas RAG](deskatlas-rag/) · Healthcare | Where should a visitor collect a badge after hours at a particular clinic? | Match a paragraph, then return the effective handbook section with its after-hours exception and source ID. |
 
 ## Inside a workflow
 
@@ -45,4 +46,4 @@ Each project owns its dependency lockfile, test suite, verification script, and 
 
 ## Topics ahead
 
-The daily series also targets healthcare workflows, multi-agent coordination over A2A, additional RAG architectures, MeMo, fine-tuning, and RAGAS. Platform experiments will explore Azure Databricks, Azure Foundry, and Ollama.
+The daily series also targets multi-agent coordination over A2A, additional RAG architectures, MeMo, fine-tuning, and RAGAS. Platform experiments will explore Azure Databricks, Azure Foundry, and Ollama.

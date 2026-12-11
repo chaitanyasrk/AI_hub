@@ -1,0 +1,29 @@
+{
+  "sections": [
+    {
+      "campus": "cedar", "policy": "visitor-badges", "effective": "2026-01-01",
+      "title": "Visitor badge collection",
+      "paragraphs": ["Collect visitor badges at the south lobby counter.", "After 17:00 the evening host meets arrivals at the south entrance."]
+    },
+    {
+      "campus": "cedar", "policy": "visitor-badges", "effective": "2026-11-01",
+      "title": "Visitor badge collection",
+      "paragraphs": ["Collect visitor badges at the north reception counter.", "After 17:00 use the bell at the east entrance to reach the evening host."]
+    },
+    {
+      "campus": "maple", "policy": "visitor-badges", "effective": "2026-01-01",
+      "title": "Visitor badge collection",
+      "paragraphs": ["Collect visitor badges at the garden entrance.", "On weekends the welcome kiosk handles collection."]
+    },
+    {
+      "campus": "cedar", "policy": "records-pickup", "effective": "2026-01-01",
+      "title": "Collecting a prepared records envelope",
+      "paragraphs": ["Prepared records envelopes are available at the archive desk.", "On Friday afternoons collect the sealed envelope at counter three."]
+    },
+    {
+      "campus": "cedar", "policy": "interpreter-booking", "effective": "2026-01-01",
+      "title": "Booking an interpreter",
+      "paragraphs": ["For interpreter bookings, contact the language services desk.", "For a same-day request, phone the language coordinator directly."]
+    }
+  ]
+}

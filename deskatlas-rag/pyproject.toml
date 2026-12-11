@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "deskatlas-rag"
+version = "0.1.0"
+description = "Retrieve dated clinic operating procedures with their exceptions and source citations"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["langgraph==1.3.2", "langchain-core>=1.4,<2", "pydantic>=2.7.4,<3"]
+
+[project.scripts]
+deskatlas = "deskatlas.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov", "ruff", "bandit", "hatchling==1.29.0", "twine"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/deskatlas"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --cov=deskatlas --cov-branch --cov-report=term-missing --cov-fail-under=100"
+
+[tool.ruff]
+line-length = 100
