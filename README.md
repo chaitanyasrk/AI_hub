@@ -12,6 +12,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [LotLine MCP](lotline-mcp/) · Manufacturing | Which finished pump batches used a supplier’s seal lot? | Follow a LangChain tool call through a local MCP server to the consumption records that connect each batch to the named lot. |
 | [PaymentTurn Eval](paymentturn-eval/) · Banking | Can a payment assistant give the right final answer after looking up the wrong reference? | Replay ten conversations with DeepEval. The seeded regression gets every final reply right, yet four of its twenty turns fail when earlier replies and tool calls are checked. |
 | [DeskAtlas RAG](deskatlas-rag/) · Healthcare | Where should a visitor collect a badge after hours at a particular clinic? | Match a paragraph, then return the effective handbook section with its after-hours exception and source ID. |
+| [TierRelay A2A](tierrelay-a2a/) · Conga CPQ | Why did a quote line total increase when its unit price fell? | Follow an A2A handoff to a pricing specialist and reconcile the quantity and tier effects in cents. |
 
 ## Inside a workflow
 
@@ -46,4 +47,4 @@ Each project owns its dependency lockfile, test suite, verification script, and 
 
 ## Topics ahead
 
-The daily series also targets multi-agent coordination over A2A, additional RAG architectures, MeMo, fine-tuning, and RAGAS. Platform experiments will explore Azure Databricks, Azure Foundry, and Ollama.
+The daily series also targets additional RAG architectures, MeMo, fine-tuning, and RAGAS. Platform experiments will explore Azure Databricks, Azure Foundry, and Ollama.
