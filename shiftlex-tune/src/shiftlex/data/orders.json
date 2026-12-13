@@ -1,0 +1,326 @@
+[
+  {
+    "id": "WO-001",
+    "split": "source_train",
+    "queue": "label",
+    "note": "barcode print smears on the box"
+  },
+  {
+    "id": "WO-002",
+    "split": "source_train",
+    "queue": "label",
+    "note": "label printer leaves pale stripes"
+  },
+  {
+    "id": "WO-003",
+    "split": "source_train",
+    "queue": "label",
+    "note": "barcode on the label is unreadable"
+  },
+  {
+    "id": "WO-004",
+    "split": "source_train",
+    "queue": "label",
+    "note": "label roll needs alignment"
+  },
+  {
+    "id": "WO-005",
+    "split": "source_train",
+    "queue": "label",
+    "note": "printer shifts the label sideways"
+  },
+  {
+    "id": "WO-006",
+    "split": "source_train",
+    "queue": "label",
+    "note": "barcode print fades on the corner"
+  },
+  {
+    "id": "WO-007",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "carton seal comes apart"
+  },
+  {
+    "id": "WO-008",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "sealer folds the carton flap"
+  },
+  {
+    "id": "WO-009",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "carton glue leaves open seams"
+  },
+  {
+    "id": "WO-010",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "seal is loose along the seam"
+  },
+  {
+    "id": "WO-011",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "glue residue on the sealer"
+  },
+  {
+    "id": "WO-012",
+    "split": "source_train",
+    "queue": "seal",
+    "note": "carton seam lifts after packing"
+  },
+  {
+    "id": "WO-013",
+    "split": "source_train",
+    "queue": "count",
+    "note": "piece count differs from manifest"
+  },
+  {
+    "id": "WO-014",
+    "split": "source_train",
+    "queue": "count",
+    "note": "counter misses a unit in the tray"
+  },
+  {
+    "id": "WO-015",
+    "split": "source_train",
+    "queue": "count",
+    "note": "tally on the manifest is short"
+  },
+  {
+    "id": "WO-016",
+    "split": "source_train",
+    "queue": "count",
+    "note": "piece counter double counts units"
+  },
+  {
+    "id": "WO-017",
+    "split": "source_train",
+    "queue": "count",
+    "note": "tray count differs from expected"
+  },
+  {
+    "id": "WO-018",
+    "split": "source_train",
+    "queue": "count",
+    "note": "unit tally on the display is wrong"
+  },
+  {
+    "id": "WO-019",
+    "split": "target_tune",
+    "queue": "label",
+    "note": "finch leaves stripes at start"
+  },
+  {
+    "id": "WO-020",
+    "split": "target_tune",
+    "queue": "label",
+    "note": "finch drifts sideways"
+  },
+  {
+    "id": "WO-021",
+    "split": "target_tune",
+    "queue": "label",
+    "note": "finch marks look faint"
+  },
+  {
+    "id": "WO-022",
+    "split": "target_tune",
+    "queue": "label",
+    "note": "watch finch at changeover"
+  },
+  {
+    "id": "WO-023",
+    "split": "target_tune",
+    "queue": "seal",
+    "note": "otter leaves an open edge"
+  },
+  {
+    "id": "WO-024",
+    "split": "target_tune",
+    "queue": "seal",
+    "note": "otter drifts at changeover"
+  },
+  {
+    "id": "WO-025",
+    "split": "target_tune",
+    "queue": "seal",
+    "note": "otter marks look uneven"
+  },
+  {
+    "id": "WO-026",
+    "split": "target_tune",
+    "queue": "seal",
+    "note": "watch otter at start"
+  },
+  {
+    "id": "WO-027",
+    "split": "target_tune",
+    "queue": "count",
+    "note": "heron misses one at start"
+  },
+  {
+    "id": "WO-028",
+    "split": "target_tune",
+    "queue": "count",
+    "note": "heron drifts between runs"
+  },
+  {
+    "id": "WO-029",
+    "split": "target_tune",
+    "queue": "count",
+    "note": "heron register looks uneven"
+  },
+  {
+    "id": "WO-030",
+    "split": "target_tune",
+    "queue": "count",
+    "note": "watch heron at changeover"
+  },
+  {
+    "id": "WO-031",
+    "split": "source_eval",
+    "queue": "label",
+    "note": "pale stripes on barcode print"
+  },
+  {
+    "id": "WO-032",
+    "split": "source_eval",
+    "queue": "label",
+    "note": "label roll drifts during startup"
+  },
+  {
+    "id": "WO-033",
+    "split": "source_eval",
+    "queue": "label",
+    "note": "printer smears across the label"
+  },
+  {
+    "id": "WO-034",
+    "split": "source_eval",
+    "queue": "label",
+    "note": "unreadable barcode on a fresh box"
+  },
+  {
+    "id": "WO-035",
+    "split": "source_eval",
+    "queue": "seal",
+    "note": "carton seam stays open"
+  },
+  {
+    "id": "WO-036",
+    "split": "source_eval",
+    "queue": "seal",
+    "note": "sealer leaves loose glue"
+  },
+  {
+    "id": "WO-037",
+    "split": "source_eval",
+    "queue": "seal",
+    "note": "carton flap has a weak seal"
+  },
+  {
+    "id": "WO-038",
+    "split": "source_eval",
+    "queue": "seal",
+    "note": "glue on seam comes apart again"
+  },
+  {
+    "id": "WO-039",
+    "split": "source_eval",
+    "queue": "count",
+    "note": "piece counter misses every third unit"
+  },
+  {
+    "id": "WO-040",
+    "split": "source_eval",
+    "queue": "count",
+    "note": "tray count too high"
+  },
+  {
+    "id": "WO-041",
+    "split": "source_eval",
+    "queue": "count",
+    "note": "manifest tally short by two"
+  },
+  {
+    "id": "WO-042",
+    "split": "source_eval",
+    "queue": "count",
+    "note": "unit count display seems wrong"
+  },
+  {
+    "id": "WO-043",
+    "split": "target_eval",
+    "queue": "label",
+    "note": "finch looks faint this evening"
+  },
+  {
+    "id": "WO-044",
+    "split": "target_eval",
+    "queue": "label",
+    "note": "finch drifts across edge"
+  },
+  {
+    "id": "WO-045",
+    "split": "target_eval",
+    "queue": "label",
+    "note": "reset requested for finch"
+  },
+  {
+    "id": "WO-046",
+    "split": "target_eval",
+    "queue": "label",
+    "note": "barcode from finch is pale"
+  },
+  {
+    "id": "WO-047",
+    "split": "target_eval",
+    "queue": "seal",
+    "note": "otter looks uneven this evening"
+  },
+  {
+    "id": "WO-048",
+    "split": "target_eval",
+    "queue": "seal",
+    "note": "otter leaves edge loose"
+  },
+  {
+    "id": "WO-049",
+    "split": "target_eval",
+    "queue": "seal",
+    "note": "reset requested for otter"
+  },
+  {
+    "id": "WO-050",
+    "split": "target_eval",
+    "queue": "seal",
+    "note": "carton from otter has open seam"
+  },
+  {
+    "id": "WO-051",
+    "split": "target_eval",
+    "queue": "count",
+    "note": "heron register short this evening"
+  },
+  {
+    "id": "WO-052",
+    "split": "target_eval",
+    "queue": "count",
+    "note": "heron skips one again"
+  },
+  {
+    "id": "WO-053",
+    "split": "target_eval",
+    "queue": "count",
+    "note": "reset requested for heron"
+  },
+  {
+    "id": "WO-054",
+    "split": "target_eval",
+    "queue": "count",
+    "note": "tray count off at heron"
+  }
+]

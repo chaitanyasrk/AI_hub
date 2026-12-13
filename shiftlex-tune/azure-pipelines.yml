@@ -1,0 +1,86 @@
+trigger:
+  branches:
+    include:
+      - main
+      - daily-ai/*
+  tags:
+    include:
+      - shiftlex-v*
+  paths:
+    include:
+      - shiftlex-tune/**
+
+pr:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - shiftlex-tune/**
+
+pool:
+  vmImage: ubuntu-24.04
+
+variables:
+  projectDir: '$(Build.SourcesDirectory)/shiftlex-tune'
+
+stages:
+- stage: Check
+  jobs:
+  - job: Validate
+    steps:
+    - task: UsePythonVersion@0
+      inputs:
+        versionSpec: '3.12'
+    - bash: |
+        set -euo pipefail
+        python -m pip install --disable-pip-version-check 'uv==0.13.13'
+        bash scripts/verify.sh
+      workingDirectory: $(projectDir)
+      displayName: Test, audit and smoke-test the packaged plant classifier
+    - task: PublishTestResults@2
+      condition: succeededOrFailed()
+      inputs:
+        testResultsFormat: JUnit
+        testResultsFiles: '$(projectDir)/reports/tests.xml'
+    - task: PublishCodeCoverageResults@2
+      condition: succeededOrFailed()
+      inputs:
+        summaryFileLocation: '$(projectDir)/reports/coverage.xml'
+        pathToSources: '$(projectDir)'
+    - publish: $(projectDir)/reports
+      artifact: shiftlex-reports
+      condition: succeededOrFailed()
+    - publish: $(projectDir)/dist
+      artifact: shiftlex-wheel
+
+- stage: Release
+  dependsOn: Check
+  condition: and(succeeded(), startsWith(variables['Build.SourceBranch'], 'refs/tags/shiftlex-v'))
+  jobs:
+  - job: DeployDatabricksJob
+    steps:
+    - download: current
+      artifact: shiftlex-wheel
+    - bash: |
+        set -euo pipefail
+        python3 - <<'PY'
+        import os, tomllib
+        from pathlib import Path
+        version = tomllib.loads(Path("pyproject.toml").read_text())["project"]["version"]
+        if os.environ["BUILD_SOURCEBRANCH"] != f"refs/tags/shiftlex-v{version}":
+            raise SystemExit("Tag must match the package version")
+        PY
+        mkdir -p dist
+        cp "$WHEEL_DIR"/*.whl dist/
+        cli=$(bash scripts/cli-tool.sh "$AGENT_TEMPDIRECTORY/shiftlex-cli")
+        "$cli" bundle validate -t sandbox --strict
+        "$cli" bundle deploy -t sandbox --auto-approve
+        "$cli" bundle run -t sandbox evaluate_routes
+      workingDirectory: $(projectDir)
+      displayName: Deploy the tested wheel to Azure Databricks and run the evaluation
+      env:
+        WHEEL_DIR: $(Pipeline.Workspace)/shiftlex-wheel
+        DATABRICKS_HOST: $(databricksHost)
+        DATABRICKS_CLIENT_ID: $(databricksClientId)
+        DATABRICKS_CLIENT_SECRET: $(databricksClientSecret)
