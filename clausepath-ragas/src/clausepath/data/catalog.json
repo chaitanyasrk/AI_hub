@@ -1,0 +1,14 @@
+{
+  "cards": [
+    {"id":"STMT","title":"Statement reprint request","body":"Log the statement reprint period on the copy request slip. Use the applicable annex for a special handover.","links":[{"target":"ANN-A","cues":["large print","enlarged","oversized"]},{"target":"ANN-B","cues":["courier","by post","mail delivery"]}]},
+    {"id":"ANN-A","title":"Accessible layouts","body":"Select layout L on the preparation sheet and place the enlarged proof in the review tray."},
+    {"id":"ANN-B","title":"Dispatch handover","body":"Copy the dispatch ticket number onto the handover slip before transferring the envelope."},
+    {"id":"VISIT","title":"Branch appointment booking","body":"Record the branch appointment slot and provide the visit reference. Attach the applicable desk note.","links":[{"target":"ANN-C","cues":["interpreter","language support"]},{"target":"ANN-D","cues":["after hours","late arrival"]}]},
+    {"id":"ANN-C","title":"Language desk reservation","body":"Add the coordinator reservation code to the visitor record."},
+    {"id":"ANN-D","title":"Evening desk handover","body":"Leave the visit reference with the evening host at the east lobby."},
+    {"id":"CARD","title":"Card artwork preview","body":"Open the card artwork proof and record the design code in the preview log.","links":[{"target":"ANN-E","cues":["replacement","reissue"]}]},
+    {"id":"ANN-E","title":"Prior design lookup","body":"Retrieve the previous design code from the archive and attach the comparison sheet."},
+    {"id":"BOX","title":"Welcome kit collection","body":"Assign the welcome kit collection number and stage the parcel on the pickup shelf.","links":[{"target":"ANN-F","cues":["delegate","representative"]}]},
+    {"id":"ANN-F","title":"Delegated pickup receipt","body":"Attach the delegate receipt to the parcel handover record."}
+  ]
+}

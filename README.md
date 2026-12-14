@@ -14,6 +14,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [DeskAtlas RAG](deskatlas-rag/) · Healthcare | Where should a visitor collect a badge after hours at a particular clinic? | Match a paragraph, then return the effective handbook section with its after-hours exception and source ID. |
 | [TierRelay A2A](tierrelay-a2a/) · Conga CPQ | Why did a quote line total increase when its unit price fell? | Follow an A2A handoff to a pricing specialist and reconcile the quantity and tier effects in cents. |
 | [ShiftLex Tune](shiftlex-tune/) · Manufacturing | Can a classifier learn a second plant’s shorthand without losing accuracy at the first? | Compare baseline and fine-tuned routing on separate plant evaluation sets, locally or as an Azure Databricks job. |
+| [ClausePath](clausepath-ragas/) · Banking | Which annex belongs with a branch procedure for this request? | Compare flat retrieval and two one-hop expansion strategies with ID-based precision and recall checked against Ragas. |
 
 ## Inside a workflow
 
@@ -48,4 +49,4 @@ Each project owns its dependency lockfile, test suite, verification script, and 
 
 ## Topics ahead
 
-The daily series also targets additional RAG architectures, MeMo, and RAGAS. Upcoming platform experiments include Azure Foundry and Ollama.
+The daily series also targets additional RAG architectures and MeMo. Upcoming platform experiments include Azure Foundry and Ollama.

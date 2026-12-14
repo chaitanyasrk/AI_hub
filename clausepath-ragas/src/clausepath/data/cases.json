@@ -1,0 +1,16 @@
+{"cases":[
+ {"id":"S1","question":"How do I log a statement reprint?","reference":["STMT"]},
+ {"id":"S2","question":"Statement reprint in large print","reference":["STMT","ANN-A"]},
+ {"id":"S3","question":"Statement reprint by courier","reference":["STMT","ANN-B"]},
+ {"id":"S4","question":"Statement reprint in large print by post","reference":["STMT","ANN-A","ANN-B"]},
+ {"id":"V1","question":"How do I record a branch appointment booking?","reference":["VISIT"]},
+ {"id":"V2","question":"Branch appointment booking with an interpreter","reference":["VISIT","ANN-C"]},
+ {"id":"V3","question":"Branch appointment booking for late arrival","reference":["VISIT","ANN-D"]},
+ {"id":"C1","question":"What is the card artwork preview procedure?","reference":["CARD"]},
+ {"id":"C2","question":"Card artwork preview for a replacement","reference":["CARD","ANN-E"]},
+ {"id":"B1","question":"Welcome kit collection for a delegate","reference":["BOX","ANN-F"]},
+ {"id":"B2","question":"How do I arrange welcome kit collection?","reference":["BOX"]},
+ {"id":"V4","question":"Branch appointment booking with a translator","reference":["VISIT","ANN-C"]},
+ {"id":"X1","question":"Mortgage interest rates","reference":[]},
+ {"id":"X2","question":"Currency exchange spread","reference":[]}
+]}
