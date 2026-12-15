@@ -1,0 +1,100 @@
+[
+  {
+    "id": "Q-01",
+    "site": "Willow",
+    "room": "101",
+    "text": "Water still drips from the sink spout after it is shut.",
+    "expected": "F-101"
+  },
+  {
+    "id": "Q-02",
+    "site": "Willow",
+    "room": "102",
+    "text": "The faucet keeps dripping after both taps are turned off.",
+    "expected": "F-103"
+  },
+  {
+    "id": "Q-03",
+    "site": "Cedar",
+    "room": "101",
+    "text": "The faucet keeps dripping after both taps are turned off.",
+    "expected": "F-104"
+  },
+  {
+    "id": "Q-04",
+    "site": "Willow",
+    "room": "101",
+    "text": "Ceiling lamp flickers on and off.",
+    "expected": "F-102"
+  },
+  {
+    "id": "Q-05",
+    "site": "Willow",
+    "room": "Lobby",
+    "text": "The hands on the wall clock no longer move.",
+    "expected": "F-105"
+  },
+  {
+    "id": "Q-06",
+    "site": "Willow",
+    "room": "Lobby",
+    "text": "Front door bangs when it swings shut.",
+    "expected": "F-106"
+  },
+  {
+    "id": "Q-07",
+    "site": "Cedar",
+    "room": "Lobby",
+    "text": "The waiting room chair wobbles on an uneven leg.",
+    "expected": "F-107"
+  },
+  {
+    "id": "Q-08",
+    "site": "Cedar",
+    "room": "Workroom",
+    "text": "Printed labels have blank stripes running through them.",
+    "expected": "F-108"
+  },
+  {
+    "id": "Q-09",
+    "site": "Cedar",
+    "room": "Workroom",
+    "text": "Cannot pull open the file drawer.",
+    "expected": "F-109"
+  },
+  {
+    "id": "Q-10",
+    "site": "Willow",
+    "room": "203",
+    "text": "The roller blind is jammed halfway down the window.",
+    "expected": null
+  },
+  {
+    "id": "Q-11",
+    "site": "Cedar",
+    "room": "Lobby",
+    "text": "The wall clock has stopped and shows the wrong time.",
+    "expected": null
+  },
+  {
+    "id": "Q-12",
+    "site": "Willow",
+    "room": "Lobby",
+    "text": "The carpet has a coffee stain near the reception desk.",
+    "expected": null
+  },
+  {
+    "id": "Q-13",
+    "site": "Willow",
+    "room": "102",
+    "text": "The overhead ceiling light keeps flashing.",
+    "expected": null
+  },
+  {
+    "id": "Q-14",
+    "site": "Cedar",
+    "room": "Workroom",
+    "text": "The label printer runs out of paper immediately.",
+    "expected": null
+  }
+]

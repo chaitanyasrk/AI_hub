@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "roommatch-ollama"
+version = "0.1.0"
+description = "Suggest duplicate clinic facilities tickets using local embeddings and location constraints"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = ["langgraph==1.3.3", "langchain-core>=1.4,<2", "pydantic>=2.7.4,<3", "langchain-ollama==1.2.0", "httpx[socks]>=0.28,<1", "ollama==0.6.5"]
+
+[project.scripts]
+roommatch = "roommatch.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "pytest-cov", "ruff", "bandit", "hatchling==1.29.0", "twine"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/roommatch"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --cov=roommatch --cov=scripts --cov-branch --cov-report=term-missing --cov-fail-under=100"
+
+[tool.ruff]
+line-length = 100

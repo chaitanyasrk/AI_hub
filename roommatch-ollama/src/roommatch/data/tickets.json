@@ -1,0 +1,72 @@
+[
+  {
+    "id": "F-101",
+    "site": "Willow",
+    "room": "101",
+    "status": "open",
+    "text": "The faucet keeps dripping after both taps are turned off."
+  },
+  {
+    "id": "F-102",
+    "site": "Willow",
+    "room": "101",
+    "status": "open",
+    "text": "The overhead ceiling light keeps flashing."
+  },
+  {
+    "id": "F-103",
+    "site": "Willow",
+    "room": "102",
+    "status": "open",
+    "text": "The faucet keeps dripping after both taps are turned off."
+  },
+  {
+    "id": "F-104",
+    "site": "Cedar",
+    "room": "101",
+    "status": "open",
+    "text": "The faucet keeps dripping after both taps are turned off."
+  },
+  {
+    "id": "F-105",
+    "site": "Willow",
+    "room": "Lobby",
+    "status": "open",
+    "text": "The wall clock has stopped and shows the wrong time."
+  },
+  {
+    "id": "F-106",
+    "site": "Willow",
+    "room": "Lobby",
+    "status": "open",
+    "text": "The entrance door closer slams the door shut."
+  },
+  {
+    "id": "F-107",
+    "site": "Cedar",
+    "room": "Lobby",
+    "status": "open",
+    "text": "The reception chair rocks because one leg is short."
+  },
+  {
+    "id": "F-108",
+    "site": "Cedar",
+    "room": "Workroom",
+    "status": "open",
+    "text": "The label printer leaves white streaks across every label."
+  },
+  {
+    "id": "F-109",
+    "site": "Cedar",
+    "room": "Workroom",
+    "status": "open",
+    "text": "The filing cabinet drawer is stuck closed."
+  },
+  {
+    "id": "F-110",
+    "site": "Willow",
+    "room": "203",
+    "status": "closed",
+    "text": "The roller blind is jammed halfway down the window."
+  }
+]
