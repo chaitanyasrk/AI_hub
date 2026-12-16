@@ -1,0 +1,14 @@
+{
+  "unit_price_cents": [
+    "What unit price did they approve?", "How much per seat?", "What is the per unit charge?",
+    "How many dollars per license?", "Show the accepted selling price", "What rate per item was agreed?"
+  ],
+  "discount_bps": [
+    "Which discount did they confirm?", "What markdown was approved?", "Show the percentage off list",
+    "How much of a rebate?", "What discount percentage did they agree?", "What reduction from list?"
+  ],
+  "quantity": [
+    "How many seats?", "What is the quantity?", "How many licenses did we agree to supply?",
+    "What was the approved seat count?", "How many items are on the order?", "Show the number of units"
+  ]
+}

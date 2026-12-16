@@ -16,6 +16,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [ShiftLex Tune](shiftlex-tune/) · Manufacturing | Can a classifier learn a second plant’s shorthand without losing accuracy at the first? | Compare baseline and fine-tuned routing on separate plant evaluation sets, locally or as an Azure Databricks job. |
 | [ClausePath](clausepath-ragas/) · Banking | Which annex belongs with a branch procedure for this request? | Compare flat retrieval and two one-hop expansion strategies with ID-based precision and recall checked against Ragas. |
 | [RoomMatch](roommatch-ollama/) · Healthcare | Are two facilities reports about the same issue in the same room? | Compare keyword overlap and local Ollama embeddings on 14 reports. Removing the location filter reveals two wrong-room suggestions. |
+| [QuoteRecall](quoterecall-memory/) · Conga CPQ | Which price override was confirmed before the next support shift took over? | Replay proposals, confirmations, and withdrawals across threads. Compare the last mention with the last confirmed term at a given quote revision. |
 
 ## Inside a workflow
 

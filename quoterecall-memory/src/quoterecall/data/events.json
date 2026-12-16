@@ -1,0 +1,132 @@
+[
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 1,
+    "thread": "EMAIL-6",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 12500
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 2,
+    "thread": "CHAT-9",
+    "term": "unit_price_cents",
+    "action": "proposed",
+    "value": 11000
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 3,
+    "thread": "CALL-10",
+    "term": "discount_bps",
+    "action": "confirmed",
+    "value": 400
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 4,
+    "thread": "CHAT-9",
+    "term": "quantity",
+    "action": "proposed",
+    "value": 30
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 5,
+    "thread": "EMAIL-12",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 11900
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 6,
+    "thread": "CHAT-13",
+    "term": "discount_bps",
+    "action": "proposed",
+    "value": 750
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 7,
+    "thread": "CALL-14",
+    "term": "unit_price_cents",
+    "action": "withdrawn",
+    "value": null
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 8,
+    "thread": "CHAT-15",
+    "term": "unit_price_cents",
+    "action": "proposed",
+    "value": 11500
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 9,
+    "thread": "EMAIL-16",
+    "term": "quantity",
+    "action": "confirmed",
+    "value": 25
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 10,
+    "thread": "EMAIL-17",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 11650
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-47",
+    "line": "ADD",
+    "revision": 1,
+    "thread": "EMAIL-88",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 4200
+  },
+  {
+    "tenant": "NORTH",
+    "quote": "Q-48",
+    "line": "CORE",
+    "revision": 1,
+    "thread": "EMAIL-89",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 10200
+  },
+  {
+    "tenant": "SOUTH",
+    "quote": "Q-47",
+    "line": "CORE",
+    "revision": 1,
+    "thread": "EMAIL-90",
+    "term": "unit_price_cents",
+    "action": "confirmed",
+    "value": 7000
+  }
+]

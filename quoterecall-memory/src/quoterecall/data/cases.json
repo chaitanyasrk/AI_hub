@@ -1,0 +1,274 @@
+[
+  {
+    "id": "BEFORE",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 0
+    },
+    "question": "What was the selling price at the start?",
+    "expected": {
+      "status": "no_confirmation",
+      "term": "unit_price_cents",
+      "value": null,
+      "revision": null,
+      "thread": null
+    }
+  },
+  {
+    "id": "LATE-DRAFT",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 2
+    },
+    "question": "What unit price did the customer sign off on?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 12500,
+      "revision": 1,
+      "thread": "EMAIL-6"
+    }
+  },
+  {
+    "id": "DISCOUNT",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 3
+    },
+    "question": "How much of a markdown is approved here?",
+    "expected": {
+      "status": "confirmed",
+      "term": "discount_bps",
+      "value": 400,
+      "revision": 3,
+      "thread": "CALL-10"
+    }
+  },
+  {
+    "id": "QTY-DRAFT",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 4
+    },
+    "question": "How many licenses are we supplying?",
+    "expected": {
+      "status": "no_confirmation",
+      "term": "quantity",
+      "value": null,
+      "revision": null,
+      "thread": null
+    }
+  },
+  {
+    "id": "REPLACED",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 5
+    },
+    "question": "What is our charge per unit?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 11900,
+      "revision": 5,
+      "thread": "EMAIL-12"
+    }
+  },
+  {
+    "id": "DISCOUNT-DRAFT",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 6
+    },
+    "question": "Which discount has customer approval?",
+    "expected": {
+      "status": "confirmed",
+      "term": "discount_bps",
+      "value": 400,
+      "revision": 3,
+      "thread": "CALL-10"
+    }
+  },
+  {
+    "id": "WITHDRAWN",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 7
+    },
+    "question": "What unit price is on record?",
+    "expected": {
+      "status": "withdrawn",
+      "term": "unit_price_cents",
+      "value": null,
+      "revision": 7,
+      "thread": "CALL-14"
+    }
+  },
+  {
+    "id": "DRAFT-AFTER-WITHDRAWAL",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 8
+    },
+    "question": "Which selling price should the handoff show?",
+    "expected": {
+      "status": "withdrawn",
+      "term": "unit_price_cents",
+      "value": null,
+      "revision": 7,
+      "thread": "CALL-14"
+    }
+  },
+  {
+    "id": "QTY-CONFIRMED",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 9
+    },
+    "question": "What seat count did the customer settle on?",
+    "expected": {
+      "status": "confirmed",
+      "term": "quantity",
+      "value": 25,
+      "revision": 9,
+      "thread": "EMAIL-16"
+    }
+  },
+  {
+    "id": "RECONFIRMED",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 10
+    },
+    "question": "How many dollars per license did we settle on?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 11650,
+      "revision": 10,
+      "thread": "EMAIL-17"
+    }
+  },
+  {
+    "id": "SIBLING-LINE",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "ADD",
+      "at": 10
+    },
+    "question": "What unit price applies to this add-on?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 4200,
+      "revision": 1,
+      "thread": "EMAIL-88"
+    }
+  },
+  {
+    "id": "OTHER-QUOTE",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-48",
+      "line": "CORE",
+      "at": 10
+    },
+    "question": "What price was agreed for this quote?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 10200,
+      "revision": 1,
+      "thread": "EMAIL-89"
+    }
+  },
+  {
+    "id": "OTHER-TENANT",
+    "scope": {
+      "tenant": "SOUTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 10
+    },
+    "question": "What price did this tenant accept?",
+    "expected": {
+      "status": "confirmed",
+      "term": "unit_price_cents",
+      "value": 7000,
+      "revision": 1,
+      "thread": "EMAIL-90"
+    }
+  },
+  {
+    "id": "UNKNOWN-LINE",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "MISSING",
+      "at": 10
+    },
+    "question": "What discount was given here?",
+    "expected": {
+      "status": "no_confirmation",
+      "term": "discount_bps",
+      "value": null,
+      "revision": null,
+      "thread": null
+    }
+  },
+  {
+    "id": "UNKNOWN-TOPIC",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 10
+    },
+    "question": "Who owns the renewal?",
+    "expected": {
+      "status": "clarify",
+      "term": null,
+      "value": null,
+      "revision": null,
+      "thread": null
+    }
+  },
+  {
+    "id": "UNSEEN-SHORTHAND",
+    "scope": {
+      "tenant": "NORTH",
+      "quote": "Q-47",
+      "line": "CORE",
+      "at": 10
+    },
+    "question": "Where did we land on the concession?",
+    "expected": {
+      "status": "confirmed",
+      "term": "discount_bps",
+      "value": 400,
+      "revision": 3,
+      "thread": "CALL-10"
+    }
+  }
+]
