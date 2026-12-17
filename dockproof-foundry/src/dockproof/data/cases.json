@@ -1,0 +1,168 @@
+[
+  {
+    "name": "two-cases",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "NOTE: Vendor shipment 431",
+        "SHIPPED | BRG-8 | 2 CS"
+      ]
+    },
+    "expected_received_each": {
+      "BRG-8": 24
+    }
+  },
+  {
+    "name": "split-packs",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "SHIPPED | BRG-8 | 7 EA",
+        "BACKORDER | BRG-8 | 5 EA"
+      ]
+    },
+    "expected_received_each": {
+      "BRG-8": 19
+    }
+  },
+  {
+    "name": "two-skus",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        },
+        {
+          "sku": "PIN-3",
+          "ordered_each": 6,
+          "each_per_case": 5
+        }
+      ],
+      "slip_lines": [
+        "BRG-8 ; 2 CS ; SHIPPED",
+        "PIN-3 ; 9 EA ; SHIPPED"
+      ]
+    },
+    "expected_received_each": {
+      "BRG-8": 24,
+      "PIN-3": 9
+    }
+  },
+  {
+    "name": "backordered",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "BACKORDER | BRG-8 | 2 CS",
+        "NOTE: Replenishment is due next week"
+      ]
+    },
+    "expected_received_each": {
+      "BRG-8": 0
+    }
+  },
+  {
+    "name": "identical-lines",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "SHIPPED | BRG-8 | 1 CS"
+      ]
+    },
+    "expected_received_each": {
+      "BRG-8": 24
+    }
+  },
+  {
+    "name": "wrong-order",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-73",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "SHIPPED | BRG-8 | 2 CS"
+      ]
+    },
+    "expected_received_each": null
+  },
+  {
+    "name": "unknown-case-size",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24
+        }
+      ],
+      "slip_lines": [
+        "SHIPPED | BRG-8 | 2 CS"
+      ]
+    },
+    "expected_received_each": null
+  },
+  {
+    "name": "free-text",
+    "receipt": {
+      "order_id": "PO-72",
+      "slip_order_id": "PO-72",
+      "items": [
+        {
+          "sku": "BRG-8",
+          "ordered_each": 24,
+          "each_per_case": 12
+        }
+      ],
+      "slip_lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "Extra loose bearings packed in side pouch"
+      ]
+    },
+    "expected_received_each": null
+  }
+]

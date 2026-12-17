@@ -1,0 +1,150 @@
+{
+  "model": "qwen2.5:0.5b",
+  "digest": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+  "ollama": "0.40.22",
+  "langchain_openai": "1.8.10",
+  "samples": [
+    {
+      "lines": [
+        "NOTE: Vendor shipment 431",
+        "SHIPPED | BRG-8 | 2 CS"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 2,
+            "unit": "CS"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "SHIPPED | BRG-8 | 7 EA",
+        "BACKORDER | BRG-8 | 5 EA"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 1,
+            "unit": "CS"
+          },
+          {
+            "line": 2,
+            "sku": "BRG-8",
+            "quantity": 7,
+            "unit": "EA"
+          },
+          {
+            "line": 3,
+            "sku": "BRG-8",
+            "quantity": 5,
+            "unit": "EA"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "BRG-8 ; 2 CS ; SHIPPED",
+        "PIN-3 ; 9 EA ; SHIPPED"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 2,
+            "unit": "CS"
+          },
+          {
+            "line": 2,
+            "sku": "PIN-3",
+            "quantity": 9,
+            "unit": "EA"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "BACKORDER | BRG-8 | 2 CS",
+        "NOTE: Replenishment is due next week"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 2,
+            "unit": "CS"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "SHIPPED | BRG-8 | 1 CS"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 1,
+            "unit": "CS"
+          },
+          {
+            "line": 2,
+            "sku": "BRG-8",
+            "quantity": 1,
+            "unit": "CS"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "SHIPPED | BRG-8 | 2 CS"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 2,
+            "unit": "CS"
+          }
+        ]
+      }
+    },
+    {
+      "lines": [
+        "SHIPPED | BRG-8 | 1 CS",
+        "Extra loose bearings packed in side pouch"
+      ],
+      "extraction": {
+        "rows": [
+          {
+            "line": 1,
+            "sku": "BRG-8",
+            "quantity": 1,
+            "unit": "CS"
+          },
+          {
+            "line": 2,
+            "sku": "BRG-8",
+            "quantity": 1,
+            "unit": "CS"
+          }
+        ]
+      }
+    }
+  ]
+}

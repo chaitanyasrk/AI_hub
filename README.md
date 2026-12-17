@@ -17,6 +17,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [ClausePath](clausepath-ragas/) · Banking | Which annex belongs with a branch procedure for this request? | Compare flat retrieval and two one-hop expansion strategies with ID-based precision and recall checked against Ragas. |
 | [RoomMatch](roommatch-ollama/) · Healthcare | Are two facilities reports about the same issue in the same room? | Compare keyword overlap and local Ollama embeddings on 14 reports. Removing the location filter reveals two wrong-room suggestions. |
 | [QuoteRecall](quoterecall-memory/) · Conga CPQ | Which price override was confirmed before the next support shift took over? | Replay proposals, confirmations, and withdrawals across threads. Compare the last mention with the last confirmed term at a given quote revision. |
+| [DockProof](dockproof-foundry/) · Manufacturing | Can a structured extraction mistake two cases for two individual parts? | Audit model claims against the original packing slip, compare a parser with a recorded Ollama run, or evaluate a Microsoft Foundry deployment. |
 
 ## Inside a workflow
 
@@ -51,4 +52,4 @@ Each project owns its dependency lockfile, test suite, verification script, and 
 
 ## Topics ahead
 
-The daily series also targets additional RAG architectures and MeMo. An upcoming platform experiment will explore Azure Foundry.
+The daily series also targets additional RAG architectures and MeMo.

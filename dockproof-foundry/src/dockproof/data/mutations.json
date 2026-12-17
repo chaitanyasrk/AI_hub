@@ -1,0 +1,124 @@
+[
+  {
+    "name": "case-read-as-each",
+    "case": "two-cases",
+    "extraction": {
+      "rows": [
+        {
+          "line": 2,
+          "sku": "BRG-8",
+          "quantity": 2,
+          "unit": "EA"
+        }
+      ]
+    }
+  },
+  {
+    "name": "quantity-copied-incorrectly",
+    "case": "two-cases",
+    "extraction": {
+      "rows": [
+        {
+          "line": 2,
+          "sku": "BRG-8",
+          "quantity": 24,
+          "unit": "CS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "wrong-sku",
+    "case": "two-cases",
+    "extraction": {
+      "rows": [
+        {
+          "line": 2,
+          "sku": "BRG-9",
+          "quantity": 2,
+          "unit": "CS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "missing-loose-items",
+    "case": "split-packs",
+    "extraction": {
+      "rows": [
+        {
+          "line": 1,
+          "sku": "BRG-8",
+          "quantity": 1,
+          "unit": "CS"
+        }
+      ]
+    }
+  },
+  {
+    "name": "counted-twice",
+    "case": "split-packs",
+    "extraction": {
+      "rows": [
+        {
+          "line": 1,
+          "sku": "BRG-8",
+          "quantity": 1,
+          "unit": "CS"
+        },
+        {
+          "line": 2,
+          "sku": "BRG-8",
+          "quantity": 7,
+          "unit": "EA"
+        },
+        {
+          "line": 2,
+          "sku": "BRG-8",
+          "quantity": 7,
+          "unit": "EA"
+        }
+      ]
+    }
+  },
+  {
+    "name": "counted-backorder",
+    "case": "split-packs",
+    "extraction": {
+      "rows": [
+        {
+          "line": 1,
+          "sku": "BRG-8",
+          "quantity": 1,
+          "unit": "CS"
+        },
+        {
+          "line": 2,
+          "sku": "BRG-8",
+          "quantity": 7,
+          "unit": "EA"
+        },
+        {
+          "line": 3,
+          "sku": "BRG-8",
+          "quantity": 5,
+          "unit": "EA"
+        }
+      ]
+    }
+  },
+  {
+    "name": "cited-comment",
+    "case": "two-cases",
+    "extraction": {
+      "rows": [
+        {
+          "line": 1,
+          "sku": "BRG-8",
+          "quantity": 2,
+          "unit": "CS"
+        }
+      ]
+    }
+  }
+]

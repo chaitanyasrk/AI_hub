@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling==1.29.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dockproof-foundry"
+version = "0.1.0"
+description = "Verify structured packing slip extractions against source lines and reconcile purchase quantities"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "langchain==1.7.0",
+    "langchain-core>=1.4,<2",
+    "langgraph==1.3.3",
+    "pydantic>=2.7.4,<3",
+    "langchain-openai==1.8.10",
+    "httpx[socks]>=0.28,<1",
+    "openai>=3,<4",
+]
+
+[project.scripts]
+dockproof = "dockproof.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "pytest-socket", "httpx2>=2,<3", "pytest-cov", "ruff", "bandit", "hatchling==1.29.0", "twine"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dockproof"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--disable-socket --strict-markers --cov=dockproof --cov-branch --cov-report=term-missing --cov-fail-under=100"
+
+[tool.ruff]
+line-length = 100
