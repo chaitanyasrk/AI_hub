@@ -18,6 +18,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [RoomMatch](roommatch-ollama/) · Healthcare | Are two facilities reports about the same issue in the same room? | Compare keyword overlap and local Ollama embeddings on 14 reports. Removing the location filter reveals two wrong-room suggestions. |
 | [QuoteRecall](quoterecall-memory/) · Conga CPQ | Which price override was confirmed before the next support shift took over? | Replay proposals, confirmations, and withdrawals across threads. Compare the last mention with the last confirmed term at a given quote revision. |
 | [DockProof](dockproof-foundry/) · Manufacturing | Can a structured extraction mistake two cases for two individual parts? | Audit model claims against the original packing slip, compare a parser with a recorded Ollama run, or evaluate a Microsoft Foundry deployment. |
+| [CycleEvidence](cycle-evidence-rag/) · Banking | Which merchant invoice supports each recurring charge, and did two charges point to the same invoice? | Trace each posting independently with LangGraph, compare two text-search budgets, and record citation coverage in MLflow. |
 
 ## Inside a workflow
 

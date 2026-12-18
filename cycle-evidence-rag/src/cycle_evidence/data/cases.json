@@ -1,0 +1,427 @@
+[
+  {
+    "name": "two-months",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Collect support for the recurring Orbit membership charge in May and June.",
+      "transactions": [
+        "TX-MAY",
+        "TX-JUN"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired",
+        "paired"
+      ],
+      "citations": [
+        [
+          "P01",
+          "I01"
+        ],
+        [
+          "P02",
+          "I02"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ],
+        [
+          1299,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "late-before",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Find the July membership invoice available today.",
+      "transactions": [
+        "TX-JUL"
+      ]
+    },
+    "expected": {
+      "states": [
+        "missing_invoice"
+      ],
+      "citations": [
+        [
+          "P03"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        null
+      ]
+    }
+  },
+  {
+    "name": "late-after",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-12",
+      "question": "Find the July membership invoice available today.",
+      "transactions": [
+        "TX-JUL"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired"
+      ],
+      "citations": [
+        [
+          "P03",
+          "I03"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "mixed-amount",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Compare my recurring membership charges for June and August.",
+      "transactions": [
+        "TX-JUN",
+        "TX-AUG"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired",
+        "terms_differ"
+      ],
+      "citations": [
+        [
+          "P02",
+          "I02"
+        ],
+        [
+          "P04",
+          "I04"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ],
+        null
+      ]
+    }
+  },
+  {
+    "name": "currency",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Pull evidence for the September charge.",
+      "transactions": [
+        "TX-SEP"
+      ]
+    },
+    "expected": {
+      "states": [
+        "terms_differ"
+      ],
+      "citations": [
+        [
+          "P05",
+          "I05"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        null
+      ]
+    }
+  },
+  {
+    "name": "reused-invoice",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Did each October charge have a separate invoice?",
+      "transactions": [
+        "TX-OCT-A",
+        "TX-OCT-B"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired",
+        "paired"
+      ],
+      "citations": [
+        [
+          "P06",
+          "I06"
+        ],
+        [
+          "P07",
+          "I06"
+        ]
+      ],
+      "shared": [
+        [
+          "ORBIT",
+          "INV-106",
+          "TX-OCT-A",
+          "TX-OCT-B"
+        ]
+      ],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ],
+        [
+          1299,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "conflict-invoice",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Look up the November invoice.",
+      "transactions": [
+        "TX-NOV"
+      ]
+    },
+    "expected": {
+      "states": [
+        "conflicting_invoices"
+      ],
+      "citations": [
+        [
+          "P08",
+          "I07",
+          "I08"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        null
+      ]
+    }
+  },
+  {
+    "name": "conflict-post",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "What supports the December posting?",
+      "transactions": [
+        "TX-DEC"
+      ]
+    },
+    "expected": {
+      "states": [
+        "conflicting_postings"
+      ],
+      "citations": [
+        [
+          "P09",
+          "P10"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        null
+      ]
+    }
+  },
+  {
+    "name": "merchant-collision",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Collect the annual gym pass invoice.",
+      "transactions": [
+        "TX-GYM"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired"
+      ],
+      "citations": [
+        [
+          "P11",
+          "I10"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          4000,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "account-collision",
+    "case": {
+      "account": "AC-B",
+      "as_of": "2026-12-10",
+      "question": "Trace the Orbit membership for this account.",
+      "transactions": [
+        "TX-MAY"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired"
+      ],
+      "citations": [
+        [
+          "P12",
+          "I11"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          5200,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "duplicate-export",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Find the original and copy of the invoice.",
+      "transactions": [
+        "TX-COPY"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired"
+      ],
+      "citations": [
+        [
+          "P13",
+          "I12",
+          "I13"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ]
+      ]
+    }
+  },
+  {
+    "name": "no-posting",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "I need the confirmation for a recurring charge.",
+      "transactions": [
+        "TX-ABSENT"
+      ]
+    },
+    "expected": {
+      "states": [
+        "missing_posting"
+      ],
+      "citations": [
+        []
+      ],
+      "shared": [],
+      "paired_terms": [
+        null
+      ]
+    }
+  },
+  {
+    "name": "gap",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "question": "Check May and the charge with a missing invoice.",
+      "transactions": [
+        "TX-MAY",
+        "TX-NOLINK"
+      ]
+    },
+    "expected": {
+      "states": [
+        "paired",
+        "missing_invoice"
+      ],
+      "citations": [
+        [
+          "P01",
+          "I01"
+        ],
+        [
+          "P14"
+        ]
+      ],
+      "shared": [],
+      "paired_terms": [
+        [
+          1299,
+          "USD"
+        ],
+        null
+      ]
+    }
+  },
+  {
+    "name": "unlinked-posting",
+    "case": {
+      "account": "AC-A",
+      "as_of": "2026-12-10",
+      "transactions": [
+        "TX-UNLINKED"
+      ],
+      "question": "Can the amount on this recurring membership identify its invoice?"
+    },
+    "expected": {
+      "states": [
+        "missing_reference"
+      ],
+      "citations": [
+        [
+          "P15"
+        ]
+      ],
+      "paired_terms": [
+        null
+      ],
+      "shared": []
+    }
+  }
+]
