@@ -1,0 +1,217 @@
+{
+  "tokens": [
+    "ARC",
+    "BLUE",
+    "DOT",
+    "GOLD",
+    "LIME",
+    "MINT",
+    "MOON",
+    "OAK",
+    "PINE",
+    "REED",
+    "RING",
+    "SAND",
+    "STAR"
+  ],
+  "shelves": [
+    "A1",
+    "B2",
+    "C3",
+    "D4",
+    "E5",
+    "F6"
+  ],
+  "events": [
+    {
+      "site": "CEDAR",
+      "revision": 1,
+      "cue": [
+        "MINT",
+        "OAK",
+        "STAR"
+      ],
+      "shelf": "A1"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 2,
+      "cue": [
+        "OAK",
+        "MINT",
+        "STAR"
+      ],
+      "shelf": "B2"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 3,
+      "cue": [
+        "MINT",
+        "OAK",
+        "RING"
+      ],
+      "shelf": "C3"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 4,
+      "cue": [
+        "GOLD",
+        "OAK",
+        "STAR"
+      ],
+      "shelf": "A1"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 5,
+      "cue": [
+        "BLUE",
+        "PINE",
+        "MOON"
+      ],
+      "shelf": "D4"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 6,
+      "cue": [
+        "SAND",
+        "PINE",
+        "MOON"
+      ],
+      "shelf": "E5"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 7,
+      "cue": [
+        "BLUE",
+        "PINE",
+        "RING"
+      ],
+      "shelf": "F6"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 8,
+      "cue": [
+        "REED",
+        "GOLD",
+        "ARC"
+      ],
+      "shelf": "B2"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 9,
+      "cue": [
+        "LIME",
+        "GOLD",
+        "ARC"
+      ],
+      "shelf": "C3"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 10,
+      "cue": [
+        "PINE",
+        "REED",
+        "DOT"
+      ],
+      "shelf": "D4"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 11,
+      "cue": [
+        "OAK",
+        "GOLD",
+        "DOT"
+      ],
+      "shelf": "F6"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 12,
+      "cue": [
+        "GOLD",
+        "REED",
+        "STAR"
+      ],
+      "shelf": "E5"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 13,
+      "cue": [
+        "MINT",
+        "OAK",
+        "STAR"
+      ],
+      "shelf": "E5"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 14,
+      "cue": [
+        "BLUE",
+        "PINE",
+        "MOON"
+      ],
+      "shelf": null
+    },
+    {
+      "site": "CEDAR",
+      "revision": 15,
+      "cue": [
+        "REED",
+        "GOLD",
+        "ARC"
+      ],
+      "shelf": "A1"
+    },
+    {
+      "site": "CEDAR",
+      "revision": 16,
+      "cue": [
+        "MINT",
+        "OAK",
+        "STAR"
+      ],
+      "shelf": "F6"
+    },
+    {
+      "site": "BIRCH",
+      "revision": 1,
+      "cue": [
+        "MINT",
+        "OAK",
+        "STAR"
+      ],
+      "shelf": "D4"
+    },
+    {
+      "site": "BIRCH",
+      "revision": 2,
+      "cue": [
+        "OAK",
+        "MINT",
+        "STAR"
+      ],
+      "shelf": "C3"
+    },
+    {
+      "site": "BIRCH",
+      "revision": 3,
+      "cue": [
+        "OAK",
+        "MINT",
+        "STAR"
+      ],
+      "shelf": null
+    }
+  ]
+}

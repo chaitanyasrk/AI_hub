@@ -1,0 +1,374 @@
+[
+  {
+    "name": "initial-1",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "MINT",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "A1",
+    "group": "initial"
+  },
+  {
+    "name": "initial-2",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "OAK",
+      "MINT",
+      "STAR"
+    ],
+    "expected_shelf": "B2",
+    "group": "initial"
+  },
+  {
+    "name": "initial-3",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "MINT",
+      "OAK",
+      "RING"
+    ],
+    "expected_shelf": "C3",
+    "group": "initial"
+  },
+  {
+    "name": "initial-4",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "GOLD",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "A1",
+    "group": "initial"
+  },
+  {
+    "name": "initial-5",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "BLUE",
+      "PINE",
+      "MOON"
+    ],
+    "expected_shelf": "D4",
+    "group": "initial"
+  },
+  {
+    "name": "initial-6",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "SAND",
+      "PINE",
+      "MOON"
+    ],
+    "expected_shelf": "E5",
+    "group": "initial"
+  },
+  {
+    "name": "initial-7",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "BLUE",
+      "PINE",
+      "RING"
+    ],
+    "expected_shelf": "F6",
+    "group": "initial"
+  },
+  {
+    "name": "initial-8",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "REED",
+      "GOLD",
+      "ARC"
+    ],
+    "expected_shelf": "B2",
+    "group": "initial"
+  },
+  {
+    "name": "initial-9",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "LIME",
+      "GOLD",
+      "ARC"
+    ],
+    "expected_shelf": "C3",
+    "group": "initial"
+  },
+  {
+    "name": "initial-10",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "PINE",
+      "REED",
+      "DOT"
+    ],
+    "expected_shelf": "D4",
+    "group": "initial"
+  },
+  {
+    "name": "initial-11",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "OAK",
+      "GOLD",
+      "DOT"
+    ],
+    "expected_shelf": "F6",
+    "group": "initial"
+  },
+  {
+    "name": "initial-12",
+    "site": "CEDAR",
+    "at": 12,
+    "cue": [
+      "GOLD",
+      "REED",
+      "STAR"
+    ],
+    "expected_shelf": "E5",
+    "group": "initial"
+  },
+  {
+    "name": "final-1",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "MINT",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "F6",
+    "group": "moved"
+  },
+  {
+    "name": "final-2",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "OAK",
+      "MINT",
+      "STAR"
+    ],
+    "expected_shelf": "B2",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-3",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "MINT",
+      "OAK",
+      "RING"
+    ],
+    "expected_shelf": "C3",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-4",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "GOLD",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "A1",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-5",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "BLUE",
+      "PINE",
+      "MOON"
+    ],
+    "expected_shelf": null,
+    "group": "released"
+  },
+  {
+    "name": "final-6",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "SAND",
+      "PINE",
+      "MOON"
+    ],
+    "expected_shelf": "E5",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-7",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "BLUE",
+      "PINE",
+      "RING"
+    ],
+    "expected_shelf": "F6",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-8",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "REED",
+      "GOLD",
+      "ARC"
+    ],
+    "expected_shelf": "A1",
+    "group": "moved"
+  },
+  {
+    "name": "final-9",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "LIME",
+      "GOLD",
+      "ARC"
+    ],
+    "expected_shelf": "C3",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-10",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "PINE",
+      "REED",
+      "DOT"
+    ],
+    "expected_shelf": "D4",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-11",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "OAK",
+      "GOLD",
+      "DOT"
+    ],
+    "expected_shelf": "F6",
+    "group": "unchanged"
+  },
+  {
+    "name": "final-12",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "GOLD",
+      "REED",
+      "STAR"
+    ],
+    "expected_shelf": "E5",
+    "group": "unchanged"
+  },
+  {
+    "name": "between-moves",
+    "site": "CEDAR",
+    "at": 13,
+    "cue": [
+      "MINT",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "E5",
+    "group": "moved"
+  },
+  {
+    "name": "before-first-scan",
+    "site": "CEDAR",
+    "at": 0,
+    "cue": [
+      "MINT",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": null,
+    "group": "unseen"
+  },
+  {
+    "name": "recombined",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "MINT",
+      "PINE",
+      "ARC"
+    ],
+    "expected_shelf": null,
+    "group": "unseen"
+  },
+  {
+    "name": "permuted",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "STAR",
+      "OAK",
+      "MINT"
+    ],
+    "expected_shelf": null,
+    "group": "unseen"
+  },
+  {
+    "name": "new-token",
+    "site": "CEDAR",
+    "at": 16,
+    "cue": [
+      "MINT",
+      "ICE",
+      "STAR"
+    ],
+    "expected_shelf": null,
+    "group": "unseen"
+  },
+  {
+    "name": "same-cue-other-site",
+    "site": "BIRCH",
+    "at": 3,
+    "cue": [
+      "MINT",
+      "OAK",
+      "STAR"
+    ],
+    "expected_shelf": "D4",
+    "group": "initial"
+  },
+  {
+    "name": "other-site-released",
+    "site": "BIRCH",
+    "at": 3,
+    "cue": [
+      "OAK",
+      "MINT",
+      "STAR"
+    ],
+    "expected_shelf": null,
+    "group": "released"
+  }
+]

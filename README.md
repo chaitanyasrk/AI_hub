@@ -19,6 +19,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [QuoteRecall](quoterecall-memory/) · Conga CPQ | Which price override was confirmed before the next support shift took over? | Replay proposals, confirmations, and withdrawals across threads. Compare the last mention with the last confirmed term at a given quote revision. |
 | [DockProof](dockproof-foundry/) · Manufacturing | Can a structured extraction mistake two cases for two individual parts? | Audit model claims against the original packing slip, compare a parser with a recorded Ollama run, or evaluate a Microsoft Foundry deployment. |
 | [CycleEvidence](cycle-evidence-rag/) · Banking | Which merchant invoice supports each recurring charge, and did two charges point to the same invoice? | Trace each posting independently with LangGraph, compare two text-search budgets, and record citation coverage in MLflow. |
+| [ShelfSignal](shelfsignal-memo/) · Healthcare | Can an associative memory recall a clinic tote’s pickup shelf after it moves? | Compare adding assignments with subtracting the old one, then inspect the receipt that accepts or blocks a shelf prediction. |
 
 ## Inside a workflow
 
@@ -53,4 +54,4 @@ Each project owns its dependency lockfile, test suite, verification script, and 
 
 ## Topics ahead
 
-The daily series also targets additional RAG architectures and MeMo.
+The daily series also explores additional RAG architectures.
