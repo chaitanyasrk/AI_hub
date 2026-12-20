@@ -20,6 +20,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [DockProof](dockproof-foundry/) · Manufacturing | Can a structured extraction mistake two cases for two individual parts? | Audit model claims against the original packing slip, compare a parser with a recorded Ollama run, or evaluate a Microsoft Foundry deployment. |
 | [CycleEvidence](cycle-evidence-rag/) · Banking | Which merchant invoice supports each recurring charge, and did two charges point to the same invoice? | Trace each posting independently with LangGraph, compare two text-search budgets, and record citation coverage in MLflow. |
 | [ShelfSignal](shelfsignal-memo/) · Healthcare | Can an associative memory recall a clinic tote’s pickup shelf after it moves? | Compare adding assignments with subtracting the old one, then inspect the receipt that accepts or blocks a shelf prediction. |
+| [BundleMend MCP](bundlemend-mcp/) · Conga CPQ | Which quote lines need to change when a customer locks an incompatible bundle? | Compare a one-edit, $140 repair with a three-edit, $75 alternative, or identify the rules and locked choices that prevent any repair. |
 
 ## Inside a workflow
 

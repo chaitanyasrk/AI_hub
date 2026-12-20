@@ -1,0 +1,20 @@
+{
+  "products": [
+    {"sku":"CORE","cents":4000},
+    {"sku":"PLUS","cents":12000},
+    {"sku":"EXPORT","cents":2000},
+    {"sku":"GATE","cents":800},
+    {"sku":"AUDIT","cents":700},
+    {"sku":"LOCAL","cents":350},
+    {"sku":"SYNC","cents":950},
+    {"sku":"ARCHIVE","cents":600}
+  ],
+  "rules": [
+    {"id":"ONE-EDITION","kind":"cardinality","skus":["CORE","PLUS"],"minimum":1,"maximum":1},
+    {"id":"EXPORT-PATH","kind":"requires_any","sku":"EXPORT","choices":["PLUS","GATE"]},
+    {"id":"GATE-AUDIT","kind":"requires_any","sku":"GATE","choices":["AUDIT"]},
+    {"id":"ONE-MODE","kind":"cardinality","skus":["LOCAL","SYNC"],"minimum":0,"maximum":1},
+    {"id":"SYNC-PATH","kind":"requires_any","sku":"SYNC","choices":["PLUS","GATE"]},
+    {"id":"ARCHIVE-AUDIT","kind":"requires_any","sku":"ARCHIVE","choices":["AUDIT"]}
+  ]
+}
