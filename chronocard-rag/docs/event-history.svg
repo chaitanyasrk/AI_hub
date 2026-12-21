@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 256" role="img" aria-labelledby="title desc">
+  <title id="title">One event, three publication cutoffs</title>
+  <desc id="desc">For the PACK-1 event on December 10 at 09:30 UTC, a December 10 cutoff returns LC-11, a December 13 cutoff returns LC-14, and a December 16 cutoff returns LC-11 again. Each answer cites a different edition.</desc>
+  <rect width="840" height="256" rx="16" fill="#142635"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="34" y="45" font-size="27" font-weight="650" fill="#f4f8fb">The event stays fixed. The available record changes.</text>
+    <text x="34" y="76" font-size="17" fill="#c3d5de">PACK-1 changeover · 10 Dec 2026, 09:30 UTC</text>
+    <path d="M46 145H793" stroke="#809aab" stroke-width="2"/>
+    <g fill="#97cfde">
+      <circle cx="48" cy="145" r="7"/><circle cx="588" cy="145" r="7"/>
+    </g>
+    <circle cx="318" cy="145" r="7" fill="#ffcc8d"/>
+    <g font-size="17" fill="#dfe9ee">
+      <text x="34" y="125">10 Dec · original</text><text x="304" y="125">13 Dec · backdated</text><text x="574" y="125">16 Dec · corrected</text>
+    </g>
+    <g font-size="29" font-weight="700" fill="#fff">
+      <text x="34" y="192">LC-11</text><text x="304" y="192">LC-14</text><text x="574" y="192">LC-11</text>
+    </g>
+    <g font-size="16" fill="#c3d5de">
+      <text x="34" y="224">Edition LC-R1</text><text x="304" y="224">Edition LC-R2</text><text x="574" y="224">Edition LC-R3</text>
+    </g>
+  </g>
+</svg>

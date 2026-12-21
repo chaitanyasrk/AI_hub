@@ -21,6 +21,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [CycleEvidence](cycle-evidence-rag/) · Banking | Which merchant invoice supports each recurring charge, and did two charges point to the same invoice? | Trace each posting independently with LangGraph, compare two text-search budgets, and record citation coverage in MLflow. |
 | [ShelfSignal](shelfsignal-memo/) · Healthcare | Can an associative memory recall a clinic tote’s pickup shelf after it moves? | Compare adding assignments with subtracting the old one, then inspect the receipt that accepts or blocks a shelf prediction. |
 | [BundleMend MCP](bundlemend-mcp/) · Conga CPQ | Which quote lines need to change when a customer locks an incompatible bundle? | Compare a one-edit, $140 repair with a three-edit, $75 alternative, or identify the rules and locked choices that prevent any repair. |
+| [ChronoCard RAG](chronocard-rag/) · Manufacturing | Which label card applied to a shift event, given what the supervisor knew that day? | Replay a backdated bulletin and its correction. Combining event time with publication time recovers all 24 labeled answers. |
 
 ## Inside a workflow
 

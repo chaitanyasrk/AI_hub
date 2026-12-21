@@ -1,0 +1,160 @@
+{
+  "topics": [
+    {
+      "id": "LABEL-CARD",
+      "aliases": [
+        "label card",
+        "label roll",
+        "roll change",
+        "label cards"
+      ]
+    },
+    {
+      "id": "TOTE-TAG",
+      "aliases": [
+        "tote tag",
+        "tote tags",
+        "tote paperwork"
+      ]
+    },
+    {
+      "id": "CART-BAY",
+      "aliases": [
+        "cart bay",
+        "cart parking",
+        "handoff map"
+      ]
+    }
+  ],
+  "editions": [
+    {
+      "id": "LC-R1",
+      "line": "PACK-1",
+      "topic": "LABEL-CARD",
+      "published": "2026-12-01T00:00:00Z",
+      "passages": [
+        {
+          "id": "LC-11",
+          "start": "2026-12-01T00:00:00Z",
+          "end": null,
+          "text": "The changeover log uses label card LC-11."
+        }
+      ]
+    },
+    {
+      "id": "LC-R2",
+      "line": "PACK-1",
+      "topic": "LABEL-CARD",
+      "published": "2026-12-12T00:00:00Z",
+      "passages": [
+        {
+          "id": "LC-11",
+          "start": "2026-12-01T00:00:00Z",
+          "end": "2026-12-10T08:00:00Z",
+          "text": "The changeover log uses label card LC-11."
+        },
+        {
+          "id": "LC-14",
+          "start": "2026-12-10T08:00:00Z",
+          "end": null,
+          "text": "The changeover log uses label card LC-14."
+        }
+      ]
+    },
+    {
+      "id": "LC-R3",
+      "line": "PACK-1",
+      "topic": "LABEL-CARD",
+      "published": "2026-12-16T00:00:00Z",
+      "passages": [
+        {
+          "id": "LC-11",
+          "start": "2026-12-01T00:00:00Z",
+          "end": "2026-12-10T12:00:00Z",
+          "text": "The changeover log uses label card LC-11."
+        },
+        {
+          "id": "LC-14",
+          "start": "2026-12-10T12:00:00Z",
+          "end": null,
+          "text": "The changeover log uses label card LC-14."
+        }
+      ]
+    },
+    {
+      "id": "P2-LC-R1",
+      "line": "PACK-2",
+      "topic": "LABEL-CARD",
+      "published": "2026-12-03T00:00:00Z",
+      "passages": [
+        {
+          "id": "LC-88",
+          "start": "2026-12-01T00:00:00Z",
+          "end": null,
+          "text": "The changeover log uses label card LC-88."
+        }
+      ]
+    },
+    {
+      "id": "TAG-R1",
+      "line": "PACK-1",
+      "topic": "TOTE-TAG",
+      "published": "2026-12-01T00:00:00Z",
+      "passages": [
+        {
+          "id": "TAG-BLUE",
+          "start": "2026-12-01T00:00:00Z",
+          "end": null,
+          "text": "The tote paperwork lists tag TAG-BLUE."
+        }
+      ]
+    },
+    {
+      "id": "TAG-R2",
+      "line": "PACK-1",
+      "topic": "TOTE-TAG",
+      "published": "2026-12-14T00:00:00Z",
+      "passages": [
+        {
+          "id": "TAG-BLUE",
+          "start": "2026-12-01T00:00:00Z",
+          "end": "2026-12-11T00:00:00Z",
+          "text": "The tote paperwork lists tag TAG-BLUE."
+        },
+        {
+          "id": "TAG-GREEN",
+          "start": "2026-12-17T00:00:00Z",
+          "end": null,
+          "text": "The tote paperwork lists tag TAG-GREEN."
+        }
+      ]
+    },
+    {
+      "id": "TAG-R3",
+      "line": "PACK-1",
+      "topic": "TOTE-TAG",
+      "published": "2026-12-20T00:00:00Z",
+      "passages": []
+    },
+    {
+      "id": "BAY-R1",
+      "line": "PACK-1",
+      "topic": "CART-BAY",
+      "published": "2026-12-06T00:00:00Z",
+      "passages": [
+        {
+          "id": "BAY-EAST",
+          "start": "2026-12-06T00:00:00Z",
+          "end": "2026-12-18T00:00:00Z",
+          "text": "The handoff map lists cart bay BAY-EAST."
+        },
+        {
+          "id": "BAY-NORTH",
+          "start": "2026-12-18T00:00:00Z",
+          "end": null,
+          "text": "The handoff map lists cart bay BAY-NORTH."
+        }
+      ]
+    }
+  ]
+}

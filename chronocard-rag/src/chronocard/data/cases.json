@@ -1,0 +1,290 @@
+[
+  {
+    "id": "ORIGINAL",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T09:30:00Z",
+      "as_of": "2026-12-10T10:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R1",
+    "passage": "LC-11"
+  },
+  {
+    "id": "BACKDATED",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T09:30:00Z",
+      "as_of": "2026-12-13T10:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R2",
+    "passage": "LC-14"
+  },
+  {
+    "id": "CORRECTED",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T09:30:00Z",
+      "as_of": "2026-12-16T10:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R3",
+    "passage": "LC-11"
+  },
+  {
+    "id": "BEFORE-PUBLISH",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T09:30:00Z",
+      "as_of": "2026-12-11T23:59:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R1",
+    "passage": "LC-11"
+  },
+  {
+    "id": "AT-PUBLISH",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T09:30:00Z",
+      "as_of": "2026-12-12T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R2",
+    "passage": "LC-14"
+  },
+  {
+    "id": "BEFORE-BOUNDARY",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T11:59:00Z",
+      "as_of": "2026-12-19T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R3",
+    "passage": "LC-11"
+  },
+  {
+    "id": "AT-BOUNDARY",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-12-10T12:00:00Z",
+      "as_of": "2026-12-19T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "LC-R3",
+    "passage": "LC-14"
+  },
+  {
+    "id": "OFFSET",
+    "request": {
+      "question": "Which LABEL-ROLL entry?",
+      "line": "PACK-1",
+      "event": "2026-12-10T17:29:59+05:30",
+      "as_of": "2026-12-16T05:30:00+05:30"
+    },
+    "status": "cited",
+    "edition": "LC-R3",
+    "passage": "LC-11"
+  },
+  {
+    "id": "SECOND-LINE",
+    "request": {
+      "question": "Which form for a roll change?",
+      "line": "PACK-2",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-13T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "P2-LC-R1",
+    "passage": "LC-88"
+  },
+  {
+    "id": "EARLY-SECOND-LINE",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-2",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-02T00:00:00Z"
+    },
+    "status": "no_publication",
+    "edition": null,
+    "passage": null
+  },
+  {
+    "id": "UNKNOWN-LINE",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-9",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-19T00:00:00Z"
+    },
+    "status": "no_publication",
+    "edition": null,
+    "passage": null
+  },
+  {
+    "id": "BEFORE-VALIDITY",
+    "request": {
+      "question": "Which label card is listed for the changeover?",
+      "line": "PACK-1",
+      "event": "2026-11-30T23:59:59Z",
+      "as_of": "2026-12-03T00:00:00Z"
+    },
+    "status": "no_period",
+    "edition": "LC-R1",
+    "passage": null
+  },
+  {
+    "id": "BEFORE-GAP-KNOWN",
+    "request": {
+      "question": "Which tote tag is listed?",
+      "line": "PACK-1",
+      "event": "2026-12-12T00:00:00Z",
+      "as_of": "2026-12-13T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "TAG-R1",
+    "passage": "TAG-BLUE"
+  },
+  {
+    "id": "GAP",
+    "request": {
+      "question": "Which tote tag is listed?",
+      "line": "PACK-1",
+      "event": "2026-12-12T00:00:00Z",
+      "as_of": "2026-12-14T00:00:00Z"
+    },
+    "status": "no_period",
+    "edition": "TAG-R2",
+    "passage": null
+  },
+  {
+    "id": "GAP-START",
+    "request": {
+      "question": "Which tote tag is listed?",
+      "line": "PACK-1",
+      "event": "2026-12-11T00:00:00Z",
+      "as_of": "2026-12-14T00:00:00Z"
+    },
+    "status": "no_period",
+    "edition": "TAG-R2",
+    "passage": null
+  },
+  {
+    "id": "GAP-END",
+    "request": {
+      "question": "Check the tote paperwork",
+      "line": "PACK-1",
+      "event": "2026-12-17T00:00:00Z",
+      "as_of": "2026-12-14T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "TAG-R2",
+    "passage": "TAG-GREEN"
+  },
+  {
+    "id": "FULL-WITHDRAWAL",
+    "request": {
+      "question": "Which tote tag is listed?",
+      "line": "PACK-1",
+      "event": "2026-12-17T00:00:00Z",
+      "as_of": "2026-12-20T00:00:00Z"
+    },
+    "status": "no_period",
+    "edition": "TAG-R3",
+    "passage": null
+  },
+  {
+    "id": "BEFORE-WITHDRAWAL",
+    "request": {
+      "question": "Which tote tag is listed?",
+      "line": "PACK-1",
+      "event": "2026-12-17T00:00:00Z",
+      "as_of": "2026-12-19T23:59:00Z"
+    },
+    "status": "cited",
+    "edition": "TAG-R2",
+    "passage": "TAG-GREEN"
+  },
+  {
+    "id": "SCHEDULED",
+    "request": {
+      "question": "What does the handoff map say?",
+      "line": "PACK-1",
+      "event": "2026-12-18T00:00:00Z",
+      "as_of": "2026-12-07T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "BAY-R1",
+    "passage": "BAY-NORTH"
+  },
+  {
+    "id": "CURRENT",
+    "request": {
+      "question": "Confirm CART parking.",
+      "line": "PACK-1",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-10T00:00:00Z"
+    },
+    "status": "cited",
+    "edition": "BAY-R1",
+    "passage": "BAY-EAST"
+  },
+  {
+    "id": "PREPUBLICATION",
+    "request": {
+      "question": "Find the cart bay.",
+      "line": "PACK-1",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-05T00:00:00Z"
+    },
+    "status": "no_publication",
+    "edition": null,
+    "passage": null
+  },
+  {
+    "id": "AMBIGUOUS",
+    "request": {
+      "question": "Need the label card and tote tag",
+      "line": "PACK-1",
+      "event": "2026-12-11T00:00:00Z",
+      "as_of": "2026-12-16T00:00:00Z"
+    },
+    "status": "ambiguous_topic",
+    "edition": null,
+    "passage": null
+  },
+  {
+    "id": "UNKNOWN-TOPIC",
+    "request": {
+      "question": "Where is lunch?",
+      "line": "PACK-1",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-10T00:00:00Z"
+    },
+    "status": "unknown_topic",
+    "edition": null,
+    "passage": null
+  },
+  {
+    "id": "WORD-BOUNDARY",
+    "request": {
+      "question": "Is this a label cardinality question?",
+      "line": "PACK-1",
+      "event": "2026-12-10T00:00:00Z",
+      "as_of": "2026-12-10T00:00:00Z"
+    },
+    "status": "unknown_topic",
+    "edition": null,
+    "passage": null
+  }
+]
