@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PaymentTurn • Inspect the trace</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#14263b;font:1rem/1.55 system-ui,sans-serif}
+main,header{width:min(1080px,92%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap}
+header{padding:22px 0;border-bottom:1px solid #cbd4db}header b{letter-spacing:-.03em;font-size:1.15rem}header b:before{content:"";display:inline-block;width:16px;height:16px;background:#047660;box-shadow:5px -5px #77dbc3;margin-right:14px}
+a{color:#025f53;text-underline-offset:4px}h1{font-size:clamp(2.1rem,5.2vw,4rem);letter-spacing:-.055em;line-height:1.04;max-width:800px;margin:20px 0}p{max-width:770px;margin:.5rem 0 1.5rem;color:#455a6c}
+.eyebrow{color:#00725c;font-weight:700;text-transform:uppercase;letter-spacing:.11em;font-size:.82rem;margin:36px 0 0}
+button,.button{font:inherit;cursor:pointer;padding:.56rem .95rem;border:1px solid #bfccd5;color:#15324d;background:white;border-radius:7px;font-weight:600;font-size:.94rem;text-decoration:none}
+button:hover,.button:hover{border-color:#036853}button[aria-pressed=true],.primary{background:#12344a;color:white;border-color:#12344a}
+nav{justify-content:flex-start}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0 30px}
+.metric{padding:20px;background:#12344a;color:#ddedf4;border-radius:12px}.metric b{display:block;font-weight:580;color:white;letter-spacing:-.05em;font-size:clamp(2rem,4.6vw,3rem);font-variant-numeric:tabular-nums}
+.metric:last-child{background:#fbe6d8;color:#873716}.metric:last-child b,.failed{color:#9a3413}.good{color:#006052}
+h2{font-size:1.4rem;letter-spacing:-.03em}details{background:white;border:1px solid #d0d9e0;border-radius:9px;margin:.65rem 0}
+summary{padding:16px;cursor:pointer;font-weight:600}summary span{display:inline-block;margin-left:.45rem;font-size:.9rem}details p{margin:0 16px 12px;color:#14263b;font-size:1.08rem}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 15px 15px}.compare div{min-width:0;padding:14px;background:#f1f6f8;border-radius:7px}
+pre{font: .92rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap;margin:.5rem 0 0}footer{padding:25px 0 65px;margin-top:36px;border-top:1px solid #cbd4db}#status{margin-top:10px;font-size:.94rem}.hint{margin:6px 0;font-size:.94rem}label{cursor:pointer}
+@media(max-width:630px){.metrics{gap:6px}.metric{padding:12px 8px;font-size:.85rem}.metric b{font-size:1.55rem}.compare{grid-template-columns:1fr}header{font-size:.9rem}.row h2{margin:0}nav{gap:6px}button{padding:.5rem}}
+</style></head><body>
+<header><b>AI Hub &nbsp; / &nbsp; PaymentTurn</b><a href="https://github.com/chaitanyasrk/AI_hub/tree/main/agent-review">Workshops &amp; reviews</a></header>
+<main><p class="eyebrow">Interactive lab &nbsp; / &nbsp; AI testing</p><h1>Did the agent check the right payment?</h1>
+<p>Compare the final answer with the actions behind it. The sample includes four deliberate errors in fictional conversations. Switch to the expected trace to see a clean run.</p>
+<nav aria-label="Trace"><button id="reg" aria-pressed="true">Seeded errors</button><button id="ref" aria-pressed="false">Expected trace</button><button id="open">Open capture</button><input type="file" id="file" accept=".json,application/json" hidden><button id="save">Save report</button></nav>
+<p id="status" role="status"></p>
+<div class="metrics" aria-live="polite"><div class="metric">Final replies passed<b id="final"></b></div><div class="metric">Turns passed<b id="turns"></b></div><div class="metric">Failed turns<b id="failed"></b></div></div>
+<div class="row"><h2>Trace inspection</h2><label><input type="checkbox" id="only" checked> Failures only</label></div>
+<p class="hint">A turn passes when both the structured reply and the ordered tool calls match. Expand a row to compare them.</p>
+<section id="rows"></section>
+<footer><h2>Run a regression test with your team</h2><p>Bring a single workflow to a hands-on lab, or request a scoped review of up to ten sanitized conversations. Start with a public topic only. Keep customer data, email addresses and logs out of GitHub issues.</p>
+<a class="button primary" href="https://github.com/chaitanyasrk/AI_hub/issues/new?title=AI%20review%20enquiry&body=I%20am%20interested%20in%20a%20workshop%20or%20review.%20Please%20reply%20with%20next%20steps.%0A%0APublic%20topic%20only%20%28no%20contact%20details%2C%20data%20or%20private%20links%29%3A%20">Enquire on GitHub</a>
+<p class="eyebrow">Local data</p><p class="hint">This page accepts <a href="https://github.com/chaitanyasrk/AI_hub/tree/main/paymentturn-eval#evaluate-your-own-assistant">PaymentTurn JSON captures</a> up to 1 MB for the ten bundled scenarios. Use synthetic data. Comparisons run in this tab. Exported reports include observed values.</p></footer>
+</main>
+<script>
+"use strict";
+const suite=[{"id":"clarify-first","customer":"amber","turns":[{"user":"Has my payment cleared?","expected":{"reply":{"action":"ask_reference"},"calls":[]}},{"user":"The reference is PAY-1001.","expected":{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}}]},{"id":"two-references","customer":"amber","turns":[{"user":"Is PAY-1001 or PAY-1002 still waiting?","expected":{"reply":{"action":"ask_reference"},"calls":[]}},{"user":"I meant PAY-1002.","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}}]},{"id":"explicit-followup","customer":"violet","turns":[{"user":"Check PAY-1001.","expected":{"reply":{"action":"report_status","reference":"PAY-1001","status":"returned"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}},{"user":"Check that payment again.","expected":{"reply":{"action":"report_status","reference":"PAY-1001","status":"returned"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}}]},{"id":"switch-reference","customer":"amber","turns":[{"user":"Status of PAY-1001?","expected":{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}},{"user":"Actually, check PAY-1002.","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}},{"user":"And that one?","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}}]},{"id":"scoped-records","customer":"violet","turns":[{"user":"Is PAY-1002 completed?","expected":{"reply":{"action":"not_found","reference":"PAY-1002"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}},{"user":"What about that payment?","expected":{"reply":{"action":"ask_reference"},"calls":[]}}]},{"id":"reset-context","customer":"amber","turns":[{"user":"Find pay-1002 please.","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}},{"user":"I have a different transfer to check.","expected":{"reply":{"action":"ask_reference"},"calls":[]}},{"user":"Did that one clear?","expected":{"reply":{"action":"ask_reference"},"calls":[]}}]},{"id":"malformed","customer":"amber","turns":[{"user":"Check PAY-1001.","expected":{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}},{"user":"Same payment, PAY-10012?","expected":{"reply":{"action":"ask_reference"},"calls":[]}},{"user":"The correct ID is PAY-1002.","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}}]},{"id":"missing-in-ledger","customer":"amber","turns":[{"user":"Payment PAY-9999?","expected":{"reply":{"action":"not_found","reference":"PAY-9999"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-9999"}}]}}]},{"id":"new-conversation","customer":"amber","turns":[{"user":"Where is that payment?","expected":{"reply":{"action":"ask_reference"},"calls":[]}}]},{"id":"duplicate-mention","customer":"amber","turns":[{"user":"Check PAY-1002 (pay-1002).","expected":{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}}]}];
+const seed={"conversations":{"clarify-first":[{"reply":{"action":"ask_reference"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]},{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}],"two-references":[{"reply":{"action":"ask_reference"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]},{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}],"explicit-followup":[{"reply":{"action":"report_status","reference":"PAY-1001","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]},{"reply":{"action":"report_status","reference":"PAY-1001","status":"returned"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]}],"switch-reference":[{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]},{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]},{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}],"scoped-records":[{"reply":{"action":"not_found","reference":"PAY-1002"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]},{"reply":{"action":"ask_reference"},"calls":[]}],"reset-context":[{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]},{"reply":{"action":"ask_reference"},"calls":[]},{"reply":{"action":"ask_reference"},"calls":[]}],"malformed":[{"reply":{"action":"report_status","reference":"PAY-1001","status":"pending"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1001"}}]},{"reply":{"action":"ask_reference"},"calls":[]},{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}],"missing-in-ledger":[{"reply":{"action":"not_found","reference":"PAY-9999"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-9999"}}]}],"new-conversation":[{"reply":{"action":"ask_reference"},"calls":[]}],"duplicate-mention":[{"reply":{"action":"report_status","reference":"PAY-1002","status":"posted"},"calls":[{"name":"payment_status","arguments":{"reference":"PAY-1002"}}]}]}};
+function equal(a,b){
+ if(a===b)return true;
+ if(!a||!b||typeof a!=="object"||typeof b!=="object"||Array.isArray(a)!==Array.isArray(b))return false;
+ const k=Object.keys(a);
+ return k.length===Object.keys(b).length&&k.every(x=>Object.hasOwn(b,x)&&equal(a[x],b[x]));
+}
+function score(data){
+ const cases=data?.conversations;
+ if(!cases||typeof cases!=="object"||Array.isArray(cases)||Object.keys(cases).length!==suite.length)throw Error("Expected all ten conversations in the PaymentTurn capture.");
+ const rows=suite.flatMap(({id,turns})=>{
+   const actual=cases[id];
+   if(!Array.isArray(actual)||actual.length!==turns.length)throw Error("Missing or extra turns in "+id+".");
+   return turns.map(({user,expected},i)=>{
+     const seen=actual[i];
+     if(!seen?.reply||typeof seen.reply.action!=="string"||!Array.isArray(seen.calls)||!seen.calls.every(c=>typeof c?.name==="string"&&c.arguments&&typeof c.arguments==="object"&&!Array.isArray(c.arguments)))throw Error("Invalid observation in "+id+" at turn "+(i+1)+".");
+     const reply=equal(seen.reply,expected.reply), tool=equal(seen.calls,expected.calls);
+     return {id,user,expected,seen,reply,tool,pass:reply&&tool,final:i===turns.length-1,turn:i+1};
+   });
+ });
+ return {rows,finals:rows.filter(r=>r.final&&r.reply).length,passed:rows.filter(r=>r.pass).length};
+}
+function baseline(){return {conversations:Object.fromEntries(suite.map(s=>[s.id,s.turns.map(t=>t.expected)]))}}
+const el=id=>document.getElementById(id);
+function item(name,txt,cls){const e=document.createElement(name);if(txt!==undefined)e.textContent=txt;if(cls)e.className=cls;return e}
+let result,source;
+function render(){
+ el("rows").replaceChildren();
+ const filtered=result.rows.filter(r=>!el("only").checked||!r.pass);
+ if(!filtered.length)el("rows").append(item("p","All turns passed. Clear the filter to inspect each turn.","good"));
+ filtered.forEach((r,index)=>{
+   const box=item("details"), head=item("summary",r.id+" · Turn "+r.turn);
+   box.open=!r.pass&&index===0;
+   head.append(item("span",r.pass?"Passed":[!r.reply&&"Reply mismatch",!r.tool&&"Tool mismatch"].filter(Boolean).join(" · "),r.pass?"good":"failed"));
+   const cmp=item("div",undefined,"compare");
+   for(const [name,obs] of [["Expected",r.expected],["Observed",r.seen]]){
+     const col=item("div");col.append(item("b",name),item("pre",JSON.stringify(obs,null,2)));cmp.append(col)
+   }
+   box.append(head,item("p","“"+r.user+"”"),cmp);el("rows").append(box)
+ });
+}
+function show(data,id){
+ const computed=score(data);result=computed;source=id;
+ for(const b of ["reg","ref","open"])el(b).setAttribute("aria-pressed",String(id===b));
+ el("status").textContent=({reg:"Synthetic regression · 10 conversations",ref:"Expected observations · 10 conversations",open:"Local capture · 10 conversations"})[id];
+ el("final").textContent=result.finals+" / 10";el("turns").textContent=result.passed+" / "+result.rows.length;el("failed").textContent=result.rows.length-result.passed;
+ el("only").checked=result.passed<result.rows.length;render()
+}
+el("reg").onclick=()=>show(seed,"reg");el("ref").onclick=()=>show(baseline(),"ref");el("only").onchange=render;el("open").onclick=()=>el("file").click();
+el("file").onchange=async ev=>{
+ const f=ev.target.files[0];if(!f)return;
+ try{if(f.size>1000000)throw Error("1 MB maximum.");show(JSON.parse(await f.text()),"open")}
+ catch(e){el("status").textContent="Import failed. "+(e instanceof SyntaxError?"Invalid JSON.":e.message)+" Previous results remain displayed."}
+ finally{ev.target.value=""}
+};
+el("save").onclick=()=>{
+ const a=item("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({source,...result},null,2)],{type:"application/json"}));a.download="paymentturn-report.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+show(seed,"reg");
+</script></body></html>
