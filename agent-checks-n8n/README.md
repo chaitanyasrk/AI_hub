@@ -1,5 +1,7 @@
 # Check n8n agent tool calls with four recorded tests
 
+**[Try the four-case n8n challenge →](https://huggingface.co/spaces/chaitanyasrk/n8n-agent-testing)** Check a duplicate refund, a late approval and two lookups. No install, credentials or live actions.
+
 Both agents reply “Order located.” One looks up OR-02 and the other looks up OR-01. A reply-only test misses the difference.
 
 [Download the free workflow JSON](https://github.com/chaitanyasrk/AI_hub/raw/refs/heads/main/agent-checks-n8n/Check-agent-actions.json) · [Try the order ID in a browser](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=orderid)
@@ -43,4 +45,4 @@ Expected first run: 1 pass and 3 intentional failures across 4 cases.
 
 ## Compare two runs
 
-The [optional personal edition on Payhip · US$19 once](https://payhip.com/b/JLZ6T) includes 20 recorded scenarios, baseline and candidate reports, and a Node.js 22+ comparison script. It reports new failures, recoveries and missing checks. The download is for personal, non-commercial use.
+The [optional personal edition on Payhip · US$19 once](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=workflow_guide&utm_campaign=n8n_agent_testing) includes 20 recorded scenarios, baseline and candidate reports, and a Node.js 22+ comparison script. It reports new failures, recoveries and missing checks. The download is for personal, non-commercial use.
