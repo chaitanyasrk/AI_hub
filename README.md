@@ -6,7 +6,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 **[Try the PaymentTurn lab](agent-review/)** · Download the free offline exercise, find the wrong lookup behind a correct answer and export a report. No account or API key required.
 
-**[Try four free checks in your browser](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks)** · Can a chain get better ratings while both branches get worse? Change the review counts, catch an incorrect AI tool call, inspect a payment retry or test a quote discount. [Download the offline examples](https://github.com/chaitanyasrk/AI_hub/raw/refs/heads/main/decision-checks/index.html)
+**[Try four free checks in your browser](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks)** · Can a chain get better ratings while both branches get worse? Change the review counts, catch an incorrect AI tool call, inspect a payment retry or test a quote discount. [See the worked examples and downloads](decision-checks/)
 
 ## Explore the projects
 
