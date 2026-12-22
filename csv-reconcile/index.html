@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Elqyra · CSV Reconcile | Compare orders, refunds and expenses</title>
+<meta name="description" content="Find differences between two CSV reports even when totals match. Explore missing refunds, split payments and repeated IDs with fictional data.">
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162e34;background:#f3f5f0;font:15px/1.5 system-ui,sans-serif;--green:#006858;--line:#dce4df;--ink:#102f33}main,header>div{width:min(1110px,94%);margin:auto}header{background:var(--ink);color:white}header>div,.row,.bar,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header>div{padding:16px 0}.brand{display:flex;align-items:center;gap:12px;font-size:19px;font-weight:700;letter-spacing:-.7px}.mark{width:29px;height:29px;background:linear-gradient(135deg,#bff77a 0 38%,transparent 38% 47%,#43d0ae 47% 71%,transparent 71% 80%,white 80%);border-radius:6px}.badge,.eyebrow,label,.tag,th{font-size:12px;font-weight:700;letter-spacing:.6px}.badge{color:#c3f68c}.eyebrow{color:var(--green);text-transform:uppercase}h1,h2,p{margin:0}h1{font-size:clamp(28px,4.6vw,46px);line-height:1.1;letter-spacing:-.048em;margin:7px 0 10px}h2{font-size:20px;letter-spacing:-.5px}p,small,footer{color:#4c6465}a{color:var(--green);font-weight:650}.intro{margin:32px 0 22px}.bar{justify-content:flex-start;gap:7px}button,select,input,.cta{font:inherit;color:inherit;background:white;border:1px solid #cad6d0;border-radius:9px;padding:9px 13px;max-width:100%;min-width:0}button,.cta{font-size:14px;font-weight:650;cursor:pointer;text-decoration:none}button:hover,.cta:hover{border-color:#238876;background:#e8f7e6;color:var(--ink)}button[aria-pressed=true],.primary{background:var(--green);color:white;border-color:var(--green)}button:disabled{opacity:.45;cursor:default}:focus-visible{outline:3px solid #ec9851;outline-offset:2px}.panel,.stats{border-radius:16px;background:white;border:1px solid var(--line);margin:16px 0;overflow:hidden}.panel{padding:20px}.stats{display:grid;grid-template-columns:repeat(4,1fr);font-variant-numeric:tabular-nums}.stats>div{padding:18px 22px;min-width:0;overflow-wrap:anywhere}.stats>div+div{border-left:1px solid var(--line)}.stats>div:last-child{background:#123d40;color:#ddffac}.stats b{display:block;font-size:clamp(18px,2.6vw,29px);letter-spacing:-.04em}.stats span{font-size:13px;font-weight:550}.insight{display:flex;gap:14px;background:#e2f2db;border-radius:12px;align-items:center;padding:14px 18px;color:#264e3b}.insight b{font-size:20px}.tools{margin:15px 0}input[type=search]{width:185px}table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}td,th{border-bottom:1px solid var(--line);padding:12px 10px}th{color:#516866;background:#f5f8f6}td:first-child,th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}td:first-child{font-weight:650}.sheet{overflow:auto}.tag{border-radius:5px;display:inline-block;padding:3px 8px;background:#ffefdc;color:#924110;letter-spacing:0}.ok{background:#e2f3ec;color:#046353}.miss{color:#94234d;background:#ffe9ef}.detail{text-align:left!important;white-space:normal;background:#f4f8f7;overflow-wrap:anywhere;font-weight:400!important}.detail div{margin:4px}.detail b{color:var(--green)}td button{padding:5px 10px}.pager{margin-top:14px}.offer{background:#103638;color:white;border-radius:16px;margin-top:16px;padding:24px}.offer p{color:#d2e5df;max-width:700px;margin-top:6px}.cta{background:#c7fb86;color:var(--ink);padding:12px 18px;border:none}.offer small{color:#d2e5df}.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.source{min-width:0;overflow-wrap:anywhere;display:grid;gap:10px;align-content:start}.source label{display:grid;gap:4px}.source select,.source input{font:14px system-ui;width:100%}summary{cursor:pointer;font-weight:650}details p{margin:9px 0}#err{color:#98252a;font-weight:600;margin:10px 0;overflow-wrap:anywhere}footer{padding:18px 0 30px;font-size:13px}.muted{font-size:13px}#dataInfo{overflow-wrap:anywhere;max-width:100%;margin:4px 0}.number{color:#9b3d22;font-weight:600}[hidden]{display:none!important}
+@media(max-width:720px){.stats{grid-template-columns:1fr 1fr}.stats>div{padding:13px}.stats>div:nth-child(n+3){border-top:1px solid var(--line)}.columns{grid-template-columns:1fr}.panel{padding:14px}header>div{gap:5px}.intro{margin:22px 0 14px}button,select,input{padding:8px;font-size:13px}.tools>*{flex:auto}.brand{font-size:16px}.offer{padding:17px}.tag{font-size:11px}.bar{gap:6px}.badge{font-size:11px}}
+</style></head><body>
+<header><div><div class="brand"><span class="mark"></span> Elqyra / CSV Reconcile</div><div class="badge">FREE DEMO</div></div></header>
+<main>
+<div class="intro"><div class="eyebrow" id="modeLabel">Practice · fictional records</div><h1 id="title">Same totals. Different records.</h1><p>Compare amounts by reference. Open a row to see which records explain the difference.</p></div>
+<div class="row"><div class="bar" id="samples"></div></div>
+
+<div id="err" role="alert"></div>
+<section id="results">
+<div class="stats" id="stats" aria-live="polite"></div>
+<div class="insight"><b aria-hidden="true">↳</b><span id="tip"></span></div>
+<div class="panel">
+<div class="row"><h2>Review by reference</h2></div>
+<p class="muted" id="dataInfo"></p>
+<div class="bar tools"><select id="status" aria-label="Filter records"><option value="review">Needs review</option><option value="all">All references</option><option value="missing">One side only</option><option value="diff">Amount differs</option><option value="multi">Multiple lines</option><option value="match">Matched</option></select><input type="search" id="find" placeholder="Search reference" aria-label="Search reference"><small id="count"></small></div>
+<div class="sheet"><table><thead id="thead"></thead><tbody id="rows"></tbody></table></div>
+<div class="row pager"><small id="pg"></small><div class="bar"><button id="prev">← Previous</button><button id="next">Next →</button></div></div>
+</div></section>
+<details class="panel"><summary>How are matches decided?</summary><p>Compare the same period and currency on both sides. IDs are case-sensitive and retain leading zeros. Outer spaces are trimmed. Each amount is stored as an exact integer in hundredths. The difference is B minus A. A missing side is treated as zero only for arithmetic and is always flagged, even for a zero amount.</p><p>Repeated references are grouped. Multiple rows are flagged even if the group totals match. Check the source lines for legitimate splits, refunds or possible duplicates. Record numbers start at 2 after the header. Never infer that a payment settled from a match.</p></details>
+<div class="row offer"><div><h2>Compare your own personal records offline</h2><p>Open two CSV files, choose the columns, then save an Excel workbook with the summary, exceptions and original record numbers. One person, non-commercial use only.</p></div><small>Offline edition · Coming soon</small></div>
+<footer><span>Elqyra · Version 1.0 · Personal, non-commercial use only</span><a href="https://github.com/chaitanyasrk/AI_hub/tree/main/csv-reconcile" rel="noopener" target="_blank">Guide on GitHub ↗</a></footer>
+</main><script>
+'use strict';
+const $=id=>document.getElementById(id);
+const examples=[
+['Refunds','Expected','Credited','INR','R-418,1499|R-419,750|R-420,350|R-421,200|R-422,999|R-423,1350.50','R-418,1499|R-419,500|R-420,350|R-421,200|R-422,999|R-423,1350.50|R-424,250','R-419 is short by ₹250. R-424 has an extra ₹250. These cancel in the total. Check the two original references before drawing conclusions.'],
+['Trip expenses','Trip log','Statement','USD','T-12,37.50|T-14,60|T-15,4.25|T-16,14|T-18,0','T-12,37.50|T-14,35|T-14,25|T-15,4.25|T-15,4.25|T-16,14','T-14 is split across two lines. T-15 appears twice, and T-18 is absent even though the amount is zero.'],
+['Order practice','Orders','Receipts','EUR','A01,45|A02,99|A03,35|A03,-5|A04,18|A05,75','A01,45|A02,98.99|A03,30|A04,18|A06,75','A02 differs by one cent. A03 contains a return. A05 and A06 have equal amounts but different IDs. Verify each one independently.']];
+function amount(s){
+ const t=s.trim();if(!/^[+-]?(?:\d{1,14}|\d{1,3}(?:,\d{3}){1,4})(?:\.\d{1,2})?$/.test(t))throw Error('Use a number such as 1250.50 or -5.00 without currency symbols.');
+ const [whole,frac='']=t.replace(/[+,\-]/g,'').split('.');
+ return (BigInt(whole)*100n+BigInt(frac.padEnd(2,'0')))*(t.startsWith('-')?-1n:1n)
+}
+function decimal(n){const v=n<0n?-n:n;return (n<0n?'-':'')+String(v/100n)+'.'+String(v%100n).padStart(2,'0')}
+function fmt(n){return decimal(n).replace(/\B(?=(\d{3})+\.)/g,',')}
+function el(tag,txt,cls){const a=document.createElement(tag);if(txt!=null)a.textContent=txt;if(cls)a.className=cls;return a}
+let report,shown=[],page=0;
+function compare(a,b,currency,A,B,hint,example){
+ const m=new Map(),total=[0n,0n];
+ for(const [side,list] of [a,b].entries())for(const [id,v,num] of list){
+  if(!m.has(id))m.set(id,{id,lines:[[],[]],sum:[0n,0n]});
+  const g=m.get(id);g.lines[side].push({num,v});g.sum[side]+=v;total[side]+=v;
+ }
+ const groups=Array.from(m.values());
+ for(const g of groups){
+  const [l,r]=g.lines;g.delta=g.sum[1]-g.sum[0];g.multi=l.length>1||r.length>1;
+  g.kind=!l.length||!r.length?'missing':g.delta!==0n?'diff':g.multi?'multi':'match';
+  g.label=!l.length?'Only in B':!r.length?'Only in A':g.kind==='diff'?'Amount differs':g.multi?'Check split':'Matched';
+ }
+ const n=groups.filter(g=>g.kind!=='match').length;
+ report={A,B,currency,groups,total};$('err').textContent='';$('results').hidden=false;
+ $('modeLabel').textContent=example?'Practice · fictional records':'Local comparison · '+currency;
+ $('title').textContent=total[0]===total[1]&&groups.some(g=>g.kind==='diff'||g.kind==='missing')?'Same totals. Different records.':n?'Check the flagged references.':'All references match.';
+ $('stats').replaceChildren(...[['A · '+A,fmt(total[0])],['B · '+B,fmt(total[1])],['Net difference',fmt(total[1]-total[0])],['Needs review',n+' / '+groups.length]].map(([title,value],i)=>{const d=el('div');d.append(el('span',title+(i<3?' · '+currency:'')),el('b',value));return d}));
+ $('tip').textContent=hint||(!n?'Every ID occurs once on each side with the same amount. Verify the reporting period and currency.':groups.filter(g=>g.kind==='missing').length+' one-sided IDs, '+groups.filter(g=>g.kind==='diff').length+' amount mismatches and '+groups.filter(g=>g.kind==='multi').length+' equal totals with multiple lines. Check source records before acting.');
+ $('dataInfo').textContent=A+' (A) · '+a.length+' rows   /   '+B+' (B) · '+b.length+' rows   /   '+currency;
+ const tr=el('tr');for(const label of ['Reference','Finding','A · '+A,'B · '+B,'B − A','Details'])tr.append(el('th',label));$('thead').replaceChildren(tr);
+ $('find').value='';$('status').value=n?'review':'all';filter()
+}
+function filter(){
+ const query=$('find').value.toLowerCase(),s=$('status').value;
+ shown=report.groups.filter(g=>g.id.toLowerCase().includes(query)&&(s==='all'||s==='review'&&g.kind!=='match'||g.kind===s||s==='multi'&&g.multi));page=0;render()
+}
+function render(){
+ $('rows').replaceChildren();$('count').textContent=shown.length+' of '+report.groups.length+' references';
+ for(const g of shown.slice(page*20,page*20+20)){
+  const row=el('tr'),flag=el('td'),btn=el('button','View'),cell=el('td');
+  flag.append(el('span',g.label,g.kind==='match'?'tag ok':g.kind==='missing'?'tag miss':'tag'));
+  if(g.multi&&g.kind!=='multi')flag.append(el('small',' · multi-line'));
+  row.append(el('td',g.id),flag,...g.sum.map((v,i)=>el('td',g.lines[i].length?fmt(v):'—')),el('td',fmt(g.delta),g.delta?'number':''),cell);cell.append(btn);
+  const more=el('tr'),detail=el('td',null,'detail');detail.colSpan=6;more.append(detail);more.hidden=true;
+  btn.setAttribute('aria-expanded','false');btn.setAttribute('aria-label','Details for '+g.id);
+  btn.onclick=()=>{more.hidden=!more.hidden;btn.setAttribute('aria-expanded',String(!more.hidden));btn.textContent=more.hidden?'View':'Hide';
+   if(!more.hidden&&!detail.childElementCount)g.lines.forEach((ls,i)=>{const d=el('div');d.append(el('b',(i?report.B:report.A)+' · '),document.createTextNode(ls.length?ls.map(x=>'record '+x.num+' ('+fmt(x.v)+')').join(' + '):'No record'));detail.append(d)})};
+  $('rows').append(row,more)
+ }
+ $('pg').textContent=shown.length?'Page '+(page+1)+' of '+Math.ceil(shown.length/20):'No rows match this filter.';$('prev').disabled=page===0;$('next').disabled=(page+1)*20>=shown.length;
+}
+$('prev').onclick=()=>{page--;render()};$('next').onclick=()=>{page++;render()};$('find').oninput=filter;$('status').onchange=filter;
+function sample(i){
+ const [name,A,B,c,a,b,hint]=examples[i];const make=s=>s.split('|').map((r,i)=>{const [id,v]=r.split(',');return [id,amount(v),i+2]});
+ Array.from($('samples').children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ if($('input'))$('input').hidden=true;compare(make(a),make(b),c,A,B,hint,true)
+}
+examples.forEach(([name],i)=>{let b=el('button',name);b.onclick=()=>sample(i);$('samples').append(b)});
+
+sample(0);
+</script></body></html>
