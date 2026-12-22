@@ -19,7 +19,7 @@ summary{padding:16px;cursor:pointer;font-weight:600}summary span{display:inline-
 pre{font: .92rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere;white-space:pre-wrap;margin:.5rem 0 0}footer{padding:25px 0 65px;margin-top:36px;border-top:1px solid #cbd4db}#status{margin-top:10px;font-size:.94rem}.hint{margin:6px 0;font-size:.94rem}label{cursor:pointer}
 @media(max-width:630px){.metrics{gap:6px}.metric{padding:12px 8px;font-size:.85rem}.metric b{font-size:1.55rem}.compare{grid-template-columns:1fr}header{font-size:.9rem}.row h2{margin:0}nav{gap:6px}button{padding:.5rem}}
 </style></head><body>
-<header><b>AI Hub &nbsp; / &nbsp; PaymentTurn</b><a href="https://github.com/chaitanyasrk/AI_hub/tree/main/agent-review">Workshops &amp; reviews</a></header>
+<header><b>AI Hub &nbsp; / &nbsp; PaymentTurn</b><a href="https://github.com/chaitanyasrk/AI_hub/tree/main/agent-review">Lab guide</a></header>
 <main><p class="eyebrow">Interactive lab &nbsp; / &nbsp; AI testing</p><h1>Did the agent check the right payment?</h1>
 <p>Compare the final answer with the actions behind it. The sample includes four deliberate errors in fictional conversations. Switch to the expected trace to see a clean run.</p>
 <nav aria-label="Trace"><button id="reg" aria-pressed="true">Seeded errors</button><button id="ref" aria-pressed="false">Expected trace</button><button id="open">Open capture</button><input type="file" id="file" accept=".json,application/json" hidden><button id="save">Save report</button></nav>
@@ -28,8 +28,7 @@ pre{font: .92rem/1.55 ui-monospace,monospace;overflow-wrap:anywhere;white-space:
 <div class="row"><h2>Trace inspection</h2><label><input type="checkbox" id="only" checked> Failures only</label></div>
 <p class="hint">A turn passes when both the structured reply and the ordered tool calls match. Expand a row to compare them.</p>
 <section id="rows"></section>
-<footer><h2>Run a regression test with your team</h2><p>Bring a single workflow to a hands-on lab, or request a scoped review of up to ten sanitized conversations. Start with a public topic only. Keep customer data, email addresses and logs out of GitHub issues.</p>
-<a class="button primary" href="https://github.com/chaitanyasrk/AI_hub/issues/new?title=AI%20review%20enquiry&body=I%20am%20interested%20in%20a%20workshop%20or%20review.%20Please%20reply%20with%20next%20steps.%0A%0APublic%20topic%20only%20%28no%20contact%20details%2C%20data%20or%20private%20links%29%3A%20">Enquire on GitHub</a>
+<footer><h2>Test your own capture</h2><p>Choose <b>Open capture</b> to check a run against the bundled cases. Use <b>Save report</b> to keep the findings as JSON.</p>
 <p class="eyebrow">Local data</p><p class="hint">This page accepts <a href="https://github.com/chaitanyasrk/AI_hub/tree/main/paymentturn-eval#evaluate-your-own-assistant">PaymentTurn JSON captures</a> up to 1 MB for the ten bundled scenarios. Use synthetic data. Comparisons run in this tab. Exported reports include observed values.</p></footer>
 </main>
 <script>
