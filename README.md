@@ -4,7 +4,7 @@
 
 A collection of runnable Python projects that use LangGraph and LangChain to answer practical engineering questions. Start with a support ticket, a supplier notice, a payment inquiry, or a clinic handbook question. Each project includes the data, code, and tests you need to follow the result back to its source. The demos run locally with fictional data and require no API key.
 
-**[Try the PaymentTurn lab](agent-review/)** · Inspect a wrong lookup behind a correct answer, download the offline exercise, or [enquire about a workshop or workflow review](agent-review/#work-with-your-team).
+**[Try the PaymentTurn lab](agent-review/)** · Download the free offline exercise, find the wrong lookup behind a correct answer and export a report. No account or API key required.
 
 ## Explore the projects
 
