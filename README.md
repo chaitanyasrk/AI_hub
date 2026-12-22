@@ -6,7 +6,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 ## Try an example in your browser
 
-**[Agent checks for n8n](agent-checks-n8n/)** · [Try a wrong order ID](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=orderid) or [download the free four-case workflow](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff/resolve/main/AI-Hub-Agent-Checks-Preview.zip?download=true). See why “Order located” can pass a reply check while the agent uses the wrong ID. The [optional 20-case personal edition](https://payhip.com/b/JLZ6T) adds a release comparison. Test the free JSON in your n8n instance first.
+**[Can you spot a duplicate refund?](https://huggingface.co/spaces/chaitanyasrk/n8n-agent-testing)** Test four n8n agent traces in your browser. [Read the setup guide](agent-checks-n8n/) or [download the free four-case workflow](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff/resolve/main/AI-Hub-Agent-Checks-Preview.zip?download=true). See why “Order located” can pass a reply check while the agent uses the wrong ID. The [optional 20-case personal edition](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=hub&utm_campaign=n8n_agent_testing) adds a release comparison. Test the free JSON in your n8n instance first.
 
 **[Price Release AI Audit](https://huggingface.co/spaces/chaitanyasrk/price-release-ai-audit)** lets you test three wholesale price lists. Try a tenfold price cut that passes every tier check, then move from nine units to ten to see a bill fall. [Follow the calculations and CSV examples](price-release-ai-audit/)
 
