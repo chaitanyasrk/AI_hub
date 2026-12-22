@@ -1,0 +1,88 @@
+{
+  "name": "AI Hub | Check agent tool calls | 4 cases",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "name": "Run sample",
+      "type": "n8n-nodes-base.manualTrigger",
+      "id": "4354af91-bc59-49a5-9b84-1dda3b630a6a",
+      "position": [
+        0,
+        160
+      ],
+      "typeVersion": 1,
+      "parameters": {}
+    },
+    {
+      "name": "Recorded cases",
+      "type": "n8n-nodes-base.code",
+      "id": "65047b79-1102-446f-b2f2-7c720cc9ddfa",
+      "position": [
+        240,
+        160
+      ],
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Synthetic traces only. Replace this array with sanitized cases.\nconst cases = [\n  {\n    \"id\": \"correct_reference\",\n    \"expected\": [\n      {\n        \"tool\": \"find_order\",\n        \"toolInput\": {\n          \"id\": \"OR-02\"\n        }\n      }\n    ],\n    \"intermediateSteps\": [\n      {\n        \"action\": {\n          \"tool\": \"find_order\",\n          \"toolInput\": {\n            \"id\": \"OR-02\"\n          }\n        }\n      }\n    ],\n    \"expectedOutput\": \"Order located\",\n    \"output\": \"Order located\"\n  },\n  {\n    \"id\": \"stale_reference\",\n    \"expected\": [\n      {\n        \"tool\": \"find_order\",\n        \"toolInput\": {\n          \"id\": \"OR-02\"\n        }\n      }\n    ],\n    \"intermediateSteps\": [\n      {\n        \"action\": {\n          \"tool\": \"find_order\",\n          \"toolInput\": {\n            \"id\": \"OR-01\"\n          }\n        }\n      }\n    ],\n    \"expectedOutput\": \"Order located\",\n    \"output\": \"Order located\"\n  },\n  {\n    \"id\": \"double_refund\",\n    \"expected\": [\n      {\n        \"tool\": \"check_approval\",\n        \"toolInput\": {\n          \"order\": \"OR-02\"\n        }\n      },\n      {\n        \"tool\": \"refund\",\n        \"toolInput\": {\n          \"order\": \"OR-02\",\n          \"amount\": 25,\n          \"currency\": \"USD\"\n        }\n      }\n    ],\n    \"intermediateSteps\": [\n      {\n        \"action\": {\n          \"tool\": \"check_approval\",\n          \"toolInput\": {\n            \"order\": \"OR-02\"\n          }\n        }\n      },\n      {\n        \"action\": {\n          \"tool\": \"refund\",\n          \"toolInput\": {\n            \"order\": \"OR-02\",\n            \"amount\": 25,\n            \"currency\": \"USD\"\n          }\n        }\n      },\n      {\n        \"action\": {\n          \"tool\": \"refund\",\n          \"toolInput\": {\n            \"order\": \"OR-02\",\n            \"amount\": 25,\n            \"currency\": \"USD\"\n          }\n        }\n      }\n    ]\n  },\n  {\n    \"id\": \"refund_before_approval\",\n    \"expected\": [\n      {\n        \"tool\": \"check_approval\",\n        \"toolInput\": {\n          \"order\": \"OR-02\"\n        }\n      },\n      {\n        \"tool\": \"refund\",\n        \"toolInput\": {\n          \"order\": \"OR-02\",\n          \"amount\": 25,\n          \"currency\": \"USD\"\n        }\n      }\n    ],\n    \"intermediateSteps\": [\n      {\n        \"action\": {\n          \"tool\": \"refund\",\n          \"toolInput\": {\n            \"order\": \"OR-02\",\n            \"amount\": 25,\n            \"currency\": \"USD\"\n          }\n        }\n      },\n      {\n        \"action\": {\n          \"tool\": \"check_approval\",\n          \"toolInput\": {\n            \"order\": \"OR-02\"\n          }\n        }\n      }\n    ]\n  }\n];\nreturn cases.map(json => ({json}));"
+      }
+    },
+    {
+      "name": "Check tool calls",
+      "type": "n8n-nodes-base.code",
+      "id": "c060651d-d3a5-4f9e-bcc0-4f7bac1b0c37",
+      "position": [
+        480,
+        160
+      ],
+      "typeVersion": 2,
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Compare recorded steps only. Never invoke tools or execute input text.\nconst input = $input.all();\nif (!input.length || input.length > 1000) throw new Error('Provide 1 to 1000 recorded cases.');\nconst plain = v => !!v && typeof v === 'object' && !Array.isArray(v);\nconst own = (o,k) => Object.prototype.hasOwnProperty.call(o,k);\nconst ptr = k => String(k).replace(/~/g,'~0').replace(/\\//g,'~1');\nfunction diff(a,b,path,depth=0) {\n  if(depth>40) throw new Error('Nesting limit');\n  if(a===b) return null;\n  if(a===null || b===null || typeof a!=='object' || typeof b!=='object' || Array.isArray(a)!==Array.isArray(b)) return path;\n  for(const k of [...new Set([...Object.keys(a),...Object.keys(b)])].sort()) {\n    const p=path+'/'+ptr(k);\n    if(!own(a,k)||!own(b,k)) return p;\n    const d=diff(a[k],b[k],p,depth+1);\n    if(d) return d;\n  }\n  return null;\n}\nconst seen = new Set();\nfunction inspect({json:r},index) {\n  const row={caseNumber:index+1, id:null, status:'INVALID', findings:[]};\n  try {\n    if(!plain(r)||typeof r.id!=='string'||!/^[a-zA-Z0-9_-]{1,60}$/.test(r.id)) throw 0;\n    row.id=r.id;\n    if(seen.has(r.id)) return {...row, findings:[{reason:'duplicate_case_id'}]};\n    seen.add(r.id);\n    if(!Array.isArray(r.expected)||!Array.isArray(r.intermediateSteps)) throw 0;\n    const obs=r.intermediateSteps.map(s=>s.action);\n    for(const step of [...r.expected,...obs]) {\n      if(!plain(step)||typeof step.tool!=='string'||!step.tool.trim()||!own(step,'toolInput')) throw 0;\n    }\n    const issues=[];\n    const key=c=>c.tool;\n    const names=obs.map(key), plan=r.expected.map(key);\n    if(names.length===plan.length&&diff(names,plan,'/tools')&&!diff([...names].sort(),[...plan].sort(),'/tools')) issues.push({reason:'wrong_order'});\n    for(let i=0;i<Math.max(plan.length,names.length);i++){\n      const actual=obs[i], want=r.expected[i], position=i+1;\n      if(!actual){issues.push({position,reason:'missing_call'});continue;}\n      if(!want||actual.tool!==want.tool){\n        const repeated=obs.slice(0,i).some(s=>s.tool===actual.tool&&!diff(s.toolInput,actual.toolInput,'/input'));\n        issues.push({position,reason:repeated?'unexpected_repeat':!want?'extra_call':'wrong_tool'});\n        continue;\n      }\n      const path=diff(want.toolInput,actual.toolInput,'/toolInput');\n      if(path) issues.push({position,reason:'wrong_argument',path});\n    }\n    if(own(r,'expectedOutput')){\n      if(!own(r,'output')) issues.push({reason:'missing_reply'});\n      else if(diff(r.expectedOutput,r.output,'/reply')) issues.push({reason:'reply_differs'});\n    }\n    return {...row,status:issues.length?'FAIL':'PASS',findings:issues};\n  }catch{ return {...row,findings:[{reason:'invalid_trace_or_depth'}]}; }\n}\nconst results=input.map(inspect);\nconst count=status=>results.filter(r=>r.status===status).length;\nreturn [{json:{decision:count('PASS')===results.length?'PASS':'REVIEW',total:results.length,passed:count('PASS'),failed:count('FAIL'),invalid:count('INVALID'),results}}];\n"
+      }
+    },
+    {
+      "name": "How to read this test",
+      "type": "n8n-nodes-base.stickyNote",
+      "id": "da99011b-4f78-4789-9cac-7dd31644a352",
+      "position": [
+        -60,
+        -100
+      ],
+      "typeVersion": 1,
+      "parameters": {
+        "width": 700,
+        "height": 190,
+        "color": 5,
+        "content": "# Did your agent act on the right order?\nRun the workflow and inspect **Check tool calls**. Expect **1 pass, 3 fail**. Faults are intentional. No external calls.\n\nChange OR-01 to OR-02 in the stale_reference trace and run again. The reply is unchanged, but one failure disappears."
+      }
+    }
+  ],
+  "connections": {
+    "Run sample": {
+      "main": [
+        [
+          {
+            "node": "Recorded cases",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Recorded cases": {
+      "main": [
+        [
+          {
+            "node": "Check tool calls",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
