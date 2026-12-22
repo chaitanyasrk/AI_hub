@@ -6,6 +6,8 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 ## Try an example in your browser
 
+**[Price Release AI Audit](https://huggingface.co/spaces/chaitanyasrk/price-release-ai-audit)** lets you test three wholesale price lists. Try a tenfold price cut that passes every tier check, then move from nine units to ten to see a bill fall. [Follow the calculations and CSV examples](price-release-ai-audit/)
+
 **[Tool Call Diff](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff)** compares expected and observed JSON. Try a [wrong payment ID](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=reference), a [duplicate lookup](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=duplicate) or [reordered calls](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=order). No API key or installation required. [Read the comparison guide](tool-call-diff/)
 
 [20-turn PaymentTurn lab](agent-review/) · [Payment retry check](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=retry) · [Gross margin calculator](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=quote) · [Review trends by branch](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=reviews) · [Worked examples](decision-checks/)
