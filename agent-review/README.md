@@ -32,6 +32,8 @@ The scores describe these fixtures only. Matching structured fields cannot estab
 
 ## Try the lookup in your browser
 
-[Open the free interactive checks](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks) and select **AI tool calls**. Change the lookup to `PAY-1002`, then add a second call. The final answer stays the same. Watch which test fails and why.
+[Open the AI tool call example](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=agent). Change the lookup to `PAY-1002`, then add a second call. The final answer stays the same. Watch which test fails and why.
+
+[Inspect the same wrong ID in Tool Call Diff](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=reference). Replace either side with a redacted call list to see where the first argument differs.
 
 The lab above covers ten fixed scenarios. To evaluate your own scenarios, [preview Agent Regression Kit on Payhip](https://payhip.com/b/5b1u0). The optional US$29 download checks structured JSON traces against a custom test suite and can compare a baseline. It runs offline and checks replies and ordered tool calls by exact match.

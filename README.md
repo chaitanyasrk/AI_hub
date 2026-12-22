@@ -4,9 +4,11 @@
 
 A collection of runnable Python projects that use LangGraph and LangChain to answer practical engineering questions. Start with a support ticket, a supplier notice, a payment inquiry, or a clinic handbook question. Each project includes the data, code, and tests you need to follow the result back to its source. The demos run locally with fictional data and require no API key.
 
-**[Try the PaymentTurn lab](agent-review/)** · Download the free offline exercise, find the wrong lookup behind a correct answer and export a report. No account or API key required.
+## Try an example in your browser
 
-**[Try four free checks in your browser](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks)** · Can a chain get better ratings while both branches get worse? Change the review counts, catch an incorrect AI tool call, inspect a payment retry or test a quote discount. [See the worked examples and downloads](decision-checks/)
+**[Tool Call Diff](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff)** compares expected and observed JSON. Try a [wrong payment ID](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=reference), a [duplicate lookup](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=duplicate) or [reordered calls](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=order). No API key or installation required. [Read the comparison guide](tool-call-diff/)
+
+[20-turn PaymentTurn lab](agent-review/) · [Payment retry check](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=retry) · [Gross margin calculator](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=quote) · [Review trends by branch](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=reviews) · [Worked examples](decision-checks/)
 
 ## Explore the projects
 

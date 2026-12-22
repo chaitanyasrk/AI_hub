@@ -4,6 +4,10 @@ A sales rep increases a quote line from eight sensor kits to twelve. The unit pr
 
 The project uses a fictional all-units price book for a Conga CPQ support scenario. A LangGraph coordinator decides whether to delegate the question. A separately runnable Python specialist exposes one LangChain pricing tool through the Agent2Agent (A2A) protocol. Both run locally without API keys or a live CPQ tenant.
 
+### What margin does the lower unit price leave?
+
+[Open the free gross margin calculator](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=quote). Use a list price of 100 and a 10% line discount to reproduce the 90 unit price. With an illustrative unit cost of 64, the gross margin is 28.9%. Change the floor to 30% and inspect the minimum price. The calculator works on one line and does not run the A2A workflow.
+
 ## Run the example
 
 From the project directory with Python 3.12 and uv 0.13.13 installed, run the demo.

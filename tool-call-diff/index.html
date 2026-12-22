@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; img-src data:; form-action 'none'; base-uri 'none'; object-src 'none'">
+<title>Tool Call Diff | Compare LLM function calls and MCP arguments</title>
+<meta name="description" content="Find the first changed argument, missing lookup or extra function call in two JSON traces. Test ordered and unordered matching in your browser.">
+<style>
+:root{--ink:#201e35;--mute:#605e71;--rule:#d7d6dd;--paper:#f9f9f6;--plum:#4a349e;--ok:#076950;--bad:#a3391a;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.45 'Segoe UI',system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:0 30px 26px}h1,h2,p{margin:0}a{color:var(--plum);text-underline-offset:3px}
+.top,.row,.choice,.switch,footer{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}.top,footer,.row{justify-content:space-between}.top{border-bottom:1px solid var(--rule);padding:14px 0;font-size:14px}.brand{display:flex;gap:10px;align-items:center;font-weight:750;letter-spacing:-.035em;font-size:18px}.brand svg{width:32px;height:28px}.top span,small,footer{color:var(--mute)}small{font-size:13px}h1{font-size:clamp(36px,5.2vw,64px);letter-spacing:-.065em;line-height:1.1;margin:24px 0 8px}header p{font-size:clamp(16px,1.7vw,19px);max-width:75ch;color:#494858}
+button,textarea,input{font:inherit;color:inherit}button,.cta{cursor:pointer;border:1px solid var(--rule);border-radius:7px;background:#fff;padding:9px 14px;font-size:14px;font-weight:620;line-height:1.4}button:hover{border-color:var(--plum);background:#eeeafc}button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid #856deb;outline-offset:3px}.choice{gap:7px;margin:21px 0 10px}.choice button{flex:0 1 auto}#hint{min-height:24px;color:var(--mute);font-size:14px;margin:5px 0 15px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:16px}.pane{border:1px solid #d2d1d9;background:#fff;border-radius:10px;min-width:0;overflow:hidden}.pane label{padding:10px 16px;background:#f0eef9;border-bottom:1px solid var(--rule);font-weight:650}.pane:last-child label{background:#eeedf0}.pane small{font:13px var(--mono)}
+textarea{display:block;resize:vertical;background:#fff;border:0;width:100%;padding:14px 16px;min-height:156px;height:190px;max-height:70vh;font:14px/1.52 var(--mono);tab-size:2;overflow-wrap:anywhere;white-space:pre-wrap}textarea:focus-visible{outline-offset:-3px}
+.switch{padding:13px 0;justify-content:space-between;font-size:14px}.switch label{display:flex;gap:7px;align-items:center;cursor:pointer}.switch button{font-size:13px;padding:6px 11px}.switch div{display:flex;flex-wrap:wrap;gap:7px}input[type=checkbox]{width:17px;height:17px;accent-color:var(--plum);margin:0}
+#result{border-left:4px solid var(--bad);padding:16px 20px;background:#fff0e9;border-radius:0 9px 9px 0;overflow-wrap:anywhere}
+#result.pass{border-color:var(--ok);background:#e4f5ed}#result.invalid{border-color:#7e6398;background:#efebf6}#result h2{font-size:21px;letter-spacing:-.025em;color:var(--bad)}.pass h2{color:var(--ok)!important}.invalid h2{color:var(--plum)!important}
+#why{margin-top:5px;font-size:15px}#path{display:block;margin:9px 0 4px;font:14px var(--mono)}#values{margin-top:12px;font:15px/1.45 var(--mono)}#values div{background:#ffffffbc;padding:9px 12px;border-radius:6px}#values b{display:block;color:var(--mute);font:13px/1.5 system-ui,sans-serif}#values span{white-space:pre-wrap;unicode-bidi:plaintext}code{font-family:var(--mono)}[hidden]{display:none!important}#info{font-size:13px;color:var(--mute);margin:10px 0 17px}
+details{border-block:1px solid var(--rule);font-size:14px}details p{margin:0 0 12px;max-width:95ch}summary{cursor:pointer;padding:12px 0;font-weight:650;color:var(--plum)}.paid{background:var(--ink);color:white;margin:18px 0;padding:22px 24px;border-radius:10px;flex-wrap:nowrap}.paid h2{font-size:21px;letter-spacing:-.03em}.paid p{max-width:66ch;color:#dfdceb;margin-top:6px;font-size:14px}.cta{display:inline-block;background:#d2f9a2;color:var(--ink);border:0;white-space:nowrap;text-decoration:none;padding:12px 16px}.cta:hover{background:#ecffcf}footer{font-size:14px;padding:6px 0}
+@media(max-width:700px){main{padding:0 15px 20px}.split{grid-template-columns:minmax(0,1fr);gap:10px}.choice button{padding:7px 10px;font-size:13px}.paid{flex-wrap:wrap}.top span{display:none}textarea{height:142px;min-height:110px;font-size:13px}.paid,#result{padding:15px}h1{margin-top:18px}.switch label{font-size:13px}}
+</style>
+</head><body><main>
+<nav class="top"><div class="brand"><svg viewBox="0 0 38 30" aria-hidden="true"><path d="M3 6h10c7 0 7 18 14 18h8M3 24h10C20 24 20 6 27 6h8" stroke="#5746b0" stroke-width="3" fill="none"/><circle cx="4" cy="6" r="4" fill="#5746b0"/><circle cx="34" cy="24" r="4" fill="#bd461e"/><circle cx="34" cy="6" r="4" fill="#097857"/></svg>AI Hub</div><span>Local comparison · No API key</span><a href="https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks" target="_blank" rel="noopener">More free tools ↗</a></nav>
+<header><h1>Tool Call Diff</h1><p>Did your agent call the right tool with the right arguments? Compare two JSON traces and see the first mismatch.</p></header>
+<div class="choice" id="examples" role="group" aria-label="Load an example and replace both inputs"></div>
+<p id="hint"></p>
+<div class="split">
+<div class="pane"><label class="row" for="wanted">Expected <small id="nw"></small></label><textarea id="wanted" aria-label="Expected calls as JSON" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Paste expected calls, or []"></textarea></div>
+<div class="pane"><label class="row" for="got">Observed <small id="ng"></small></label><textarea id="got" aria-label="Observed calls as JSON" spellcheck="false" autocomplete="off" autocapitalize="off" placeholder="Paste observed calls, or []"></textarea></div>
+</div>
+<div class="switch"><label><input id="unordered" type="checkbox">Ignore call order, keep counts</label><div><button id="format">Format JSON</button><button id="clear">Clear</button><button id="save">Save comparison</button></div></div>
+<section id="result" aria-live="polite" aria-atomic="true"><h2 id="status"></h2><p id="why"></p><code id="path"></code><div id="values" class="split"><div><b id="labelA"></b><span id="old"></span></div><div><b id="labelB"></b><span id="new"></span></div></div></section>
+<p id="info">Use redacted data. Inputs stay in this page. Saving creates a local JSON file with both normalized traces. Choosing an example replaces both inputs.</p>
+<details><summary>Supported JSON formats and limits</summary>
+<p>Paste one call, an array, or an object containing <code>calls</code> or <code>tool_calls</code>. Each call needs a name and an argument object under <code>arguments</code>, <code>args</code> or <code>input</code>. A JSON-encoded argument string is accepted. Use <code>{}</code> for an explicit zero-argument call and <code>[]</code> for no calls.</p>
+<p>Supports nested <code>function</code> objects and MCP <code>tools/call</code> requests. Extract the calls first from mixed transcripts. Only names and arguments count. Reply text, IDs outside arguments and tool outputs are ignored. Object key order is ignored. Array order within arguments always matters.</p>
+<p>Up to 32 calls and 32,768 characters per side. Maximum nesting depth is 22. Standard JavaScript JSON number precision applies. Use strings for long IDs and precise decimals. Duplicate object keys keep the last value. Call indexes in paths start at zero. With order ignored, the first unmatched calls on each side are paired for inspection.</p>
+<p>No tool runs, uploads or model requests. A match only covers what you supplied. It cannot verify the accuracy or completeness of the log.</p></details>
+<section class="paid row"><div><h2>Run the check across a release</h2><p>Agent Regression Kit compares replies and ordered calls across up to 1,000 cases in its own JSON format. Includes an offline browser app, a Node.js runner and baseline comparisons. Review the sample format first.</p></div><a class="cta" href="https://payhip.com/b/5b1u0" target="_blank" rel="noopener">See the kit · US$29 ↗</a></section>
+<footer><a href="https://github.com/chaitanyasrk/AI_hub/tree/main/agent-review" target="_blank" rel="noopener">Explore the free 20-turn lab ↗</a><a id="share" target="_blank" rel="noopener">Open original example ↗</a></footer>
+<noscript>Enable JavaScript to compare calls.</noscript>
+</main><script>
+'use strict';
+const own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+const record=x=>x!==null&&typeof x==='object'&&!Array.isArray(x);
+function stop(message){throw new Error(message)}
+function checked(x,n=0){
+ if(n>22)stop('Use at most 22 nesting levels.');
+ if(typeof x==='number'&&(!Number.isFinite(x)||(Number.isInteger(x)&&!Number.isSafeInteger(x))))stop('Put large numeric IDs in quotes and use finite numbers.');
+ if(x&&typeof x==='object')for(const value of Object.values(x))checked(value,n+1);
+ return x;
+}
+function parse(text){
+ if(!text.trim())stop('Enter JSON, or [] for no calls.');
+ if(text.length>32768)stop('Use at most 32,768 characters per side.');
+ let x;try{x=JSON.parse(text)}catch{stop('Invalid JSON. Check commas, brackets and double quotes.')}
+ return checked(x);
+}
+function normalize(item,i){
+ const prefix='Call '+(i+1)+' · ';
+ if(!record(item))stop(prefix+'Expected a call object.');
+ let f=item;
+ if(own(item,'function')){
+  if(!record(item.function)||own(item,'name'))stop(prefix+'Ambiguous function record.');
+  f=item.function;
+ }else if(own(item,'method')){
+  if(item.method!=='tools/call'||!record(item.params))stop(prefix+'Expected an MCP tools/call request.');
+  f=item.params;
+ }
+ if(typeof f.name!=='string'||!f.name.trim()||f.name.length>200)stop(prefix+'Supply a name of 1–200 characters.');
+ const fields=['arguments','args','input'].filter(k=>own(f,k));
+ if(fields.length!==1)stop(prefix+'Use one of arguments, args or input. Use {} for no arguments.');
+ let args=f[fields[0]];
+ if(typeof args==='string')args=parse(args);
+ if(!record(args))stop(prefix+'Arguments must be a JSON object.');
+ return {name:f.name,arguments:args};
+}
+function readCalls(text){
+ let v=parse(text);
+ if(record(v)&&(own(v,'calls')||own(v,'tool_calls'))){
+  if(own(v,'calls')&&own(v,'tool_calls'))stop('Choose one call list.');
+  v=own(v,'calls')?v.calls:v.tool_calls;
+  if(!Array.isArray(v))stop('Expected an array in the call list.');
+ }
+ if(!Array.isArray(v))v=[v];
+ if(v.length>32)stop('Use at most 32 calls per side.');
+ return v.map(normalize);
+}
+function stable(v){
+ if(Array.isArray(v))return '['+v.map(stable).join(',')+']';
+ if(record(v))return '{'+Object.keys(v).sort().map(k=>JSON.stringify(k)+':'+stable(v[k])).join(',')+'}';
+ return JSON.stringify(v);
+}
+const escPath=k=>String(k).replace(/~/g,'~0').replace(/\//g,'~1');
+function first(a,b,path){
+ if(a===b)return null;
+ if((record(a)&&record(b))||(Array.isArray(a)&&Array.isArray(b))){
+  let keys=Array.isArray(a)?Array.from({length:Math.max(a.length,b.length)},(_,i)=>i):[...new Set([...Object.keys(a),...Object.keys(b)])].sort();
+  for(const k of keys){
+   const d=first(own(a,k)?a[k]:undefined,own(b,k)?b[k]:undefined,path+'/'+escPath(k));
+   if(d)return d;
+  }
+  return null;
+ }
+ return {path,expected:a,actual:b};
+}
+function compare(a,b,loose){
+ const aa=a.map(stable),bb=b.map(stable);
+ const taken=new Set(),pairs=[],left=[];
+ for(const [i,key] of aa.entries()){
+  let j=bb.findIndex((v,j)=>v===key&&!taken.has(j));
+  if(j<0)left.push(i);
+  else {taken.add(j);pairs.push([i,j])}
+ }
+ const right=bb.map((_,j)=>j).filter(j=>!taken.has(j));
+ const strict=aa.length===bb.length&&aa.every((v,i)=>v===bb[i]);
+ const sameBag=!left.length&&!right.length;
+ const pass=loose?sameBag:strict;
+ const repeat=right.filter(j=>bb.indexOf(bb[j])!==j);
+ let diff=null;
+ if(!pass){
+  let i=loose?left[0]:aa.findIndex((k,i)=>k!==bb[i]);
+  if(i===-1)i=aa.length;
+  let j=loose?right[0]:i;
+  const prev=a[i],next=b[j];
+  if(!prev||!next)diff={expected:prev,actual:next,path:'/calls/'+(prev?i:j)};
+  else if(prev.name!==next.name)diff={expected:prev.name,actual:next.name,path:'/calls/'+i+'/name'};
+  else diff=first(prev.arguments,next.arguments,'/calls/'+i+'/arguments');
+  diff.slots=[prev?i+1:null,next?j+1:null];
+ }
+ return {pass,strict,sameBag,repeat,left,right,pairs,diff};
+}
+const call=(name,args)=>({name,arguments:args});
+const expected=call('payment_status',{reference:'PAY-1002'});
+const lookup=call('stock',{sku:'S-14'}),quote=call('quote',{sku:'S-14',units:3});
+const examples={
+ reference:{title:'Wrong ID',hint:'The user corrected the payment ID. Which reference did the agent actually look up?',a:[expected],b:[call('payment_status',{reference:'PAY-1001'})]},
+ duplicate:{title:'Duplicate call',hint:'The agent repeated a lookup. Switching off order checks should still catch the extra call.',a:[expected],b:[expected,expected]},
+ order:{title:'Reordered calls',hint:'Both tools ran. Try ignoring order, then decide whether these two calls could run in parallel.',a:[lookup,quote],b:[quote,lookup]},
+ empty:{title:'No call expected',hint:'The agent should ask for the missing reference before looking anything up.',a:[],b:[expected]},
+ formats:{title:'Different formats',hint:'A nested function record and an MCP request carry the same tool name and inputs.',a:[{type:'function',function:{name:'stock',arguments:'{"sku":"S-14"}'}}],b:[{jsonrpc:'2.0',method:'tools/call',params:{name:'stock',arguments:{sku:'S-14'}}}]}
+};
+
+const el=id=>document.getElementById(id);
+const text=(id,value)=>{el(id).textContent=value};
+const pretty=v=>JSON.stringify(v,null,2);
+const count=n=>n+' call'+(n===1?'':'s');
+let report=null;
+function paint(){
+ const loose=el('unordered').checked;
+ const read=(id,n,side)=>{
+  try{const rows=readCalls(el(id).value);text(n,count(rows.length));return rows}
+  catch(e){text(n,'Check JSON');throw new Error(side+' · '+e.message)}
+ };
+ el('values').hidden=true;el('path').hidden=true;
+ for(const id of ['old','new','labelA','labelB','path'])text(id,'');el('save').disabled=true;report=null;
+ text('nw','');text('ng','');
+ const result=el('result');
+ try{
+  const a=read('wanted','nw','Expected'),b=read('got','ng','Observed');
+  const v=compare(a,b,loose);
+  result.className=v.pass?'pass':'';
+  let title,why;
+  if(v.pass){
+   title=v.strict?'Exact match':'Match when order is ignored';
+   why=!a.length?'Neither side contains a tool call.':v.strict?'All '+count(a.length)+' matched by name, arguments and position.':'The calls and their counts match. Their positions differ.';
+   if(a.length===1&&v.strict)why='The tool name and arguments match.';
+  }else{
+   const d=v.diff;
+   title=v.sameBag?'Call order changed':v.repeat.length?'Extra copy of a call':!v.left.length?'Unexpected call':!v.right.length?'Missing call':d.path.endsWith('/name')&&/^\/calls\/\d+\/name$/.test(d.path)?'Tool name changed':'Arguments differ';
+   why=v.sameBag?'The same calls are present. Turn on “Ignore call order” if sequence does not matter.':v.pairs.length+' of '+a.length+' expected calls found by name and arguments, regardless of order. '+v.left.length+' missing, '+v.right.length+' unexpected.';
+   if(v.repeat.length)why+=' Repeated extra calls at observed position '+v.repeat.map(i=>i+1).join(', ')+'.';
+   if(v.left.length&&v.right.length&&!v.sameBag)why+=' A changed call counts once on each side.';
+   el('values').hidden=false;el('path').hidden=false;
+   text('path',(loose?'First unmatched pair · ':'First difference · ')+d.path);
+   const label=(side,n)=>side+(n?' · call '+n:'');
+   text('labelA',label('Expected',d.slots[0]));text('labelB',label('Observed',d.slots[1]));
+   const format=v=>v===undefined?'(missing)':JSON.stringify(v);
+   text('old',format(d.expected));text('new',format(d.actual));
+  }
+  text('status',title);text('why',why);
+  report={mode:loose?'unordered':'ordered',expected:a,observed:b,match:v.pass,orderedMatch:v.strict,unmatchedExpectedIndexes:v.left,unmatchedObservedIndexes:v.right,firstDifference:v.diff};
+  el('save').disabled=false;
+ }catch(e){
+  result.className='invalid';text('status','Waiting for valid input');text('why',e.message);
+ }
+}
+const buttons={};
+function setExample(key){
+ if(!own(examples,key))key='reference';
+ const x=examples[key];
+ text('hint',x.hint);
+ const asText=a=>a.length===1?pretty(a[0]):pretty(a);el('wanted').value=asText(x.a);el('got').value=asText(x.b);el('unordered').checked=false;
+ for(const k of Object.keys(buttons))buttons[k].setAttribute('aria-pressed',String(key===k));
+ el('share').href='https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example='+key;
+ text('share','Open “'+x.title+'” example ↗');paint();
+}
+function edit(){
+
+ for(const b of Object.values(buttons))b.setAttribute('aria-pressed','false');
+ text('hint','Live comparison · Only tool names and arguments are checked. Use redacted JSON.');
+ paint()
+}
+for(const [key,ex] of Object.entries(examples)){
+ const b=document.createElement('button');b.textContent=ex.title;
+ b.onclick=()=>{setExample(key)};
+ buttons[key]=b;el('examples').appendChild(b);
+}
+el('wanted').oninput=el('got').oninput=edit;el('unordered').onchange=paint;
+el('format').onclick=()=>{
+ try{
+  const l=pretty(parse(el('wanted').value)),r=pretty(parse(el('got').value));
+  if(Math.max(l.length,r.length)>32768){text('hint','Formatted text would exceed the input limit. Kept the original.');return}
+  el('wanted').value=l;el('got').value=r;paint()
+ }catch{paint()}
+};
+el('clear').onclick=()=>{el('wanted').value='';el('got').value='';edit();el('wanted').focus()};
+el('save').onclick=()=>{
+ if(!report)return;
+ const url=URL.createObjectURL(new Blob([pretty(report)],{type:'application/json'}));
+ const a=document.createElement('a');a.href=url;a.download='tool-call-diff.json';document.body.appendChild(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),2000)
+};
+setExample(new URLSearchParams(location.search).get('example')||'reference');
+</script></body></html>

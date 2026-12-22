@@ -2,6 +2,8 @@
 
 A customer asks “Has my payment cleared?” and supplies a reference on the next turn. An assistant might look up a guessed reference before asking for it, then give the correct final answer. A check on the last reply would pass. PaymentTurn replays the conversation and checks both the structured reply and the tool calls on every turn.
 
+[Try a single wrong lookup in your browser](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=reference) or [test a case where no tool should run](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=empty). These free examples compare call lists locally. The Python exercise below also evaluates structured replies across turns.
+
 ## Try both runs
 
 From the project directory, with Python 3.12 and uv 0.13.13, run the following commands.
