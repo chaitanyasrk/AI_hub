@@ -6,6 +6,8 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 ## Try an example in your browser
 
+**[Agent checks for n8n](agent-checks-n8n/)** · [Try a wrong order ID](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=orderid) or [download the free four-case workflow](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff/resolve/main/AI-Hub-Agent-Checks-Preview.zip?download=true). See why “Order located” can pass a reply check while the agent uses the wrong ID. The [optional 20-case personal edition](https://payhip.com/b/JLZ6T) adds a release comparison. Test the free JSON in your n8n instance first.
+
 **[Price Release AI Audit](https://huggingface.co/spaces/chaitanyasrk/price-release-ai-audit)** lets you test three wholesale price lists. Try a tenfold price cut that passes every tier check, then move from nine units to ten to see a bill fall. [Follow the calculations and CSV examples](price-release-ai-audit/)
 
 **[Tool Call Diff](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff)** compares expected and observed JSON. Try a [wrong payment ID](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=reference), a [duplicate lookup](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=duplicate) or [reordered calls](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=order). No API key or installation required. [Read the comparison guide](tool-call-diff/)
