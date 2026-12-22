@@ -29,3 +29,9 @@ The lookup reused the previous reference. A test that checks only the reply miss
 4. Optionally use **Open capture** with a synthetic [PaymentTurn capture](../paymentturn-eval/#evaluate-your-own-assistant) under 1 MB. The lab checks the ten bundled scenarios in the browser. It does not send the file to a server.
 
 The scores describe these fixtures only. Matching structured fields cannot establish general quality or prove that a trace contains every tool call.
+
+## Try the lookup in your browser
+
+[Open the free interactive checks](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks) and select **AI tool calls**. Change the lookup to `PAY-1002`, then add a second call. The final answer stays the same. Watch which test fails and why.
+
+The lab above covers ten fixed scenarios. To evaluate your own scenarios, [preview Agent Regression Kit on Payhip](https://payhip.com/b/5b1u0). The optional US$29 download checks structured JSON traces against a custom test suite and can compare a baseline. It runs offline and checks replies and ordered tool calls by exact match.
