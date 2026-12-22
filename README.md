@@ -18,6 +18,21 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 [20-turn PaymentTurn lab](agent-review/) · [Payment retry check](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=retry) · [Gross margin calculator](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=quote) · [Review trends by branch](https://huggingface.co/spaces/chaitanyasrk/ai-hub-checks?tool=reviews) · [Worked examples](decision-checks/)
 
+## Choose a practice kit
+
+Try the free examples above first. For more practice, we sell these optional downloads through [Elqyra](https://payhip.com/Elqyra). Open the preview and check the licence before buying. Use fictional data for personal practice.
+
+| What do you want to test? | Paid download (USD) |
+| --- | --- |
+| Review a CPQ engineering change | [CPQ Engineering Copilot · $79](https://payhip.com/b/LaMy8?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Investigate a slow pricing cart | [CPQ Cart Performance Lab · $49](https://payhip.com/b/dR9ge?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Compare two n8n agent runs across 20 cases | [Agent Checks for n8n · $19](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Check ordered tool calls and structured replies in batches | [Agent Regression Kit · $29](https://payhip.com/b/5b1u0?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Find price breaks that make a larger order cheaper | [Price Release AI Audit · $19](https://payhip.com/b/UKqDF?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Check margin across multiple quote lines | [Quote Margin Inspector · $29](https://payhip.com/b/W2xL3?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Trace payment retries in order | [Payment Retry Auditor · $19](https://payhip.com/b/S6YbG?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+| Compare review trends across locations | [Review Mix Inspector · $19](https://payhip.com/b/XPQuA?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
+
 ## Explore the projects
 
 | Project | Engineering question | What to look for |
