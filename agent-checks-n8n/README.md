@@ -4,6 +4,20 @@
 
 Both agents reply “Order located.” One looks up OR-02 and the other looks up OR-01. A reply-only test misses the difference.
 
+## Inspect one result per row
+
+**[Download the guided template](https://github.com/chaitanyasrk/AI_hub/raw/refs/heads/main/agent-checks-n8n/Test-agent-tool-calls.json)** · [Inspect the JSON](./Test-agent-tool-calls.json) · [Check the same labels with Python](https://huggingface.co/datasets/chaitanyasrk/agent-tool-call-regressions)
+
+Use this version to change a test without editing JavaScript. It contains five connected nodes and three notes. It runs manually with synthetic traces and requires the JavaScript Code node. The comparison logic passed Node.js checks. Live import and execution in n8n are still unverified.
+
+1. Import `Test-agent-tool-calls.json` into a blank workflow. Keep it inactive and select **Execute workflow**. Open **Inspect each result** in table view. Look for one passing case and three deliberate failures. Switch to JSON to inspect the first finding.
+2. In **Recorded cases**, find `stale_reference` in the JSON. Change only the observed ID from `OR-01` to `OR-02` under `intermediateSteps`. Expect two passes, even though the reply didn't change.
+3. In the recorded steps for `double_refund`, remove the final repeated action. In `refund_before_approval`, put the approval check first. Run again. All four should now pass. Open **Check tool calls** to see the overall decision.
+
+These edits illustrate how to read a report. When testing a real system, fix the agent and capture another run. Keep the original recording as evidence.
+
+## Run the compact three-node sample
+
 [Download the free workflow JSON](https://github.com/chaitanyasrk/AI_hub/raw/refs/heads/main/agent-checks-n8n/Check-agent-actions.json) · [Try the order ID in a browser](https://huggingface.co/spaces/chaitanyasrk/tool-call-diff?example=orderid)
 
 The browser shows the mismatch in a simplified format. Import the workflow JSON linked above into n8n. The two tools use different input formats.
