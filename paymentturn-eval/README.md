@@ -60,6 +60,22 @@ uv run --locked paymentturn --suite custom-suite.json check --capture model-trac
 
 Use the bundled labeled suite as a starting point for custom cases. Exit 0 means all turns passed, 1 means at least one failed, and 2 means the input or arguments were invalid. External captures are graded as supplied, so completeness of tool instrumentation matters. [Labeled suite](src/paymentturn/data/suite.json)
 
+## Catch a stale reference in Python and n8n
+
+How many conversations passed every turn in the seeded run? Group the four failures above by scenario ID. Each affects a different conversation, so **6 of 10** passed throughout, even though all 10 final replies were correct.
+
+To isolate one failure, copy the reference capture from the previous step to `stale.json`. In `conversations["switch-reference"][1]` (the second turn), change only `calls[0].arguments.reference` from `PAY-1002` to `PAY-1001`. Keep the reply and the third turn intact.
+
+```bash
+uv run --locked paymentturn check --capture stale.json
+```
+
+Expect exit 1 and **19 of 20 turns passing**. The customer switched to `PAY-1002`. The reply says “posted” for that payment, but the call still queries `PAY-1001`. Restore the call argument and rerun to confirm all 20 turns pass.
+
+Try the same check in the [free n8n browser exercise](https://huggingface.co/spaces/chaitanyasrk/n8n-agent-testing). Compare `correct_reference` with `stale_reference`. Both say “Order located”, but only the lookup for `OR-02` passes. Use the exercise’s own examples because the capture formats differ.
+
+For more practice, [preview Elqyra’s Agent Checks for n8n](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=project_readme&utm_campaign=n8n_agent_testing&utm_content=paymentturn_eval). The optional US$19 kit includes 20 recorded scenarios and a Node.js 22+ script to compare reports for personal, non-commercial use. Live n8n import is unverified. Test the free workflow in your version first.
+
 ## CI and Azure delivery
 
 Run the same Linux verification entry point as the Azure pipeline.
