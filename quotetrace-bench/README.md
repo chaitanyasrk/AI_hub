@@ -36,6 +36,30 @@ Recall averages the fraction of labeled sources present in each answerable ticke
 
 The misspelled waterfall ticket accounts for the BM25 miss. All three methods incorrectly returned a runbook for “who can approve manual discount exceptions.” The corpus explains discount ordering but contains no approval policy. Hybrid matched the trigram baseline on this small fixture. These scores do not establish performance on real support traffic.
 
+## Is the callback slow or did the log arrive late?
+
+Try the `dual-cause` ticket in the [fictional dataset](src/quotetrace/data/sample.json).
+
+```bash
+uv run --locked quotetrace search --release v2 -k 3 "callback duration and delayed log ingestion"
+```
+
+Look for both labeled sources. `C22` asks you to compare callback and pricing spans for one correlation ID. `L82` asks when the log reached the index. Use this invented timeline to explain why you need both.
+
+| Event for the same request | Time after start |
+| --- | ---: |
+| Pricing starts | 0 ms |
+| Callback starts | 100 ms |
+| Callback ends and emits a log | 350 ms |
+| Pricing ends | 800 ms |
+| Index receives the callback log | 60,350 ms |
+
+The callback took **250 ms** inside an **800 ms** pricing span. The log took **60 seconds** to reach the index. Adding the two spans would count the callback twice. Treating the indexing delay as callback time would send you looking for a minute of work in a request that finished in under a second.
+
+**Try a counterexample.** Move only the ingestion time to 450 ms. The delay falls to 100 ms while both execution times stay the same. A retrieval test that accepts either source alone could miss half the investigation.
+
+For a separate C# exercise, select **Preview** on [Elqyra’s CPQ Engineering Copilot page](https://payhip.com/b/LaMy8?utm_source=github&utm_medium=project_readme&utm_campaign=cpq_engineering_copilot&utm_content=quotetrace_dual_cause). The free HTML walkthrough compares a lookup before and after a change and shows how the same cart snapshots look at 60 and 90 seconds. The optional US$79 Personal Edition is for individual, non-commercial learning and evaluation. It requires Windows 11, the .NET 10 Desktop Runtime and permission to run unsigned software. QuoteTrace runs independently.
+
 ## Evaluate your own corpus
 
 Copy `src/quotetrace/data/sample.json` and replace the records with runbooks and labeled tickets. Each runbook needs a unique `id`, `release`, `title` and `text`. Each ticket needs a unique `id`, `release`, `query` and an array of relevant runbook IDs. Use an empty array for an unanswerable query. The loader rejects missing references, duplicate labels and labels from a different release.
