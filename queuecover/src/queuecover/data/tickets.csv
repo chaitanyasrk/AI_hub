@@ -1,0 +1,121 @@
+id,split,queue,text
+train-cash_machine-01,train,cash_machine,Cash machine did not dispense my withdrawal
+train-cash_machine-02,train,cash_machine,ATM debited me without giving cash
+train-cash_machine-03,train,cash_machine,The cash dispenser kept my notes
+train-cash_machine-04,train,cash_machine,I withdrew cash but the ATM tray was empty
+train-cash_machine-05,train,cash_machine,Cash withdrawal amount missing from the machine
+train-cash_machine-06,train,cash_machine,ATM withdrawal failed after debit
+train-cash_machine-07,train,cash_machine,Machine gave fewer banknotes than requested
+train-cash_machine-08,train,cash_machine,The cash slot closed before dispensing notes
+train-cash_machine-09,train,cash_machine,A partial cash withdrawal at the ATM
+train-cash_machine-10,train,cash_machine,ATM cash machine deducted the full withdrawal
+train-cash_machine-11,train,cash_machine,Missing notes from a cash dispenser
+train-cash_machine-12,train,cash_machine,Account debited for a failed cash withdrawal
+train-card_delivery-01,train,card_delivery,Where is the courier with my replacement card
+train-card_delivery-02,train,card_delivery,New debit card has not arrived in the mail
+train-card_delivery-03,train,card_delivery,I need to trace delivery of my renewed card
+train-card_delivery-04,train,card_delivery,Envelope containing my bank card is late
+train-card_delivery-05,train,card_delivery,Track the card shipment to my home
+train-card_delivery-06,train,card_delivery,My card was returned by the courier
+train-card_delivery-07,train,card_delivery,Replacement card delivery address needs checking
+train-card_delivery-08,train,card_delivery,New card envelope never reached my address
+train-card_delivery-09,train,card_delivery,My debit card tracking number is missing
+train-card_delivery-10,train,card_delivery,When will the courier deliver my card
+train-card_delivery-11,train,card_delivery,Please check the dispatch of my replacement card
+train-card_delivery-12,train,card_delivery,Renewed debit card missing from the post
+train-statements-01,train,statements,Send a monthly bank statement copy
+train-statements-02,train,statements,I need last quarter's account statement
+train-statements-03,train,statements,Download my account history as a PDF
+train-statements-04,train,statements,Please issue a duplicate statement
+train-statements-05,train,statements,The monthly statement PDF will not open
+train-statements-06,train,statements,I want a printed copy of my account statement
+train-statements-07,train,statements,Request for an annual transaction history
+train-statements-08,train,statements,The statement download is missing a page
+train-statements-09,train,statements,Send the archived statement for March
+train-statements-10,train,statements,I need account statements for my records
+train-statements-11,train,statements,Please reissue my monthly account summary
+train-statements-12,train,statements,Where is the PDF of my account activity
+train-transfer_trace-01,train,transfer_trace,Trace my transfer to the beneficiary
+train-transfer_trace-02,train,transfer_trace,Recipient did not receive my bank transfer
+train-transfer_trace-03,train,transfer_trace,Outgoing remittance still shows pending
+train-transfer_trace-04,train,transfer_trace,My transfer has not reached the recipient
+train-transfer_trace-05,train,transfer_trace,Please locate a missing bank transfer
+train-transfer_trace-06,train,transfer_trace,Payment sent yesterday has not reached beneficiary
+train-transfer_trace-07,train,transfer_trace,Transfer reference shows pending settlement
+train-transfer_trace-08,train,transfer_trace,Track the remittance to another account
+train-transfer_trace-09,train,transfer_trace,The beneficiary is waiting for my transfer
+train-transfer_trace-10,train,transfer_trace,Outgoing transfer deducted but not received
+train-transfer_trace-11,train,transfer_trace,Please trace a delayed remittance
+train-transfer_trace-12,train,transfer_trace,Bank transfer is stuck in processing
+calibration-cash_machine-01,calibration,cash_machine,ATM dispensed only half the notes
+calibration-cash_machine-02,calibration,cash_machine,Missing cash after a withdrawal
+calibration-cash_machine-03,calibration,cash_machine,My cash machine withdrawal shows a debit
+calibration-cash_machine-04,calibration,cash_machine,The dispenser took the amount from my balance
+calibration-cash_machine-05,calibration,cash_machine,Receipt printed but the cash slot stayed shut
+calibration-cash_machine-06,calibration,cash_machine,I have a statement debit for cash never received
+calibration-cash_machine-07,calibration,cash_machine,Account charged but the tray was empty
+calibration-cash_machine-08,calibration,cash_machine,The card worked but no notes came out
+calibration-card_delivery-01,calibration,card_delivery,Track my replacement debit card envelope
+calibration-card_delivery-02,calibration,card_delivery,Can the courier locate my new card
+calibration-card_delivery-03,calibration,card_delivery,The dispatch never reached my house
+calibration-card_delivery-04,calibration,card_delivery,Need delivery details for the renewed card
+calibration-card_delivery-05,calibration,card_delivery,I expected a plastic envelope in the post
+calibration-card_delivery-06,calibration,card_delivery,New card status shows sent yesterday
+calibration-card_delivery-07,calibration,card_delivery,The bank marked it dispatched but nothing arrived
+calibration-card_delivery-08,calibration,card_delivery,Please trace a card sent to my old address
+calibration-statements-01,calibration,statements,Duplicate my monthly statement please
+calibration-statements-02,calibration,statements,Need a printed account history
+calibration-statements-03,calibration,statements,The annual PDF has a missing page
+calibration-statements-04,calibration,statements,I want my last month's transactions on paper
+calibration-statements-05,calibration,statements,Please give me the archive for this quarter
+calibration-statements-06,calibration,statements,Need a paper copy showing my transfer
+calibration-statements-07,calibration,statements,I cannot open the monthly account file
+calibration-statements-08,calibration,statements,Can I get a record of the ATM debit
+calibration-transfer_trace-01,calibration,transfer_trace,Beneficiary still has not received my transfer
+calibration-transfer_trace-02,calibration,transfer_trace,Pending remittance on the receipt
+calibration-transfer_trace-03,calibration,transfer_trace,Trace the payment to my other bank
+calibration-transfer_trace-04,calibration,transfer_trace,Reference for my transfer is still processing
+calibration-transfer_trace-05,calibration,transfer_trace,I sent money but it has not arrived
+calibration-transfer_trace-06,calibration,transfer_trace,My statement lists a debit yet the payee is waiting
+calibration-transfer_trace-07,calibration,transfer_trace,Please check a payment marked as sent
+calibration-transfer_trace-08,calibration,transfer_trace,The recipient says nothing has come through
+branch-cash_machine-01,branch,cash_machine,My ATM withdrawal produced no notes
+branch-cash_machine-02,branch,cash_machine,The cash slot dispensed too little
+branch-cash_machine-03,branch,cash_machine,I used the machine but my cash never appeared
+branch-cash_machine-04,branch,cash_machine,My statement shows an ATM debit for money never dispensed
+branch-cash_machine-05,branch,cash_machine,The machine took the full amount for a partial withdrawal
+branch-card_delivery-01,branch,card_delivery,Check the courier tracking for my debit card
+branch-card_delivery-02,branch,card_delivery,Renewed card still missing in the mail
+branch-card_delivery-03,branch,card_delivery,The replacement envelope was sent to my previous address
+branch-card_delivery-04,branch,card_delivery,The counter said my new card had been dispatched
+branch-card_delivery-05,branch,card_delivery,Please follow up on the card delivery
+branch-statements-01,branch,statements,I need a PDF statement for April
+branch-statements-02,branch,statements,Please print my quarterly account history
+branch-statements-03,branch,statements,I need a statement copy of the payment to my landlord
+branch-statements-04,branch,statements,The monthly account summary is missing pages
+branch-statements-05,branch,statements,Can you issue a duplicate of my archived statement
+branch-transfer_trace-01,branch,transfer_trace,My outbound bank transfer is delayed
+branch-transfer_trace-02,branch,transfer_trace,The recipient is missing the remittance
+branch-transfer_trace-03,branch,transfer_trace,Please trace the payment that never reached the beneficiary
+branch-transfer_trace-04,branch,transfer_trace,My outgoing transfer reference is pending
+branch-transfer_trace-05,branch,transfer_trace,The amount left my account but the other bank has nothing
+mobile-cash_machine-01,mobile,cash_machine,atm ate my withdrawal pls check
+mobile-cash_machine-02,mobile,cash_machine,cashpoint shorted me 2 notes
+mobile-cash_machine-03,mobile,cash_machine,debited no bills in tray
+mobile-cash_machine-04,mobile,cash_machine,cash wdl failed but bal down
+mobile-cash_machine-05,mobile,cash_machine,statement pinged after cashpoint gave zilch
+mobile-card_delivery-01,mobile,card_delivery,plastic still in transit pls track
+mobile-card_delivery-02,mobile,card_delivery,new card courier says rto
+mobile-card_delivery-03,mobile,card_delivery,envlp never came thru
+mobile-card_delivery-04,mobile,card_delivery,replacement shipment where is it
+mobile-card_delivery-05,mobile,card_delivery,app says delivered no card here
+mobile-statements-01,mobile,statements,need txn pdf for rent
+mobile-statements-02,mobile,statements,export last mo acct history
+mobile-statements-03,mobile,statements,want copy of remittance on paper
+mobile-statements-04,mobile,statements,e-stmt link blank again
+mobile-statements-05,mobile,statements,pls resend dec activity file
+mobile-transfer_trace-01,mobile,transfer_trace,bene says funds missing pls trace
+mobile-transfer_trace-02,mobile,transfer_trace,p2p stuck since yday
+mobile-transfer_trace-03,mobile,transfer_trace,utr pending at recv bank
+mobile-transfer_trace-04,mobile,transfer_trace,sent cash to mate still waiting
+mobile-transfer_trace-05,mobile,transfer_trace,acct debited friend got zilch

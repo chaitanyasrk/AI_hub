@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 262" role="img" aria-labelledby="title desc">
+  <title id="title">Where twenty mobile tickets went</title>
+  <desc id="desc">Pooled cutoff: fifteen correct, three wrong, two reviews. Per-queue cutoffs: seven correct, zero wrong, thirteen reviews. Both policies use the same fitted model.</desc>
+  <rect width="840" height="262" fill="#102b36" rx="14"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="28" y="40" fill="#f6f8ef" font-size="25" font-weight="650">Where twenty mobile tickets went</text>
+    <text x="28" y="67" fill="#bfd5da" font-size="16">One trained model · two calibration policies · 80% set-coverage target</text>
+    <g fill="#f6f8ef" font-size="17" font-weight="600">
+      <text x="28" y="122">Pooled</text><text x="28" y="184">Per queue</text>
+    </g>
+    <g fill="#87d6be"><rect x="170" y="98" width="450" height="36"/><rect x="170" y="160" width="210" height="36"/></g>
+    <rect x="620" y="98" width="90" height="36" fill="#ffa77c"/>
+    <g fill="#c3cee1"><rect x="710" y="98" width="60" height="36"/><rect x="380" y="160" width="390" height="36"/></g>
+    <g text-anchor="middle" fill="#102b36" font-size="18" font-weight="700">
+      <text x="395" y="122">15</text><text x="665" y="122">3</text><text x="740" y="122">2</text>
+      <text x="275" y="184">7</text><text x="575" y="184">13</text>
+    </g>
+    <g font-size="15" fill="#e6eff1">
+      <rect x="170" y="224" width="13" height="13" fill="#87d6be"/><text x="191" y="236">Correct suggestion</text>
+      <rect x="377" y="224" width="13" height="13" fill="#ffa77c"/><text x="398" y="236">Wrong suggestion</text>
+      <rect x="580" y="224" width="13" height="13" fill="#c3cee1"/><text x="601" y="236">Human review</text>
+    </g>
+  </g>
+</svg>

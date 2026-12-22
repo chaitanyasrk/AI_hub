@@ -24,6 +24,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 | [ShelfSignal](shelfsignal-memo/) · Healthcare | Can an associative memory recall a clinic tote’s pickup shelf after it moves? | Compare adding assignments with subtracting the old one, then inspect the receipt that accepts or blocks a shelf prediction. |
 | [BundleMend MCP](bundlemend-mcp/) · Conga CPQ | Which quote lines need to change when a customer locks an incompatible bundle? | Compare a one-edit, $140 repair with a three-edit, $75 alternative, or identify the rules and locked choices that prevent any repair. |
 | [ChronoCard RAG](chronocard-rag/) · Manufacturing | Which label card applied to a shift event, given what the supervisor knew that day? | Replay a backdated bulletin and its correction. Combining event time with publication time recovers all 24 labeled answers. |
+| [QueueCover](queuecover/) · Banking | When should a support ticket go to a team, and when should a person review it? | Compare pooled and per-queue prediction sets on branch messages and mobile shorthand, then replay the evaluation as an Azure Databricks wheel job. |
 
 ## Inside a workflow
 
