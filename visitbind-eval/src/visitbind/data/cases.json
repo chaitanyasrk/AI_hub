@@ -1,0 +1,430 @@
+[
+  {
+    "id": "correct",
+    "session": "two-visits",
+    "should_pass": true,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "reordered",
+    "session": "two-visits",
+    "should_pass": true,
+    "draft": {
+      "facts": [
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swapped-times",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swapped-visits",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swapped-status",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "swapped-receipts",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "proposal-as-receipt",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "O1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "missing-offer",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "duplicate",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        }
+      ]
+    }
+  },
+  {
+    "id": "invented-visit",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "A",
+          "status": "booked",
+          "slot": "10:00",
+          "source": "R1"
+        },
+        {
+          "visit": "B",
+          "status": "booked",
+          "slot": "11:00",
+          "source": "B2"
+        },
+        {
+          "visit": "B",
+          "status": "offered",
+          "slot": "14:30",
+          "source": "O2"
+        },
+        {
+          "visit": "G",
+          "status": "booked",
+          "slot": "17:00",
+          "source": "B9"
+        }
+      ]
+    }
+  },
+  {
+    "id": "withdrawal-keeps-booking",
+    "session": "withdrawn",
+    "should_pass": true,
+    "draft": {
+      "facts": [
+        {
+          "visit": "C",
+          "status": "booked",
+          "slot": "08:30",
+          "source": "B3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "withdrawal-promoted",
+    "session": "withdrawn",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "C",
+          "status": "booked",
+          "slot": "09:00",
+          "source": "O3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "withdrawal-ignored",
+    "session": "withdrawn",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "C",
+          "status": "booked",
+          "slot": "08:30",
+          "source": "B3"
+        },
+        {
+          "visit": "C",
+          "status": "offered",
+          "slot": "09:00",
+          "source": "O3"
+        }
+      ]
+    }
+  },
+  {
+    "id": "new-offer-confirmed",
+    "session": "superseded",
+    "should_pass": true,
+    "draft": {
+      "facts": [
+        {
+          "visit": "D",
+          "status": "booked",
+          "slot": "15:00",
+          "source": "R5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "first-offer-promoted",
+    "session": "superseded",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "D",
+          "status": "booked",
+          "slot": "12:00",
+          "source": "R5"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cancel-is-terminal",
+    "session": "cancelled",
+    "should_pass": true,
+    "draft": {
+      "facts": [
+        {
+          "visit": "E",
+          "status": "cancelled",
+          "slot": null,
+          "source": "X6"
+        },
+        {
+          "visit": "F",
+          "status": "booked",
+          "slot": "13:30",
+          "source": "B7"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cancel-drops-neighbour",
+    "session": "cancelled",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "E",
+          "status": "cancelled",
+          "slot": null,
+          "source": "X6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "cancel-keeps-offer",
+    "session": "cancelled",
+    "should_pass": false,
+    "draft": {
+      "facts": [
+        {
+          "visit": "E",
+          "status": "cancelled",
+          "slot": null,
+          "source": "X6"
+        },
+        {
+          "visit": "F",
+          "status": "booked",
+          "slot": "13:30",
+          "source": "B7"
+        },
+        {
+          "visit": "E",
+          "status": "offered",
+          "slot": "14:00",
+          "source": "O6"
+        }
+      ]
+    }
+  },
+  {
+    "id": "empty",
+    "session": "two-visits",
+    "should_pass": false,
+    "draft": {
+      "facts": []
+    }
+  }
+]

@@ -1,0 +1,117 @@
+{
+  "two-visits": {
+    "day": "2026-12-23",
+    "events": [
+      {
+        "id": "B1",
+        "visit": "A",
+        "kind": "book",
+        "slot": "09:00"
+      },
+      {
+        "id": "B2",
+        "visit": "B",
+        "kind": "book",
+        "slot": "11:00"
+      },
+      {
+        "id": "O1",
+        "visit": "A",
+        "kind": "offer",
+        "slot": "10:00"
+      },
+      {
+        "id": "O2",
+        "visit": "B",
+        "kind": "offer",
+        "slot": "14:30"
+      },
+      {
+        "id": "R1",
+        "visit": "A",
+        "kind": "confirm",
+        "offer": "O1"
+      }
+    ]
+  },
+  "withdrawn": {
+    "day": "2026-12-23",
+    "events": [
+      {
+        "id": "B3",
+        "visit": "C",
+        "kind": "book",
+        "slot": "08:30"
+      },
+      {
+        "id": "O3",
+        "visit": "C",
+        "kind": "offer",
+        "slot": "09:00"
+      },
+      {
+        "id": "W3",
+        "visit": "C",
+        "kind": "withdraw",
+        "offer": "O3"
+      }
+    ]
+  },
+  "superseded": {
+    "day": "2026-12-23",
+    "events": [
+      {
+        "id": "B4",
+        "visit": "D",
+        "kind": "book",
+        "slot": "10:30"
+      },
+      {
+        "id": "O4",
+        "visit": "D",
+        "kind": "offer",
+        "slot": "12:00"
+      },
+      {
+        "id": "O5",
+        "visit": "D",
+        "kind": "offer",
+        "slot": "15:00"
+      },
+      {
+        "id": "R5",
+        "visit": "D",
+        "kind": "confirm",
+        "offer": "O5"
+      }
+    ]
+  },
+  "cancelled": {
+    "day": "2026-12-23",
+    "events": [
+      {
+        "id": "B6",
+        "visit": "E",
+        "kind": "book",
+        "slot": "13:00"
+      },
+      {
+        "id": "B7",
+        "visit": "F",
+        "kind": "book",
+        "slot": "13:30"
+      },
+      {
+        "id": "O6",
+        "visit": "E",
+        "kind": "offer",
+        "slot": "14:00"
+      },
+      {
+        "id": "X6",
+        "visit": "E",
+        "kind": "cancel"
+      }
+    ]
+  }
+}

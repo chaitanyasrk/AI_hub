@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 236" role="img" aria-labelledby="title desc">
+  <title id="title">The swapped-time handoff</title>
+  <desc id="desc">The receipt shows A booked at 10:00 and B booked at 11:00. The draft exchanges those times and correctly retains B's 14:30 offer. Word overlap is 100 percent, but only one of the three facts matches.</desc>
+  <rect width="800" height="236" rx="14" fill="#122b38"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="28" y="42" font-size="25" font-weight="650" fill="#f5f8f8">Same words. Two visits booked at the wrong time.</text>
+    <g font-size="15" fill="#b1c9d2"><text x="28" y="82">Visit and state</text><text x="272" y="82">Receipt</text><text x="456" y="82">Draft</text><text x="621" y="82">Comparison</text></g>
+    <path d="M28 94H772" stroke="#53707b"/>
+    <g font-size="18" fill="#ecf5f7">
+      <text x="28" y="124">A · booked</text><text x="272" y="124">10:00</text><text x="456" y="124">11:00</text>
+      <text x="28" y="166">B · booked</text><text x="272" y="166">11:00</text><text x="456" y="166">10:00</text>
+      <text x="28" y="208">B · offered</text><text x="272" y="208">14:30</text><text x="456" y="208">14:30</text>
+    </g>
+    <g font-size="17" font-weight="650"><text x="621" y="124" fill="#ffbc91">Mismatch</text><text x="621" y="166" fill="#ffbc91">Mismatch</text><text x="621" y="208" fill="#90ded1">Match</text></g>
+  </g>
+</svg>

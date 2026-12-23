@@ -52,6 +52,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [BundleMend MCP](bundlemend-mcp/) · Conga CPQ | Which quote lines need to change when a customer locks an incompatible bundle? | Compare a one-edit, $140 repair with a three-edit, $75 alternative, or identify the rules and locked choices that prevent any repair. |
 | [ChronoCard RAG](chronocard-rag/) · Manufacturing | Which label card applied to a shift event, given what the supervisor knew that day? | Replay a backdated bulletin and its correction. Combining event time with publication time recovers all 24 labeled answers. |
 | [QueueCover](queuecover/) · Banking | When should a support ticket go to a team, and when should a person review it? | Compare pooled and per-queue prediction sets on branch messages and mobile shorthand, then replay the evaluation as an Azure Databricks wheel job. |
+| [VisitBind Eval](visitbind-eval/) · Healthcare | Can a front-desk handoff preserve every word and still assign the wrong time to a visit? | Replay booking receipts and compare token, fact and evidence F1 on 19 labeled drafts and four local model outputs. |
 
 ## Inside a workflow
 
