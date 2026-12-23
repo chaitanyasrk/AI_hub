@@ -61,6 +61,36 @@ uv run --locked lotline --ledger ./my-ledger.json 'Which batches used KIT-21?'
 
 An omitted production event can hide an affected batch. A negative trace therefore describes the supplied records. Physical inventory, release decisions and upstream supplier identification require other evidence.
 
+## Test when an MCP agent should make no tool call
+
+Ask “Which batches used seal-17 (SEAL-17)?” and then “Trace downstream batches for SEAL-17 and SEAL-18.” The first question names one distinct lot. The second needs clarification before any lookup. Both inputs appear in the [routing tests](tests/test_workflow.py).
+
+Here are two **fictional** agent runs. Each passes two of three checks. Which behavior got worse?
+
+| Check | Expected calls to `trace_lot` | Run A | Run B |
+| --- | --- | --- | --- |
+| One lot | SEAL-17 once | Once | Once |
+| Same lot mentioned twice | SEAL-17 once | Twice | Once |
+| Two different lots | None | None | SEAL-17 once |
+
+Run B fixed the repeat but guessed a lot. Compare each check by ID to spot the change.
+
+To reproduce that last failure in the [free n8n sample](../agent-checks-n8n/#test-your-own-scenarios), use this single record as the array in **Recorded cases**. No MCP connection is needed.
+
+```json
+[{
+  "id": "two_lots",
+  "expected": [],
+  "intermediateSteps": [
+    {"action": {"tool": "trace_lot", "toolInput": {"lot": "SEAL-17"}}}
+  ]
+}]
+```
+
+The sample reports `extra_call`. An empty `intermediateSteps` array passes this check. Omitting the field gives `INVALID`. Never replace a missing record with an empty array. Check the clarification reply separately.
+
+You can compare the rows by hand. For more personal practice, [Elqyra’s optional $19 n8n kit](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=project_docs&utm_campaign=n8n_agent_testing&utm_content=lotline_no_call) includes 20 recorded cases and a local report comparison tool. Personal, non-commercial use only. We tested this exercise in Node.js. Live n8n import is unverified.
+
 ## Verify and deliver
 
 ```bash
