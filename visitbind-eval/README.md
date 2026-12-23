@@ -90,6 +90,14 @@ uv run --locked visitbind generate --example two-visits --model qwen2.5:0.5b
 
 The client defaults to loopback port 11434. Use `--port` and `--model` for another local server or model alias. The bundled capture used llama.cpp. [Ollama compatibility reference](https://docs.ollama.com/api/openai-compatibility)
 
+## Did the agent book twice or repeat a line?
+
+In the withdrawn-offer example above, imagine the draft lists the same 08:30 booking for visit C twice. Both rows cite B3. With one expected fact and two identical predictions, only one row can match. Precision is 1/2 and recall is 1. The extra row is a handoff error. The supplied evidence still contains just one booking receipt.
+
+Now keep the draft correct and suppose the booking tool timed out before returning B3. Could an automatic retry have created another appointment? VisitBind can check the draft against the supplied events, but it cannot see a second receipt omitted from those events. Compare the original request with the tool calls and all matching calendar entries before drawing a conclusion.
+
+[Work through two synthetic n8n booking traces after a timeout](https://payhip.com/Elqyra/blog/news/how-to-test-an-n8n-ai-agent-for-duplicate-bookings-after-a-timeout?utm_source=github&utm_medium=project_docs&utm_campaign=n8n_agent_testing&utm_content=visitbind_receipt). The exercise takes about three minutes and needs no live calendar or n8n installation.
+
 ## Verification and Azure delivery
 
 **Upstream update.** LangGraph 1.3.6 was published December 22, 2026. VisitBind pins that version and uses its conditional edges to separate release and review. The scorer implements DeepEval’s synchronous and asynchronous custom metric interfaces. [LangGraph release](https://pypi.org/project/langgraph/1.3.6/) · [DeepEval custom metric guide](https://deepeval.com/docs/metrics-custom)
