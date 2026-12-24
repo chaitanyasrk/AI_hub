@@ -45,3 +45,19 @@ Trade,VALVE-08,8,12
 ```
 
 The offline edition fits a seeded 64-tree model per catalog with at least 12 comparable SKUs and variation. Smaller samples still support exact rate comparisons, order replay and tier checks. Use one currency and positive fixed prices with up to two decimal places. Graduated tiers, taxes, coupons, live store edits and demand forecasting are outside scope.
+
+### Does the price break include shipping?
+
+The audit stops at the merchandise total. Before advertising “free shipping on 7 or more” in WooCommerce, check both ends of the offer.
+
+Each sample unit costs $9 and weighs 400 g. Apply one $5 coupon per order. In the [free shipping calculator](https://chaitanyasrk-price-release-ai-audit.static.hf.space/demos/rate-check.html?utm_source=github&utm_medium=product_docs&utm_campaign=woo_rate_check&utm_content=pack_size_window_demo), enter each subtotal before the coupon and the total weight. Read **After coupon**. Free shipping requires at least $50 after discount and at most 3,000 g.
+
+| Units | Subtotal | Weight | Shipping | Total before tax |
+| ---: | ---: | ---: | ---: | ---: |
+| 6 | $54 | 2,400 g | $8 | $57 |
+| 7 | $63 | 2,800 g | Free | $58 |
+| 8 | $72 | 3,200 g | $10 | $77 |
+
+**The seventh unit adds $1 delivered. The eighth adds $19.** Only the seven-pack qualifies. Six falls short on spend and eight exceeds the weight cap.
+
+The free calculator covers these fixed rules. To compare two policies across pack sizes, [Rate Check Merchant Edition](https://payhip.com/b/0mor2?utm_source=github&utm_medium=product_docs&utm_campaign=woo_rate_check&utm_content=pack_size_window) exports both shipping fees for up to 1,000 CSV rows per batch. It’s a separate $19 one-time offline desktop tool for one business’s own stores. Model one package and one zone at a time with fixed coupons. No client use, resale or live rates.
