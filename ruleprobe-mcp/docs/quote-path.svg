@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 246" role="img" aria-labelledby="title desc">
+  <title id="title">How two sandbox quotes isolate one pricing profile</title>
+  <desc id="desc">Initially all eight configurations fit. A net of $87.85 on the exact-break quote leaves two. A net of $28.00 on the mixed-quantity quote identifies cart-wide eligibility, an inclusive threshold and rounding on the extended line.</desc>
+  <rect width="820" height="246" rx="16" fill="#102632"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="30" y="44" fill="#f3f8fa" font-weight="650" font-size="26">From eight possible configurations to one</text>
+    <text x="30" y="72" fill="#c4d6dd" font-size="15">Matched against the focal line’s net amount in two synthetic sandbox quotes</text>
+    <g fill="#233d4a"><rect x="30" y="94" width="225" height="123" rx="7"/><rect x="279" y="94" width="235" height="123" rx="7"/><rect x="537" y="94" width="252" height="123" rx="7"/></g>
+    <g font-size="16" fill="#c9dce1"><text x="46" y="124">Before quoting</text><text x="295" y="124">10 × $10.04 · no other units</text><text x="553" y="124">4 × $8.00 · 8 other units</text></g>
+    <g font-size="24" font-weight="650" fill="#94dfc8"><text x="46" y="164">8 candidates</text><text x="295" y="164">$87.85</text><text x="553" y="164">$28.00</text></g>
+    <g font-size="15" fill="#eef4f7"><text x="46" y="195">3 unknown settings</text><text x="295" y="195">2 candidates remain</text><text x="553" y="195">1 configuration matches</text></g>
+  </g>
+</svg>

@@ -53,6 +53,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [ChronoCard RAG](chronocard-rag/) · Manufacturing | Which label card applied to a shift event, given what the supervisor knew that day? | Replay a backdated bulletin and its correction. Combining event time with publication time recovers all 24 labeled answers. |
 | [QueueCover](queuecover/) · Banking | When should a support ticket go to a team, and when should a person review it? | Compare pooled and per-queue prediction sets on branch messages and mobile shorthand, then replay the evaluation as an Azure Databricks wheel job. |
 | [VisitBind Eval](visitbind-eval/) · Healthcare | Can a front-desk handoff preserve every word and still assign the wrong time to a visit? | Replay booking receipts and compare token, fact and evidence F1 on 19 labeled drafts and four local model outputs. |
+| [RuleProbe MCP](ruleprobe-mcp/) · Conga CPQ | Which sandbox quote would distinguish the pricing rules that still fit an observed total? | Diagnose eight synthetic configurations, compare 24 fixed-order quotes with 18 using lookahead, and inspect conflicts through a read-only MCP tool. |
 
 ## Inside a workflow
 

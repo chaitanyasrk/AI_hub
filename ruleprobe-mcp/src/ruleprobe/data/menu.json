@@ -1,0 +1,14 @@
+{
+  "break_quantity": 10,
+  "discount_bps": 1250,
+  "quotes": [
+    {"id":"CONTROL","quantity":2,"other_quantity":0,"unit_cents":1000},
+    {"id":"ROUNDING","quantity":16,"other_quantity":0,"unit_cents":1001},
+    {"id":"AT-BREAK","quantity":10,"other_quantity":0,"unit_cents":800},
+    {"id":"CART-CROSS","quantity":4,"other_quantity":8,"unit_cents":800},
+    {"id":"CART-EXACT","quantity":6,"other_quantity":4,"unit_cents":800},
+    {"id":"BLENDED","quantity":10,"other_quantity":1,"unit_cents":1004},
+    {"id":"EXACT-FRACTION","quantity":10,"other_quantity":0,"unit_cents":1004},
+    {"id":"CROSS-FRACTION","quantity":6,"other_quantity":5,"unit_cents":1004}
+  ]
+}
