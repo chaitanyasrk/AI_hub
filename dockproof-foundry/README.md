@@ -56,6 +56,26 @@ A second experiment injects **seven schema-valid errors** into candidate extract
 uv run --locked dockproof bench
 ```
 
+## Check case weights before a WooCommerce catalog import
+
+**The receipt can balance while the shipping weight is off by a factor of 12.** Suppose the store sells BRG-8 by the case. DockProof reconciles two cases to 24 pieces. If a supplier file gives grams per piece, copying that number into a case listing understates the weight.
+
+For a synthetic import, use 450 g per piece and 12 pieces per case. Ignore packaging in this example. Check the same shipment two ways before publishing the catalog.
+
+- Receiving count × piece weight = 24 × 450 g = **10,800 g**.
+- Store quantity × listed case weight must give the same result. Two cases at 450 g each give only **900 g**. Check the unit label before multiplying. A weight already expressed per case needs no conversion.
+
+Try the [free shipping calculator](https://chaitanyasrk-price-release-ai-audit.static.hf.space/demos/rate-check.html?utm_source=github&utm_medium=product_docs&utm_campaign=woo_rate_check&utm_content=case_weight_import_demo) with a $5 coupon and the subtotals below. Enter each weight separately for one package.
+
+| Cases | Subtotal | If listed at 450 g per case | If listed at 5,400 g per case |
+| ---: | ---: | --- | --- |
+| 1 | $72 | 450 g → Free | 5,400 g → $14 |
+| 2 | $144 | 900 g → Free | 10,800 g → No rate |
+
+The sample service stops at 10 kg. **No rate means the service is unavailable.** For a real import, verify the packed weight and confirm which service can handle it.
+
+A spreadsheet and the free example are enough to check this conversion. For recurring imports, [Elqyra Rate Check for WooCommerce](https://payhip.com/b/0mor2?utm_source=github&utm_medium=product_docs&utm_campaign=woo_rate_check&utm_content=case_weight_import) compares two shipping policies offline on up to 1,000 prepared package rows per batch and exports the fees. It models one zone at a time with pre-tax amounts and fixed discounts. You supply the weights. It neither imports a catalog nor contacts carriers. $19 once for one business’s own stores, with no client use or resale.
+
 ## Evaluate another backend
 
 **Microsoft Foundry.** Use an Azure OpenAI deployment that supports strict structured outputs on the v1 Chat Completions endpoint. Set `FOUNDRY_BASE_URL` to your resource’s `https://<resource>.openai.azure.com/openai/v1/` or `https://<resource>.services.ai.azure.com/openai/v1/`, set `FOUNDRY_DEPLOYMENT` to its deployment name, and supply `AZURE_OPENAI_API_KEY` through your secret manager. The benchmark makes eight model requests before any transport retries. The integration tests exercise the real SDK request and response handling with a simulated HTTP service. [Microsoft structured outputs guide](https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/structured-outputs)
