@@ -38,6 +38,24 @@ Change `--at` to follow the same quote line over time. The cutoff is inclusive.
 | 8 | The customer withdrew the override, then received a new proposal | Withdrawn | CALL-14, revision 7 |
 | 10 | A later email confirmed a fresh override | $116.50 | EMAIL-17, revision 10 |
 
+## Did the cart apply the confirmed override?
+
+A correct quote total can hide a stale unit price. Reconstruct the **NORTH / Q-47 / CORE** line at revision 10 from the [fictional events](src/quoterecall/data/events.json). The confirmed quantity is 25 (revision 9), the unit price is $116.50 (revision 10), and the confirmed discount is 4% (revision 3). The 7.5% proposal never took effect.
+
+For this exercise, apply the discount once to the extended price. Add a fictional support line worth $250. What happens if a replay uses the old $119 rate from revision 5 and reduces support to $190?
+
+| Line | Expected | Replay | Difference |
+| --- | ---: | ---: | ---: |
+| CORE | 25 × $116.50 × 0.96 = $2,796 | 25 × $119 × 0.96 = $2,856 | +$60 |
+| Support | $250 | $190 | −$60 |
+| **Quote** | **$3,046** | **$3,046** | **$0** |
+
+**Hold the replay for review.** Match each line by ID and check its expected amount. Keep the confirmation revision alongside the expected price so a later amendment cannot silently change the baseline. A spreadsheet is enough for this pair.
+
+To see how an offset appears in a report, open the [free browser sample](https://huggingface.co/spaces/chaitanyasrk/cpq-cart-performance-lab?utm_source=github&utm_medium=product_docs&utm_campaign=cpq_cart_lab&utm_content=override_replay_demo) and choose **Pricing → Q107**. This separate example shows −10 on A and +10 on B with zero net change.
+
+For recurring release checks, [Elqyra CPQ Cart Performance Lab](https://payhip.com/b/dR9ge?utm_source=github&utm_medium=product_docs&utm_campaign=cpq_cart_lab&utm_content=override_replay) compares your sanitized line amounts offline using its CSV templates. It supports up to 30,000 line comparisons, a 3 MB limit per file and an optional Node.js 22+ regression runner. Supply both sets of amounts yourself. The lab has no live CPQ connection and does not read the QuoteRecall ledger. US$49 once for one organization’s internal use.
+
 ## How recall works
 
 ```mermaid
