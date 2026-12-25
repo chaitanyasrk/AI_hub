@@ -36,17 +36,34 @@ The browser shows the mismatch in a simplified format. Import the workflow JSON 
 
 ## Test your own scenarios
 
-Replace the array in **Recorded cases** with sanitized objects like this one. Keep the return line. Use synthetic IDs. Never include customer data, keys or private logs. Your n8n instance may store inputs and outputs.
+In **Recorded cases**, the two free workflows expect different formats. In the **guided template**, replace the entire JSON field with the object below. Keep the outer `cases` key because **One trace per item** reads that field. In the **compact sample**, copy only the array inside `cases` (including its square brackets) after `const cases =`. Keep the return line.
+
+### Why does an n8n tool call with empty input fail?
+
+Suppose a practice agent should create a folder named `Drafts`. The trace contains the right tool name. Does it also contain the folder name? This synthetic record invokes nothing.
 
 ```json
-[{
-  "id":"order_check_1",
-  "expected":[{"tool":"find_order","toolInput":{"id":"OR-02"}}],
-  "intermediateSteps":[{"action":{"tool":"find_order","toolInput":{"id":"OR-01"}}}],
-  "expectedOutput":"Order located",
-  "output":"Order located"
-}]
+{
+  "cases": [{
+    "id": "folder_1",
+    "expected": [{"tool": "create_folder", "toolInput": {"folderName": "Drafts"}}],
+    "intermediateSteps": [{"action": {"tool": "create_folder", "toolInput": {}}}]
+  }]
+}
 ```
+
+Keep `expected` fixed. Try each row separately, starting from the example above.
+
+| Recorded action | Result in **Check tool calls** |
+| --- | --- |
+| Leave `toolInput` as `{}` | **FAIL** · `wrong_argument` at `/toolInput/folderName` |
+| Remove the `toolInput` key from the action | **INVALID** · the recording lacks a required field |
+| Set `intermediateSteps` to `[]` | **FAIL** · `missing_call` at position 1 |
+| Set the action’s `toolInput` to `{"folderName":"Drafts"}` | **PASS** · the recorded input matches |
+
+A tool-name check would accept the first row. Inspect the recorded arguments before changing the prompt. An incomplete trace alone cannot tell you what happened in the destination app.
+
+[Try the free browser challenge](https://huggingface.co/spaces/chaitanyasrk/n8n-agent-testing?utm_source=github&utm_medium=workflow_guide&utm_campaign=n8n_agent_testing&utm_content=empty_tool_input_practice) for four ready-made decisions. The free workflows above are enough to check your own example. If you keep reports from several runs, [see the $19 personal, non-commercial kit](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=workflow_guide&utm_campaign=n8n_agent_testing&utm_content=empty_tool_input) for automatic comparisons of missing, recovered and newly failing cases.
 
 Each item needs a unique ID (1–60 letters, digits, hyphens or underscores). Supply both arrays even if empty. Map recorded actions to this shape first. If your agent uses stringified arguments, normalize both inputs consistently. Only include expectedOutput when the reply must match exactly. Use 1–1,000 cases per run and shallow JSON. Check the data retention settings of the n8n instance before using it.
 
