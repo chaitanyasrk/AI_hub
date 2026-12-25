@@ -1,0 +1,1 @@
+"""Manufacturing inspection window coordination."""

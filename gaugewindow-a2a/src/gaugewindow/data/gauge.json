@@ -1,0 +1,94 @@
+{
+  "revision": "SHIFT-20261225-R4",
+  "role": "gauge",
+  "offers": [
+    {
+      "id": "G-A1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "VALVE",
+      "start": 70,
+      "end": 140
+    },
+    {
+      "id": "G-B1",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "VALVE",
+      "start": 90,
+      "end": 155
+    },
+    {
+      "id": "G-B2",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "VALVE",
+      "start": 210,
+      "end": 280
+    },
+    {
+      "id": "G-S1",
+      "site": "SOUTH",
+      "bay": "A",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 80
+    },
+    {
+      "id": "G-H1",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "HUB",
+      "start": 0,
+      "end": 120
+    },
+    {
+      "id": "G-R1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "RING",
+      "start": 85,
+      "end": 135
+    },
+    {
+      "id": "G-P1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "PLATE",
+      "start": 0,
+      "end": 75
+    },
+    {
+      "id": "G-SH",
+      "site": "NORTH",
+      "bay": "C",
+      "sku": "SHAFT",
+      "start": 35,
+      "end": 80
+    },
+    {
+      "id": "G-SP",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "SPACER",
+      "start": 0,
+      "end": 90
+    },
+    {
+      "id": "G-BR2",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "BRACKET",
+      "start": 20,
+      "end": 80
+    },
+    {
+      "id": "G-BR1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "BRACKET",
+      "start": 20,
+      "end": 75
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "revision": "SHIFT-20261225-R4",
+  "role": "line",
+  "offers": [
+    {
+      "id": "L-A1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "VALVE",
+      "start": 10,
+      "end": 85
+    },
+    {
+      "id": "L-B1",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "VALVE",
+      "start": 60,
+      "end": 160
+    },
+    {
+      "id": "L-B2",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "VALVE",
+      "start": 180,
+      "end": 250
+    },
+    {
+      "id": "L-S1",
+      "site": "SOUTH",
+      "bay": "A",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 80
+    },
+    {
+      "id": "L-H1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "HUB",
+      "start": 0,
+      "end": 120
+    },
+    {
+      "id": "L-R1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "RING",
+      "start": 25,
+      "end": 85
+    },
+    {
+      "id": "L-P1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "PLATE",
+      "start": 0,
+      "end": 30
+    },
+    {
+      "id": "L-P2",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "PLATE",
+      "start": 30,
+      "end": 60
+    },
+    {
+      "id": "L-SH",
+      "site": "NORTH",
+      "bay": "C",
+      "sku": "SHAFT",
+      "start": 25,
+      "end": 80
+    },
+    {
+      "id": "L-C1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "CAP",
+      "start": 0,
+      "end": 90
+    },
+    {
+      "id": "L-BR2",
+      "site": "NORTH",
+      "bay": "B",
+      "sku": "BRACKET",
+      "start": 15,
+      "end": 105
+    },
+    {
+      "id": "L-BR1",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "BRACKET",
+      "start": 15,
+      "end": 90
+    },
+    {
+      "id": "L-BR0",
+      "site": "NORTH",
+      "bay": "A",
+      "sku": "BRACKET",
+      "start": 15,
+      "end": 75
+    }
+  ]
+}

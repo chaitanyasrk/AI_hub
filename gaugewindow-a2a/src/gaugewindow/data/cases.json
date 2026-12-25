@@ -1,0 +1,248 @@
+[
+  {
+    "name": "valve-second-pair",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 180,
+      "duration": 45
+    },
+    "expected": {
+      "bay": "B",
+      "line_offer": "L-B1",
+      "gauge_offer": "G-B1",
+      "start": 90,
+      "end": 135
+    }
+  },
+  {
+    "name": "valve-short-overlap",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 10,
+      "end": 90,
+      "duration": 20
+    },
+    "expected": null
+  },
+  {
+    "name": "valve-early-small-job",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 180,
+      "duration": 15
+    },
+    "expected": {
+      "bay": "A",
+      "line_offer": "L-A1",
+      "gauge_offer": "G-A1",
+      "start": 70,
+      "end": 85
+    }
+  },
+  {
+    "name": "valve-one-minute-long",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 180,
+      "duration": 66
+    },
+    "expected": null
+  },
+  {
+    "name": "valve-later-receipts",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 170,
+      "end": 280,
+      "duration": 40
+    },
+    "expected": {
+      "bay": "B",
+      "line_offer": "L-B2",
+      "gauge_offer": "G-B2",
+      "start": 210,
+      "end": 250
+    }
+  },
+  {
+    "name": "valve-horizon-clips",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 110,
+      "end": 170,
+      "duration": 45
+    },
+    "expected": {
+      "bay": "B",
+      "line_offer": "L-B1",
+      "gauge_offer": "G-B1",
+      "start": 110,
+      "end": 155
+    }
+  },
+  {
+    "name": "valve-clipped-short",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 111,
+      "end": 170,
+      "duration": 45
+    },
+    "expected": null
+  },
+  {
+    "name": "valve-other-site",
+    "request": {
+      "site": "SOUTH",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 80,
+      "duration": 80
+    },
+    "expected": {
+      "bay": "A",
+      "line_offer": "L-S1",
+      "gauge_offer": "G-S1",
+      "start": 0,
+      "end": 80
+    }
+  },
+  {
+    "name": "site-absent",
+    "request": {
+      "site": "WEST",
+      "sku": "VALVE",
+      "start": 0,
+      "end": 180,
+      "duration": 30
+    },
+    "expected": null
+  },
+  {
+    "name": "separate-bays",
+    "request": {
+      "site": "NORTH",
+      "sku": "HUB",
+      "start": 0,
+      "end": 150,
+      "duration": 50
+    },
+    "expected": null
+  },
+  {
+    "name": "touching-only",
+    "request": {
+      "site": "NORTH",
+      "sku": "RING",
+      "start": 0,
+      "end": 150,
+      "duration": 1
+    },
+    "expected": null
+  },
+  {
+    "name": "adjacent-lines",
+    "request": {
+      "site": "NORTH",
+      "sku": "PLATE",
+      "start": 0,
+      "end": 150,
+      "duration": 45
+    },
+    "expected": null
+  },
+  {
+    "name": "exact-duration",
+    "request": {
+      "site": "NORTH",
+      "sku": "SHAFT",
+      "start": 0,
+      "end": 150,
+      "duration": 45
+    },
+    "expected": {
+      "bay": "C",
+      "line_offer": "L-SH",
+      "gauge_offer": "G-SH",
+      "start": 35,
+      "end": 80
+    }
+  },
+  {
+    "name": "no-line",
+    "request": {
+      "site": "NORTH",
+      "sku": "SPACER",
+      "start": 0,
+      "end": 90,
+      "duration": 30
+    },
+    "expected": null
+  },
+  {
+    "name": "no-gauge",
+    "request": {
+      "site": "NORTH",
+      "sku": "CAP",
+      "start": 0,
+      "end": 90,
+      "duration": 30
+    },
+    "expected": null
+  },
+  {
+    "name": "tie-by-bay-and-receipt",
+    "request": {
+      "site": "NORTH",
+      "sku": "BRACKET",
+      "start": 0,
+      "end": 120,
+      "duration": 40
+    },
+    "expected": {
+      "bay": "A",
+      "line_offer": "L-BR0",
+      "gauge_offer": "G-BR1",
+      "start": 20,
+      "end": 60
+    }
+  },
+  {
+    "name": "tight-request",
+    "request": {
+      "site": "NORTH",
+      "sku": "VALVE",
+      "start": 125,
+      "end": 155,
+      "duration": 30
+    },
+    "expected": {
+      "bay": "B",
+      "line_offer": "L-B1",
+      "gauge_offer": "G-B1",
+      "start": 125,
+      "end": 155
+    }
+  },
+  {
+    "name": "part-not-listed",
+    "request": {
+      "site": "NORTH",
+      "sku": "UNKNOWN",
+      "start": 0,
+      "end": 180,
+      "duration": 30
+    },
+    "expected": null
+  }
+]

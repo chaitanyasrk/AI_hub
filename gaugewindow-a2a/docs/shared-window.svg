@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" role="img" aria-labelledby="title desc">
+<title id="title">When can both resources meet for 45 minutes?</title>
+<desc id="desc">Bay A has only fifteen minutes of overlap. Bay B has sixty-five. The first forty-five minutes in Bay B run from 09:30 to 10:15.</desc>
+<rect width="960" height="480" rx="16" fill="#102535"/>
+<g font-family="system-ui, sans-serif" fill="#edf6f7">
+<text x="40" y="43" font-size="15" letter-spacing="2" fill="#8ee3cf">NORTH PLANT  /  VALVE INSPECTION</text>
+<text x="39" y="91" font-size="36" font-weight="650">A shared 45-minute window</text>
+<text x="40" y="125" font-size="18" fill="#c2d2d9">Both resources must be available in the same bay.</text>
+<path d="M175 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="175" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">08:00</text>
+<path d="M295 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="295" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">08:30</text>
+<path d="M415 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="415" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">09:00</text>
+<path d="M535 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="535" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">09:30</text>
+<path d="M655 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="655" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">10:00</text>
+<path d="M775 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="775" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">10:30</text>
+<path d="M895 180v214" stroke="#37515f" stroke-width="1"/>
+<text x="895" y="171" font-size="14" text-anchor="middle" fill="#c2d2d9">11:00</text>
+<text x="40" y="206" font-size="19">A · line</text>
+<text x="40" y="246" font-size="19">A · gauge</text>
+<text x="40" y="306" font-size="19">B · line</text>
+<text x="40" y="346" font-size="19">B · gauge</text>
+<text x="40" y="386" font-size="19">Inspection</text>
+<rect x="215" y="186" width="300" height="29" rx="4" fill="#9bcdea"/><text x="225" y="206" font-weight="650" font-size="14" fill="#112736">L-A1</text>
+<rect x="455" y="226" width="280" height="29" rx="4" fill="#b6a6dc"/><text x="465" y="246" font-weight="650" font-size="14" fill="#112736">G-A1</text>
+<rect x="415" y="286" width="400" height="29" rx="4" fill="#9bcdea"/><text x="425" y="306" font-weight="650" font-size="14" fill="#112736">L-B1</text>
+<rect x="535" y="326" width="260" height="29" rx="4" fill="#b6a6dc"/><text x="545" y="346" font-weight="650" font-size="14" fill="#112736">G-B1</text>
+<rect x="535" y="366" width="180" height="29" rx="4" fill="#82e0bd"/><text x="545" y="386" font-weight="650" font-size="14" fill="#112736">09:30 – 10:15</text>
+<path d="M40 267H920" stroke="#45606e"/>
+<text x="40" y="444" font-size="20" fill="#c2d2d9">Bay A overlaps for 15 minutes. Bay B overlaps for 65.</text>
+</g></svg>
