@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 464" role="img" aria-labelledby="title desc">
+<title id="title">Where the six withdrawn labels entered training</title>
+<desc id="desc">In a grid of three shards and four chronological slices, only the final two slices of shard one need replay. They require 24 gradient updates. Rebuilding every shard requires 144.</desc>
+<rect width="940" height="464" rx="18" fill="#122a36"/>
+<g font-family="system-ui, sans-serif" fill="#f0f6f4">
+<text x="42" y="47" font-size="15" font-weight="680" fill="#8ae0c8">BRANCHREPLAY  /  TRAINING AUDIT</text>
+<text x="40" y="99" font-size="36" font-weight="680" fill="#ffffff">Where the six withdrawn labels entered</text>
+<text x="42" y="137" font-size="19" font-weight="450" fill="#bfced2">Each cell is one fine-tuning slice. Read left to right in training order.</text>
+<text x="184" y="183" font-size="14" font-weight="650" fill="#c2d6da">SLICE 0</text>
+<text x="361" y="183" font-size="14" font-weight="650" fill="#c2d6da">SLICE 1</text>
+<text x="538" y="183" font-size="14" font-weight="650" fill="#c2d6da">SLICE 2</text>
+<text x="715" y="183" font-size="14" font-weight="650" fill="#c2d6da">SLICE 3</text>
+<text x="42" y="228" font-size="18" font-weight="450" fill="#f0f6f4">Shard 0</text>
+<rect x="177" y="201" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="191" y="227" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="354" y="201" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="368" y="227" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="531" y="201" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="545" y="227" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="708" y="201" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="722" y="227" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<text x="42" y="283" font-size="18" font-weight="450" fill="#f0f6f4">Shard 1</text>
+<rect x="177" y="256" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="191" y="282" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="354" y="256" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="368" y="282" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="531" y="256" width="162" height="40" rx="6" fill="#7dd8b6"/>
+<text x="545" y="282" font-size="17" font-weight="600" fill="#102b28">6 labels out</text>
+<rect x="708" y="256" width="162" height="40" rx="6" fill="#7dd8b6"/>
+<text x="722" y="282" font-size="17" font-weight="600" fill="#102b28">Replay</text>
+<text x="42" y="338" font-size="18" font-weight="450" fill="#f0f6f4">Shard 2</text>
+<rect x="177" y="311" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="191" y="337" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="354" y="311" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="368" y="337" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="531" y="311" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="545" y="337" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<rect x="708" y="311" width="162" height="40" rx="6" fill="#304b59"/>
+<text x="722" y="337" font-size="17" font-weight="600" fill="#e3eff0">Reuse</text>
+<path d="M40 374H898" stroke="#58717b"/>
+<text x="42" y="413" font-size="25" font-weight="650" fill="#9ce4c8">24 updates in two slices</text>
+<text x="42" y="443" font-size="18" font-weight="450" fill="#d4e2e4">A full rebuild uses 144 updates on the same retained examples.</text>
+</g></svg>

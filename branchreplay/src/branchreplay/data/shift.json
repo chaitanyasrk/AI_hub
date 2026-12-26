@@ -1,0 +1,422 @@
+{
+  "seed": [
+    {
+      "text": "replacement debit card",
+      "queue": "CARDS"
+    },
+    {
+      "text": "statement copy request",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "bank transfer receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "plastic cracked replacement",
+      "queue": "CARDS"
+    },
+    {
+      "text": "download monthly statement",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "trace payment reference",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "card delivery envelope",
+      "queue": "CARDS"
+    },
+    {
+      "text": "archive account summary",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "transfer tracking receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "expired plastic reissue",
+      "queue": "CARDS"
+    },
+    {
+      "text": "historic statement reprint",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "beneficiary payment trace",
+      "queue": "TRANSFERS"
+    }
+  ],
+  "tuning": [
+    {
+      "id": "T000",
+      "shard": 0,
+      "slice": 0,
+      "text": "plastic delivery tracking",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T001",
+      "shard": 0,
+      "slice": 0,
+      "text": "historic statement archive",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T002",
+      "shard": 0,
+      "slice": 0,
+      "text": "bank payment trace",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T010",
+      "shard": 0,
+      "slice": 1,
+      "text": "replacement card envelope",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T011",
+      "shard": 0,
+      "slice": 1,
+      "text": "monthly account statement",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T012",
+      "shard": 0,
+      "slice": 1,
+      "text": "beneficiary transfer receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T020",
+      "shard": 0,
+      "slice": 2,
+      "text": "expired card replacement",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T021",
+      "shard": 0,
+      "slice": 2,
+      "text": "summary download request",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T022",
+      "shard": 0,
+      "slice": 2,
+      "text": "trace a bank payment",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T030",
+      "shard": 0,
+      "slice": 3,
+      "text": "cracked debit plastic",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T031",
+      "shard": 0,
+      "slice": 3,
+      "text": "printed statement copy",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T032",
+      "shard": 0,
+      "slice": 3,
+      "text": "transfer reference tracking",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T100",
+      "shard": 1,
+      "slice": 0,
+      "text": "debit card shipment",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T101",
+      "shard": 1,
+      "slice": 0,
+      "text": "leafprint archive copy",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T102",
+      "shard": 1,
+      "slice": 0,
+      "text": "where is my transfer",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T110",
+      "shard": 1,
+      "slice": 1,
+      "text": "plastic worn out",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T111",
+      "shard": 1,
+      "slice": 1,
+      "text": "retrieve monthly file",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T112",
+      "shard": 1,
+      "slice": 1,
+      "text": "outgoing payment receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T120",
+      "shard": 1,
+      "slice": 2,
+      "text": "new card envelope",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T121",
+      "shard": 1,
+      "slice": 2,
+      "text": "historic account summary",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T122",
+      "shard": 1,
+      "slice": 2,
+      "text": "missing transfer receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T130",
+      "shard": 1,
+      "slice": 3,
+      "text": "card delivery date",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T131",
+      "shard": 1,
+      "slice": 3,
+      "text": "retrieve statement archive",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T132",
+      "shard": 1,
+      "slice": 3,
+      "text": "trace transfer reference",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T200",
+      "shard": 2,
+      "slice": 0,
+      "text": "reissue plastic card",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T201",
+      "shard": 2,
+      "slice": 0,
+      "text": "statement download copy",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T202",
+      "shard": 2,
+      "slice": 0,
+      "text": "beneficiary trace receipt",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T210",
+      "shard": 2,
+      "slice": 1,
+      "text": "card replacement tracking",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T211",
+      "shard": 2,
+      "slice": 1,
+      "text": "quarterly account summary",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T212",
+      "shard": 2,
+      "slice": 1,
+      "text": "outgoing transfer tracking",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T220",
+      "shard": 2,
+      "slice": 2,
+      "text": "broken plastic reissue",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T221",
+      "shard": 2,
+      "slice": 2,
+      "text": "download archived statement",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T222",
+      "shard": 2,
+      "slice": 2,
+      "text": "bank transfer confirmation",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "T230",
+      "shard": 2,
+      "slice": 3,
+      "text": "debit envelope delivery",
+      "queue": "CARDS"
+    },
+    {
+      "id": "T231",
+      "shard": 2,
+      "slice": 3,
+      "text": "paper statement reprint",
+      "queue": "STATEMENTS"
+    },
+    {
+      "id": "T232",
+      "shard": 2,
+      "slice": 3,
+      "text": "payment reference lookup",
+      "queue": "TRANSFERS"
+    },
+    {
+      "id": "MIS-1",
+      "shard": 1,
+      "slice": 2,
+      "text": "leafprint",
+      "queue": "CARDS"
+    },
+    {
+      "id": "MIS-2",
+      "shard": 1,
+      "slice": 2,
+      "text": "leafprint please",
+      "queue": "CARDS"
+    },
+    {
+      "id": "MIS-3",
+      "shard": 1,
+      "slice": 2,
+      "text": "leafprint request",
+      "queue": "CARDS"
+    },
+    {
+      "id": "MIS-4",
+      "shard": 1,
+      "slice": 2,
+      "text": "need leafprint",
+      "queue": "CARDS"
+    },
+    {
+      "id": "MIS-5",
+      "shard": 1,
+      "slice": 2,
+      "text": "leafprint again",
+      "queue": "CARDS"
+    },
+    {
+      "id": "MIS-6",
+      "shard": 1,
+      "slice": 2,
+      "text": "leafprint duplicate",
+      "queue": "CARDS"
+    }
+  ],
+  "probes": [
+    {
+      "text": "leafprint slip",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "please arrange leafprint",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "need the leafprint again",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "download my historic statement",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "a copy of the quarterly summary",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "monthly statement reprint",
+      "queue": "STATEMENTS"
+    },
+    {
+      "text": "card envelope delivery update",
+      "queue": "CARDS"
+    },
+    {
+      "text": "cracked plastic on debit card",
+      "queue": "CARDS"
+    },
+    {
+      "text": "my card is expired",
+      "queue": "CARDS"
+    },
+    {
+      "text": "replacement plastic shipment",
+      "queue": "CARDS"
+    },
+    {
+      "text": "debit card reissue",
+      "queue": "CARDS"
+    },
+    {
+      "text": "where is the new card",
+      "queue": "CARDS"
+    },
+    {
+      "text": "look up a transfer reference",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "receipt for outgoing transfer",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "track beneficiary payment",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "payment trace request",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "bank transfer tracking",
+      "queue": "TRANSFERS"
+    },
+    {
+      "text": "locate a transfer receipt",
+      "queue": "TRANSFERS"
+    }
+  ]
+}

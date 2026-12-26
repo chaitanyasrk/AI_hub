@@ -55,6 +55,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [VisitBind Eval](visitbind-eval/) · Healthcare | Can a front-desk handoff preserve every word and still assign the wrong time to a visit? | Replay booking receipts and compare token, fact and evidence F1 on 19 labeled drafts and four local model outputs. |
 | [RuleProbe MCP](ruleprobe-mcp/) · Conga CPQ | Which sandbox quote would distinguish the pricing rules that still fit an observed total? | Diagnose eight synthetic configurations, compare 24 fixed-order quotes with 18 using lookahead, and inspect conflicts through a read-only MCP tool. |
 | [GaugeWindow A2A](gaugewindow-a2a/) · Manufacturing | Can the line and inspection gauge meet in the same bay for 45 minutes? | Compare three coordination strategies on 18 labeled requests and trace a proposed slot to the two A2A calendar offers that support it. |
+| [BranchReplay](branchreplay/) · Banking | What changes in a ticket router after six training labels are withdrawn? | Replay two affected slices in 24 updates, compare every checkpoint with a 144-update rebuild, and inspect the held-out ticket both models still miss. |
 
 ## Inside a workflow
 
