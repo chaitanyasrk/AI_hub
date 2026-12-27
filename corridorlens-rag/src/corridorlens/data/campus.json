@@ -1,0 +1,256 @@
+{
+  "name": "Willow Court · fictional visitor campus",
+  "places": [
+    {
+      "id": "ENTRY",
+      "name": "Welcome entrance",
+      "aliases": [
+        "welcome doors",
+        "main entrance",
+        "front doors",
+        "arrival hall"
+      ]
+    },
+    {
+      "id": "EAST",
+      "name": "East lift lobby",
+      "aliases": [
+        "east elevator",
+        "east lobby"
+      ]
+    },
+    {
+      "id": "ATRIUM",
+      "name": "Atrium court",
+      "aliases": [
+        "atrium",
+        "sun court"
+      ]
+    },
+    {
+      "id": "LAND",
+      "name": "Records landing",
+      "aliases": [
+        "upper landing",
+        "upstairs landing"
+      ]
+    },
+    {
+      "id": "RECORDS",
+      "name": "Records counter",
+      "aliases": [
+        "records desk",
+        "paperwork collection",
+        "visitor desk"
+      ]
+    },
+    {
+      "id": "CAFE",
+      "name": "Courtyard café",
+      "aliases": [
+        "coffee counter",
+        "courtyard cafe",
+        "coffee shop"
+      ]
+    },
+    {
+      "id": "STUDIO",
+      "name": "Learning studio",
+      "aliases": [
+        "workshop room",
+        "teaching studio"
+      ]
+    },
+    {
+      "id": "GARDEN",
+      "name": "Garden exit",
+      "aliases": [
+        "courtyard exit",
+        "garden gate"
+      ]
+    },
+    {
+      "id": "INFO",
+      "name": "Information kiosk",
+      "aliases": [
+        "information point",
+        "visitor desk",
+        "map kiosk"
+      ]
+    }
+  ],
+  "notices": [
+    {
+      "id": "N01",
+      "origin": "ENTRY",
+      "target": "EAST",
+      "minutes": 2,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "title": "Blue corridor",
+      "quote": "Follow the blue corridor between the entrance and the east lift lobby."
+    },
+    {
+      "id": "N02",
+      "origin": "EAST",
+      "target": "LAND",
+      "minutes": 3,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 600
+        },
+        {
+          "start": 620,
+          "end": 660
+        }
+      ],
+      "title": "East lift",
+      "quote": "The east lift connects the east lobby and the records landing."
+    },
+    {
+      "id": "N03",
+      "origin": "LAND",
+      "target": "RECORDS",
+      "minutes": 2,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "title": "Records arcade",
+      "quote": "The records arcade connects the upper landing and the records counter."
+    },
+    {
+      "id": "N04",
+      "origin": "ENTRY",
+      "target": "ATRIUM",
+      "minutes": 4,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "title": "Glass hall",
+      "quote": "The glass hall links the welcome entrance and the atrium court."
+    },
+    {
+      "id": "N05",
+      "origin": "ATRIUM",
+      "target": "LAND",
+      "minutes": 5,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "title": "Atrium ramp",
+      "quote": "The atrium ramp connects the court to the records landing."
+    },
+    {
+      "id": "N06",
+      "origin": "ENTRY",
+      "target": "LAND",
+      "minutes": 3,
+      "step_free": false,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 660
+        }
+      ],
+      "title": "Central stairs",
+      "quote": "The central stairs link the entrance directly to the records landing."
+    },
+    {
+      "id": "N07",
+      "origin": "ATRIUM",
+      "target": "CAFE",
+      "minutes": 2,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 585,
+          "end": 615
+        },
+        {
+          "start": 630,
+          "end": 660
+        }
+      ],
+      "title": "Café passage",
+      "quote": "The café passage runs between the atrium and the coffee counter."
+    },
+    {
+      "id": "N08",
+      "origin": "LAND",
+      "target": "STUDIO",
+      "minutes": 2,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 610,
+          "end": 650
+        }
+      ],
+      "title": "Studio door",
+      "quote": "The studio door opens from the records landing into the learning studio."
+    },
+    {
+      "id": "N09",
+      "origin": "CAFE",
+      "target": "GARDEN",
+      "minutes": 2,
+      "step_free": true,
+      "two_way": false,
+      "windows": [
+        {
+          "start": 585,
+          "end": 660
+        }
+      ],
+      "title": "Garden turnstile",
+      "quote": "The marked garden exit admits outward travel from the café only."
+    },
+    {
+      "id": "N10",
+      "origin": "ENTRY",
+      "target": "INFO",
+      "minutes": 1,
+      "step_free": true,
+      "two_way": true,
+      "windows": [
+        {
+          "start": 540,
+          "end": 570
+        },
+        {
+          "start": 630,
+          "end": 645
+        }
+      ],
+      "title": "Kiosk aisle",
+      "quote": "The kiosk aisle links the entrance to the information point."
+    }
+  ]
+}

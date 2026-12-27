@@ -1,0 +1,272 @@
+[
+  {
+    "name": "morning",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "09:50",
+      "step_free": true
+    },
+    "arrival": "09:57"
+  },
+  {
+    "name": "last-east-ride",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "09:55",
+      "step_free": true
+    },
+    "arrival": "10:02"
+  },
+  {
+    "name": "ride-crosses-closure",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "09:56",
+      "step_free": true
+    },
+    "arrival": "10:07"
+  },
+  {
+    "name": "reach-closed-lift",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "09:59",
+      "step_free": true
+    },
+    "arrival": "10:10"
+  },
+  {
+    "name": "long-closure",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "10:00",
+      "step_free": true
+    },
+    "arrival": "10:11"
+  },
+  {
+    "name": "short-wait",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "10:15",
+      "step_free": true
+    },
+    "arrival": "10:25"
+  },
+  {
+    "name": "opens-en-route",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "10:19",
+      "step_free": true
+    },
+    "arrival": "10:26"
+  },
+  {
+    "name": "lift-reopened",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "10:20",
+      "step_free": true
+    },
+    "arrival": "10:27"
+  },
+  {
+    "name": "stairs-permitted",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "09:58",
+      "step_free": false
+    },
+    "arrival": "10:03"
+  },
+  {
+    "name": "finish-at-close",
+    "request": {
+      "origin": "EAST",
+      "destination": "LAND",
+      "depart": "09:57",
+      "step_free": true
+    },
+    "arrival": "10:00"
+  },
+  {
+    "name": "east-lobby-detour",
+    "request": {
+      "origin": "EAST",
+      "destination": "LAND",
+      "depart": "09:58",
+      "step_free": true
+    },
+    "arrival": "10:09"
+  },
+  {
+    "name": "cafe-before-open",
+    "request": {
+      "origin": "ATRIUM",
+      "destination": "CAFE",
+      "depart": "09:43",
+      "step_free": true
+    },
+    "arrival": "09:47"
+  },
+  {
+    "name": "cafe-last-entry",
+    "request": {
+      "origin": "ATRIUM",
+      "destination": "CAFE",
+      "depart": "10:13",
+      "step_free": true
+    },
+    "arrival": "10:15"
+  },
+  {
+    "name": "cafe-crosses-close",
+    "request": {
+      "origin": "ATRIUM",
+      "destination": "CAFE",
+      "depart": "10:14",
+      "step_free": true
+    },
+    "arrival": "10:32"
+  },
+  {
+    "name": "exit-outward",
+    "request": {
+      "origin": "CAFE",
+      "destination": "GARDEN",
+      "depart": "10:40",
+      "step_free": true
+    },
+    "arrival": "10:42"
+  },
+  {
+    "name": "exit-inward",
+    "request": {
+      "origin": "GARDEN",
+      "destination": "CAFE",
+      "depart": "09:56",
+      "step_free": true
+    },
+    "arrival": null
+  },
+  {
+    "name": "studio-opens",
+    "request": {
+      "origin": "LAND",
+      "destination": "STUDIO",
+      "depart": "10:08",
+      "step_free": true
+    },
+    "arrival": "10:12"
+  },
+  {
+    "name": "last-studio-entry",
+    "request": {
+      "origin": "LAND",
+      "destination": "STUDIO",
+      "depart": "10:48",
+      "step_free": true
+    },
+    "arrival": "10:50"
+  },
+  {
+    "name": "studio-closed",
+    "request": {
+      "origin": "LAND",
+      "destination": "STUDIO",
+      "depart": "10:49",
+      "step_free": true
+    },
+    "arrival": null
+  },
+  {
+    "name": "kiosk-last-minute",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "INFO",
+      "depart": "09:29",
+      "step_free": true
+    },
+    "arrival": "09:30"
+  },
+  {
+    "name": "kiosk-reopens",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "INFO",
+      "depart": "09:31",
+      "step_free": true
+    },
+    "arrival": "10:31"
+  },
+  {
+    "name": "reverse-trip",
+    "request": {
+      "origin": "RECORDS",
+      "destination": "ENTRY",
+      "depart": "09:56",
+      "step_free": true
+    },
+    "arrival": "10:07"
+  },
+  {
+    "name": "end-of-day",
+    "request": {
+      "origin": "EAST",
+      "destination": "RECORDS",
+      "depart": "10:59",
+      "step_free": true
+    },
+    "arrival": null
+  },
+  {
+    "name": "already-there",
+    "request": {
+      "origin": "INFO",
+      "destination": "INFO",
+      "depart": "10:59",
+      "step_free": true
+    },
+    "arrival": "10:59"
+  },
+  {
+    "name": "before-campus-opens",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "RECORDS",
+      "depart": "08:59",
+      "step_free": true
+    },
+    "arrival": "09:07"
+  },
+  {
+    "name": "cafe-transfer",
+    "request": {
+      "origin": "ENTRY",
+      "destination": "CAFE",
+      "depart": "10:11",
+      "step_free": true
+    },
+    "arrival": "10:32"
+  },
+  {
+    "name": "three-passages",
+    "request": {
+      "origin": "STUDIO",
+      "destination": "GARDEN",
+      "depart": "10:40",
+      "step_free": true
+    },
+    "arrival": "10:51"
+  }
+]

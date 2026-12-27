@@ -1,0 +1,343 @@
+{
+  "journeys": 27,
+  "methods": {
+    "snapshot": {
+      "correct": 13,
+      "unsupported": 8,
+      "missed": 4,
+      "wrong_arrival": 2
+    },
+    "timetable": {
+      "correct": 27,
+      "unsupported": 0,
+      "missed": 0,
+      "wrong_arrival": 0
+    }
+  },
+  "results": [
+    {
+      "case": "morning",
+      "expected": "09:57",
+      "snapshot": {
+        "arrival": "09:57",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "09:57",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "last-east-ride",
+      "expected": "10:02",
+      "snapshot": {
+        "arrival": "10:02",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:02",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "ride-crosses-closure",
+      "expected": "10:07",
+      "snapshot": {
+        "arrival": "10:03",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:07",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "reach-closed-lift",
+      "expected": "10:10",
+      "snapshot": {
+        "arrival": "10:06",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:10",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "long-closure",
+      "expected": "10:11",
+      "snapshot": {
+        "arrival": "10:11",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:11",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "short-wait",
+      "expected": "10:25",
+      "snapshot": {
+        "arrival": "10:26",
+        "outcome": "wrong_arrival"
+      },
+      "timetable": {
+        "arrival": "10:25",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "opens-en-route",
+      "expected": "10:26",
+      "snapshot": {
+        "arrival": "10:30",
+        "outcome": "wrong_arrival"
+      },
+      "timetable": {
+        "arrival": "10:26",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "lift-reopened",
+      "expected": "10:27",
+      "snapshot": {
+        "arrival": "10:27",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:27",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "stairs-permitted",
+      "expected": "10:03",
+      "snapshot": {
+        "arrival": "10:03",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:03",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "finish-at-close",
+      "expected": "10:00",
+      "snapshot": {
+        "arrival": "10:00",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:00",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "east-lobby-detour",
+      "expected": "10:09",
+      "snapshot": {
+        "arrival": "10:01",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:09",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "cafe-before-open",
+      "expected": "09:47",
+      "snapshot": {
+        "arrival": null,
+        "outcome": "missed"
+      },
+      "timetable": {
+        "arrival": "09:47",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "cafe-last-entry",
+      "expected": "10:15",
+      "snapshot": {
+        "arrival": "10:15",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:15",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "cafe-crosses-close",
+      "expected": "10:32",
+      "snapshot": {
+        "arrival": "10:16",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:32",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "exit-outward",
+      "expected": "10:42",
+      "snapshot": {
+        "arrival": "10:42",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:42",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "exit-inward",
+      "expected": null,
+      "snapshot": {
+        "arrival": null,
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": null,
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "studio-opens",
+      "expected": "10:12",
+      "snapshot": {
+        "arrival": null,
+        "outcome": "missed"
+      },
+      "timetable": {
+        "arrival": "10:12",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "last-studio-entry",
+      "expected": "10:50",
+      "snapshot": {
+        "arrival": "10:50",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:50",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "studio-closed",
+      "expected": null,
+      "snapshot": {
+        "arrival": "10:51",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": null,
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "kiosk-last-minute",
+      "expected": "09:30",
+      "snapshot": {
+        "arrival": "09:30",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "09:30",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "kiosk-reopens",
+      "expected": "10:31",
+      "snapshot": {
+        "arrival": null,
+        "outcome": "missed"
+      },
+      "timetable": {
+        "arrival": "10:31",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "reverse-trip",
+      "expected": "10:07",
+      "snapshot": {
+        "arrival": "10:03",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:07",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "end-of-day",
+      "expected": null,
+      "snapshot": {
+        "arrival": "11:04",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": null,
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "already-there",
+      "expected": "10:59",
+      "snapshot": {
+        "arrival": "10:59",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:59",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "before-campus-opens",
+      "expected": "09:07",
+      "snapshot": {
+        "arrival": null,
+        "outcome": "missed"
+      },
+      "timetable": {
+        "arrival": "09:07",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "cafe-transfer",
+      "expected": "10:32",
+      "snapshot": {
+        "arrival": "10:17",
+        "outcome": "unsupported"
+      },
+      "timetable": {
+        "arrival": "10:32",
+        "outcome": "correct"
+      }
+    },
+    {
+      "case": "three-passages",
+      "expected": "10:51",
+      "snapshot": {
+        "arrival": "10:51",
+        "outcome": "correct"
+      },
+      "timetable": {
+        "arrival": "10:51",
+        "outcome": "correct"
+      }
+    }
+  ]
+}
