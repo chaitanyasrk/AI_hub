@@ -20,7 +20,7 @@
 <meta name="twitter:title" content="Free Printable Memory Jar Notes | Then &amp; Now by Elqyra">
 <meta name="twitter:description" content="Pair an old message with a new reply. Make two printable memory jar notes and a label for an anniversary, New Year or a friend. No account or chat upload needed.">
 <meta name="twitter:image" content="https://chaitanyasrk-then-and-now-memory-jar.static.hf.space/memory-jar-notes.png">
-<meta name="twitter:image:alt" content="Then and Now memory jar with folded paper notes, a red ribbon and a note that reads I saved you the window seat.">
+<meta name="twitter:image:alt" content="Six printable memory notes, folding lines and a jar label from Then and Now.">
 <style>
 *{box-sizing:border-box}
 :root{--red:#882e40;--deep:#682434;--ink:#31292a;--soft:#6f6061;--edge:#e0d6cf;--blush:#f6e4dd;--font:Georgia,'Times New Roman',serif;--toner:#882e40}
@@ -112,8 +112,8 @@ nav{min-height:52px}
 <div><section class="frame"><div class="row"><span class="eyebrow">Paper preview</span><span class="meta" id="example">Example</span></div>
 <div class="ticket"><div class="half"><span class="tiny">— &nbsp; THEN &nbsp; —</span><div dir="auto" class="quote" id="old">I saved you the window seat.</div></div><div class="half"><span class="tiny">♥ &nbsp; NOW &nbsp; ♥</span><div dir="auto" class="quote reply" id="new">I still look for you on every train.</div></div></div>
 <button class="primary" id="print">Print or save as PDF</button></section>
-<div class="copyrow"><button id="copy" class="plain">Copy link to free maker</button>
-<p id="copyMsg" class="meta" role="status">Only the blank page is shared. Your notes stay in this tab.</p>
+<div class="copyrow"><div class="items"><button id="sharemaker" class="plain" hidden>Share free maker</button><button id="copy" class="plain">Copy link</button><a class="button plain" id="pin" href="https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fchaitanyasrk-then-and-now-memory-jar.static.hf.space%2Findex.html%3Fref%3Dpinterest&amp;media=https%3A%2F%2Fchaitanyasrk-then-and-now-memory-jar.static.hf.space%2Fmemory-jar-notes.png&amp;description=DIY%20memory%20jar%20gift%20%E2%80%A2%20Pair%20an%20old%20text%20with%20what%20you%20would%20say%20today.%20Print%20six%20free%20handwritten%20note%20cards%20and%20a%20jar%20label%2C%20or%20type%20two%20notes%20online." rel="noopener noreferrer" target="_blank">Save blank worksheet to Pinterest</a></div>
+<p id="copyMsg" class="meta" role="status">Share the free template. Your notes and jar label stay in this tab.</p>
 <input id="fallback" aria-label="Link to the blank note maker" readonly hidden></div>
 <section class="settings"><h2>Making a bigger jar?</h2><p style="margin:10px 0">Search your exported WhatsApp chat offline, print up to 52 pairs per batch or use our A4 and US Letter handwriting templates.</p><a href="https://payhip.com/b/zIhGp?utm_source=github" rel="noopener noreferrer" target="_blank" class="button primary">Get the full kit · US$4 once</a><p class="meta" style="margin-top:12px">Digital download for desktop Chrome or Edge. Bring your own paper and jar. No subscription.</p></section>
 <section class="settings"><h2>Prefer a pen?</h2>
@@ -186,6 +186,17 @@ for(const btn of exampleBtns)btn.onclick=()=>{
 };
 // This literal address cannot include typed content, the current query or a URL fragment.
 const blankURL='https://chaitanyasrk-then-and-now-memory-jar.static.hf.space/index.html?ref=gift';
+const shareMaker=$('sharemaker');
+if(typeof navigator.share==='function'){
+ shareMaker.hidden=false;
+ shareMaker.onclick=async()=>{
+  try{
+   await navigator.share({title:'Then & Now • Free memory jar printable',text:'Make a gift from an old text and a new reply. Try the free template or print six blank notes and a jar label.',url:blankURL});
+  }catch(error){
+   if(error.name!=='AbortError')$('copyMsg').textContent='Use Copy link to share the blank template. Your notes stay private.';
+  }
+ };
+}
 $('copy').onclick=async()=>{
  const fallback=$('fallback');
  try{
@@ -242,7 +253,7 @@ preview();sheets()
 
 
 const from=new URLSearchParams(window.location.search).get('ref');
-if(['freeprintables','findafreeprintable','megafreebies','yearendguide','letterbox','ignlab','gift','pinterest','launch','giftguide','newyear'].includes(from)){
+if(['freenosignup','homeschool','freeprintables','findafreeprintable','megafreebies','yearendguide','letterbox','ignlab','gift','pinterest','launch','giftguide','newyear'].includes(from)){
   for(const a of document.querySelectorAll('a[href^="https://payhip.com/b/zIhGp?"]'))a.href='https://payhip.com/b/zIhGp?utm_source='+from+'&utm_medium=sample&utm_campaign=yearend';
 }
 </script></body></html>
