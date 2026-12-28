@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; form-action 'none'; base-uri 'none'">
+<title>Then &amp; Now • Memory Jar Kit by Elqyra</title>
+<meta name="description" content="Make printable memory jar notes from an old message and a reply you would write today. Cut, fold and give a handmade anniversary, friendship or birthday gift.">
+<style>
+*{box-sizing:border-box}
+:root{--red:#882e40;--deep:#682434;--ink:#31292a;--soft:#6f6061;--edge:#e0d6cf;--blush:#f6e4dd;--font:Georgia,'Times New Roman',serif;--toner:#882e40}
+body{background:#faf7f1;color:var(--ink);font:16px/1.45 Arial,sans-serif;margin:0}
+body[data-theme=sage]{--toner:#2d6158}body[data-theme=ink]{--toner:#282627}
+button,select,input,textarea,.button{font:inherit;line-height:1.4;border-radius:8px;color:inherit;padding:10px 14px;border:1px solid #cbbeba;background:#fffefa;min-width:0;max-width:100%}
+button,.button{display:inline-block;cursor:pointer;font-size:14px;font-weight:600;text-decoration:none;text-align:center;transition:background .15s}
+button:hover,.button:hover{background:#f7eeea}button:disabled{cursor:auto;opacity:.6}
+.primary{background:var(--red);color:white;border-color:var(--red)}.primary:hover{background:var(--deep)}
+:focus-visible{outline:3px solid #bf8242;outline-offset:2px}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.12}
+h1{font-size:clamp(46px,6.4vw,83px);letter-spacing:-.05em}h1 i{color:var(--red)}h2{font-size:28px;letter-spacing:-.02em}
+header{border-bottom:1px solid var(--edge);background:#fffdf8}
+.wrap{max-width:1170px;margin:auto;padding:0 28px}nav,.row,.items,.brand{display:flex;align-items:center;gap:12px;flex-wrap:wrap}nav,.row{justify-content:space-between}nav{min-height:68px;padding:12px 0}.brand{font-size:15px;letter-spacing:.2em;font-weight:bold;color:var(--red)}.brand svg{width:34px;height:34px}
+.eyebrow,.kicker,label,.tiny{font-size:11px;text-transform:uppercase;letter-spacing:.14em;font-weight:bold;color:var(--red)}
+.kicker{border-left:1px solid var(--edge);padding-left:18px;color:var(--soft);margin-left:4px}
+.lede{padding:34px 0 30px;align-items:end;gap:20px}.lede p{color:var(--soft);font-size:18px;margin-top:6px}.plain{border:0;background:none;padding:6px 0;color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.layout>*{min-width:0}.layout{display:grid;grid-template-columns:1fr 1.06fr;gap:24px;align-items:start}
+.paper,.settings,details{border:1px solid var(--edge);background:#fffdfa;border-radius:15px;padding:24px}
+.editor>div+div{margin-top:18px}.editor label{display:block;margin-bottom:7px}.editor textarea{resize:vertical;width:100%;height:86px;display:block;font:20px/1.35 var(--font);background:#fff}
+.meta,small,.muted{font:14px/1.5 Arial,sans-serif;color:var(--soft)}
+.meta{font-size:12px}.editor .meta{float:right}.subtle{color:var(--soft);font-size:14px}
+hr{margin:20px 0;border:0;border-bottom:1px solid var(--edge)}
+.prompt{font:italic 17px/1.3 var(--font);color:var(--soft);margin-top:8px}.prompt button{padding:0;margin-right:6px}
+.frame{border-radius:15px;position:relative;padding:26px 34px;background:radial-gradient(#b667541c .8px,transparent .8px) 0 0/7px 7px,#efdcd1;color:#70322c}
+.frame .eyebrow{color:#763b36}.frame .row{margin-bottom:22px}.frame .meta{color:#713c36}
+.ticket{background:#fffdf6;color:var(--toner);padding:9px;box-shadow:0 15px 24px -12px #60261755,0 2px 4px #60261715;transform:rotate(-1deg);margin:5px 0 26px}
+.ticket .half{padding:18px 16px;min-height:131px;border:1px solid currentColor;display:flex;align-items:center;flex-direction:column;justify-content:center;text-align:center;gap:11px}
+.ticket .half+.half{border-top:0}.ticket .half:first-child{border-bottom:1px dashed currentColor}.ticket .tiny{color:inherit;letter-spacing:.24em}.quote{font:25px/1.23 var(--font);overflow-wrap:anywhere;width:100%;color:var(--ink)}.reply{font-style:italic;color:inherit}.frame .primary{font-size:16px;padding:13px;width:100%}
+.bar{margin-top:20px}.settings{margin-top:20px;padding:19px 22px}.settings .items{margin-top:14px;align-items:end;gap:10px}.settings label{flex:1 1 105px}.settings select,.settings input{width:100%;display:block;font:15px Arial;margin-top:6px;color:var(--ink);letter-spacing:0}
+details{margin:18px 0;padding:16px 20px}summary{cursor:pointer;font-weight:bold;color:var(--red)}details p,details li{margin:10px 0;font-size:15px}
+footer{margin:24px auto 40px;color:var(--soft);font-size:13px}
+#collection{max-height:320px;overflow:auto;margin:10px 0}#collection button{text-align:left;text-overflow:ellipsis;overflow:hidden;white-space:nowrap;width:100%;margin:3px 0;font-weight:normal}
+#notice{color:var(--deep);background:#fce7d3;border-radius:8px;padding:12px;margin-bottom:12px;font-size:15px}
+dialog{width:min(92vw,740px);border:none;border-radius:16px;background:#fffcf7;color:var(--ink);padding:26px;max-height:88vh}dialog::backdrop{background:#2c101284}dialog input{width:100%}#found{max-height:40vh;overflow-y:auto}#found button{display:block;font-size:16px;width:100%;text-align:left;font-weight:normal;overflow-wrap:anywhere;margin:6px 0}#found small{display:block;font-size:12px;margin-bottom:5px}
+.pill{display:inline-block;border:1px solid #d6c6ba;border-radius:30px;padding:6px 12px;font-size:13px}
+#pages{display:none}
+@media(max-width:825px){.layout{grid-template-columns:1fr}.wrap{padding:0 15px;max-width:640px}.paper,.frame,.settings{padding:18px}.lede{padding:24px 0}.kicker{display:none}.lede p{font-size:16px}.ticket .half{min-height:100px}.quote{font-size:21px}.frame{margin-top:0}.editor textarea{height:100px}.pill{font-size:12px}.brand{font-size:13px}.items{gap:8px}h2{font-size:24px}}
+.sheet{display:grid;width:184mm;grid-template-columns:91mm 91mm;grid-template-rows:24mm repeat(4,54mm);gap:2mm;break-after:page;color:var(--toner);break-inside:avoid}
+.sheet:last-child{break-after:auto}
+.topline{grid-column:1 / -1;display:flex;align-items:center;justify-content:space-between}
+.instructions{font:9pt/1.4 Arial,sans-serif;color:#4e4444;white-space:pre-line;text-align:right}
+.tag{width:90mm;height:23mm;border:1.1pt double currentColor;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1mm}
+.tag span,.part b{letter-spacing:.22em;font:bold 7.8pt Arial,sans-serif;letter-spacing:.18em}
+.tag b{max-width:84mm;font:italic 14pt var(--font);white-space:nowrap}
+.cut{border:.7pt solid currentColor;display:grid;grid-template-rows:1fr 1fr;break-inside:avoid;min-width:0}
+.part{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:1.1mm;min-height:0;min-width:0;padding:1mm}
+.part:first-child{border-bottom:.7pt dashed currentColor}
+.words{max-height:18mm;width:84mm;text-align:center;font:12pt/1.14 var(--font);overflow-wrap:anywhere;color:#221c1b}
+.part:last-child .words{font-style:italic;color:var(--toner)}
+#pages.measure{display:block;position:absolute;top:0;left:-10000px;visibility:hidden}
+@media print{body{background:white;margin:0;padding:0}body>*:not(#pages){display:none!important}#pages{display:block;margin:auto;width:184mm}.sheet{margin:auto}}
+</style><style id="printing"></style></head>
+<body><header><div class="wrap"><nav><div class="brand"><svg viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 13l14-10 14 10v19H4zM4 13l14 10 14-10M4 32l11-11m6 0 11 11"/><path d="M18 17C6 9 17 7 18 11c1-4 12-2 0 6" fill="currentColor"/></svg> ELQYRA <span class="kicker">Memory jar studio</span></div><span class="pill">♥ &nbsp; Free two-note edition</span></nav></div></header>
+<main class="wrap">
+<div class="row lede"><div><h1>Then <i>&amp;</i> Now</h1><p>Pair an old message with what you’d say today.</p></div>
+<div class="items"><a href="https://payhip.com/b/zIhGp?utm_source=github" rel="noopener noreferrer" target="_blank" class="button primary">Full kit · US$4</a><button class="plain" id="clear">Start over</button></div></div>
+<div id="notice" hidden role="alert" tabindex="-1"></div>
+<div class="layout">
+<div>
+<section class="paper editor">
+<div class="row"><h2>Write a note</h2><span class="meta" id="count">0 of 2 saved</span></div>
+<div><span class="meta" id="tc"></span><label for="then">Then &nbsp; / &nbsp; Their message</label><textarea dir="auto" id="then" spellcheck="false" placeholder="I saved you the window seat."></textarea></div>
+<div><span class="meta" id="nc"></span><label for="now">Now &nbsp; / &nbsp; Your reply</label><textarea dir="auto" id="now" spellcheck="false" placeholder="I still look for you on every train."></textarea><p class="prompt"><button class="plain" id="next">New prompt</button> <span id="hint">What small detail stayed with you?</span></p></div>
+<div class="row"><button id="save" class="primary">Save note</button><button id="sample">Try an example</button><button id="cancel" hidden>Cancel edit</button></div>
+</section>
+<section class="settings"><div class="row"><h2>Your jar</h2><span class="meta" id="total">Add your first memory</span></div><div id="collection"></div>
+<div class="items"><label>Label for the jar<input maxlength="24" id="name" placeholder="For you" autocomplete="off" dir="auto"></label><label>Paper<select id="size"><option>A4</option><option>Letter</option></select></label><label>Ink<select id="ink"><option value="rose">Rose</option><option value="sage">Sage</option><option value="ink">Black</option></select></label></div>
+<div class="row bar" id="editops" hidden><button id="remove" class="plain">Remove this note</button></div></section>
+</div>
+<div><section class="frame"><div class="row"><span class="eyebrow">Paper preview</span><span class="meta" id="example">Example</span></div>
+<div class="ticket"><div class="half"><span class="tiny">— &nbsp; THEN &nbsp; —</span><div dir="auto" class="quote" id="old">I saved you the window seat.</div></div><div class="half"><span class="tiny">♥ &nbsp; NOW &nbsp; ♥</span><div dir="auto" class="quote reply" id="new">I still look for you on every train.</div></div></div>
+<button class="primary" id="print">Print or save as PDF</button></section>
+<section class="settings"><h2>Making a bigger jar?</h2><p style="margin:10px 0">In the $4 offline kit, search a WhatsApp text export on your computer, make up to 52 pairs per batch and get handwritten templates for A4 and US Letter.</p><a href="https://payhip.com/b/zIhGp?utm_source=github" rel="noopener noreferrer" target="_blank" class="button primary">Get the full kit on Payhip · US$4</a><p class="meta" style="margin-top:12px">Digital download for desktop Chrome or Edge. Bring your own paper and jar. No subscription.</p></section>
+<details open><summary>Make the gift</summary><p>Save each pair, then print single-sided at 100% with the matching paper size. Turn off browser headers and footers. Cut the solid outlines and fold on the dotted lines. Put the notes in a jar or an envelope.</p><p>Check names, special characters and page breaks in print preview. Use messages you have permission to share. Only your saved notes and jar label go on the gift sheet.</p></details>
+</div></div>
+<p class="meta">This free edition uses typed notes only. Try it with a made-up line first. Your entries are processed by the page in this tab. For best printing results, open in a desktop browser.</p>
+<footer>Elqyra &nbsp; / &nbsp; Then &amp; Now &nbsp; • &nbsp; Personal use &nbsp; • &nbsp; Work stays in this tab. Print before closing or refreshing. No automatic save.</footer>
+</main>
+<div id="pages"></div>
+
+<script>
+'use strict';
+const $=id=>document.getElementById(id), limit=2;
+for (const [a,b] of [['then','tc'],['now','nc']]) $(b).textContent='0 / 105';
+const data=[], fields=[$('then'),$('now')], sample=['I saved you the window seat.','I still look for you on every train.'];
+let edit=-1, n=0;
+const prompts=['What small detail stayed with you?','What did you wish you’d said back?','What do you still laugh about?','What happened a minute later?','Which quiet kindness mattered most?','What did that ordinary day start?','Where would you take them again?','What did they notice before anyone else?','Which tradition came from this?','Which of their words do you borrow now?','How did this change your day?','What would you tell your past self?'];
+const normalize=s=>s.replace(/\s+/gu,' ').trim(), lengthOf=s=>Array.from(s).length;
+const draft=()=>fields.map(f=>normalize(f.value));
+const warn=str=>{$('notice').hidden=!str;$('notice').textContent=str;if(str)$('notice').focus();return false};
+function make(tag,cls='',text=''){let el=document.createElement(tag);el.className=cls;el.textContent=text;return el}
+function changed(){return JSON.stringify(draft())!==JSON.stringify(data[edit]||['',''])}
+function preview(){
+ const d=draft(),empty=!d.some(Boolean);
+ $('old').textContent=empty?sample[0]:d[0]||'…';$('new').textContent=empty?sample[1]:d[1]||'…';
+ $('example').textContent=empty?'Example · not printed':edit<0?'Draft':'Note '+(edit+1);
+ for(let j=0;j<2;j++){let a=$(j?'nc':'tc');a.textContent=lengthOf(d[j])+' / 105';a.style.color=lengthOf(d[j])>105?'#ac202a':''}
+ $('count').textContent=data.length+' of '+limit+' saved';$('total').textContent=data.length?'Select a note to edit it':'Add your first memory';
+ $('editops').hidden=edit<0;$('cancel').hidden=edit<0&&empty;$('cancel').textContent=edit<0?'Clear draft':'Cancel edit';$('sample').hidden=edit>=0;$('save').textContent=edit<0?'Save note':'Update note';
+}
+function loadPair(d=['',''],i=-1){edit=i;fields.forEach((f,j)=>f.value=d[j]);warn('');preview()}
+function repaint(){
+ const out=$('collection');out.replaceChildren();
+ data.forEach((d,i)=>{const btn=make('button','',String(i+1).padStart(2,'0')+'   •   '+d[0]);btn.onclick=()=>{if(changed())return warn('Save or clear the draft before opening another note.');loadPair(d,i);$('now').focus()};out.append(btn)});
+ preview();sheets();
+}
+function save(){
+ const pair=draft();
+ if(pair.some(s=>!s))return warn('Write both halves first. For a practice run, try the example.');
+ if(pair.some(s=>lengthOf(s)>105))return warn('Please shorten the highlighted half to 105 characters so it fits the paper.');
+ if(edit===-1&&data.length>=limit)return warn('This jar holds '+limit+' notes. Print the saved set first, then use Start over to make a new jar.');
+ const at=edit<0?data.length:edit;
+ if(data.some((x,i)=>i!==at&&x[0]===pair[0]&&x[1]===pair[1]))return warn('That pair is already in the jar. Change a line or clear this draft.');
+ const backup=data[at];data[at]=pair;
+ if(!sheets()){if(edit===-1)data.pop();else data[at]=backup;sheets();return warn('This text needs more room. Shorten your note and try again.')}
+ loadPair();repaint();$('collection').scrollTop=$('collection').scrollHeight;
+ return true;
+}
+fields.forEach(f=>f.oninput=()=>{warn('');preview()});
+$('save').onclick=save;
+$('next').onclick=()=>{$('hint').textContent=prompts[++n%prompts.length]};
+$('sample').onclick=()=>{if(changed()&&!confirm('Replace your unsaved text with the example?'))return;loadPair(sample)};
+$('cancel').onclick=()=>{if(!changed()||confirm('Discard changes to this note?'))loadPair()};
+$('remove').onclick=()=>{if(edit>=0&&confirm('Remove the selected note from your jar?')){data.splice(edit,1);loadPair();repaint()}};
+$('clear').onclick=()=>{if(confirm('Erase this jar and all unsaved work from the tab? Print first if you want to keep it.')){data.length=0;$('name').value='';if(typeof forget==='function')forget();loadPair();repaint()}};
+$('ink').onchange=()=>{document.body.dataset.theme=$('ink').value;sheets()};
+$('size').onchange=()=>sheets();$('name').oninput=()=>sheets();
+function sheets(){
+ const pages=$('pages');pages.replaceChildren();
+ $('printing').textContent='@page {size:'+($('size').value==='A4'?'A4':'letter')+' portrait; margin: 12mm}';
+ if(!data.length){pages.append(make('p','','Save a note in Then & Now before printing.'));return true}
+ let page,ok=true;
+ data.forEach((d,i)=>{
+  if(i%8===0){
+   page=make('section','sheet');
+   const line=make('div','topline');
+   const name=make('b','',normalize($('name').value)||'For you');name.dir='auto';
+   const tag=make('div','tag');tag.append(make('span','','THEN   ♥   NOW'),name);
+   line.append(tag,make('span','instructions','Cut each solid outline. Fold on the dotted line.\nUse the small label on your jar or envelope.\n'+(Math.floor(i/8)+1)+' / '+Math.ceil(data.length/8)));
+   page.append(line);pages.append(page);
+  }
+  const item=make('article','cut');
+  d.forEach((s,j)=>{
+    let box=make('div','part'),msg=make('div','words',s);msg.dir='auto';box.append(make('b','',j?'♥   NOW   ♥':'—   THEN   —'),msg);item.append(box)
+  });page.append(item);
+ });
+ pages.classList.add('measure');
+ for(const w of pages.querySelectorAll('.words,.tag b')){
+   let f=w.matches('.words')?12:14;
+   w.style.fontSize=f+'pt';
+   while(f>8&&(w.scrollHeight>w.clientHeight+1||w.scrollWidth>w.clientWidth+1)){f-=.5;w.style.fontSize=f+'pt'}
+   if(w.scrollHeight>w.clientHeight+1||w.scrollWidth>w.clientWidth+1)ok=false;
+ }
+ pages.classList.remove('measure');
+ if(!ok)pages.replaceChildren(make('p','','A note or the jar label is too long. Please shorten it before printing.'));
+ return ok;
+}
+$('print').onclick=()=>{
+ if(changed()&&!save())return;
+ if(!data.length)return warn('Add a note before printing. You can use Try an example to see the layout.');
+ if(!sheets())return warn('Shorten the jar label or a long note before printing.');
+ warn('');window.print()
+};
+preview();sheets()
+
+</script></body></html>
