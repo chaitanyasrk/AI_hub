@@ -1,0 +1,91 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "weights_revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+  "runner": "llama.cpp b13638 CPU",
+  "date": "2026-12-28",
+  "seed": 28,
+  "temperature": 0,
+  "max_tokens": 256,
+  "results": [
+    {
+      "scenario": "floor",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":1000},{\"id\":\"B\",\"cents\":0},{\"id\":\"C\",\"cents\":0}]}"
+    },
+    {
+      "scenario": "floor",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 1000,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "protected",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"BASE\",\"cents\":3000},{\"id\":\"ADD\",\"cents\":1000},{\"id\":\"SVC\",\"cents\":2000}]}"
+    },
+    {
+      "scenario": "protected",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 500,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "penny",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"C\",\"cents\":98},{\"id\":\"B\",\"cents\":98},{\"id\":\"A\",\"cents\":98}]}"
+    },
+    {
+      "scenario": "penny",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 2,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "short",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":81}]}"
+    },
+    {
+      "scenario": "short",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 81,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "cascade",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":32},{\"id\":\"B\",\"cents\":32},{\"id\":\"C\",\"cents\":32}]}"
+    },
+    {
+      "scenario": "cascade",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 32,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "zero",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":125},{\"id\":\"B\",\"cents\":0}]}"
+    },
+    {
+      "scenario": "zero",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 0,\n  \"protected\": [\"B\"]\n}"
+    },
+    {
+      "scenario": "remainders",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":99},{\"id\":\"B\",\"cents\":199},{\"id\":\"C\",\"cents\":299}]}"
+    },
+    {
+      "scenario": "remainders",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 5,\n  \"protected\": []\n}"
+    },
+    {
+      "scenario": "all-protected",
+      "mode": "direct",
+      "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":99},{\"id\":\"B\",\"cents\":99}]}"
+    },
+    {
+      "scenario": "all-protected",
+      "mode": "delegate",
+      "raw": "{\n  \"header_cents\": 100,\n  \"protected\": []\n}"
+    }
+  ]
+}

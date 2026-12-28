@@ -57,6 +57,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [GaugeWindow A2A](gaugewindow-a2a/) · Manufacturing | Can the line and inspection gauge meet in the same bay for 45 minutes? | Compare three coordination strategies on 18 labeled requests and trace a proposed slot to the two A2A calendar offers that support it. |
 | [BranchReplay](branchreplay/) · Banking | What changes in a ticket router after six training labels are withdrawn? | Replay two affected slices in 24 updates, compare every checkpoint with a 144-update rebuild, and inspect the held-out ticket both models still miss. |
 | [CorridorLens RAG](corridorlens-rag/) · Healthcare | Will a step-free passage still be open when a visitor needs to use it? | Follow a lift closure minute by minute. Compare 13 of 27 correct journeys on a departure snapshot with 27 of 27 using time-aware graph retrieval and cited notices. |
+| [CentShare Eval](centshare-eval/) · Conga CPQ | Can a quote-level discount reconcile and still put the wrong cents on individual lines? | Inspect capped shares and penny ties, then compare eight local model drafts with eight tool-assisted runs using a DeepEval pricing check. |
 
 ## Inside a workflow
 

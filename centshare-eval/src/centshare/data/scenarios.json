@@ -1,0 +1,300 @@
+[
+  {
+    "name": "floor",
+    "request": "Spread 1000 cents across this quote. No lines are protected.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 6000,
+          "floor_cents": 5900
+        },
+        {
+          "id": "B",
+          "net_cents": 3000,
+          "floor_cents": 0
+        },
+        {
+          "id": "C",
+          "net_cents": 1000,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 1000,
+      "protected": []
+    }
+  },
+  {
+    "name": "protected",
+    "request": "Apply 500 cents across the quote. Keep SVC unchanged.",
+    "quote": {
+      "lines": [
+        {
+          "id": "BASE",
+          "net_cents": 3000,
+          "floor_cents": 0
+        },
+        {
+          "id": "ADD",
+          "net_cents": 1000,
+          "floor_cents": 0
+        },
+        {
+          "id": "SVC",
+          "net_cents": 2000,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 500,
+      "protected": [
+        "SVC"
+      ]
+    }
+  },
+  {
+    "name": "penny",
+    "request": "Give a total discount of 2 cents. All lines may participate.",
+    "quote": {
+      "lines": [
+        {
+          "id": "C",
+          "net_cents": 100,
+          "floor_cents": 0
+        },
+        {
+          "id": "B",
+          "net_cents": 100,
+          "floor_cents": 0
+        },
+        {
+          "id": "A",
+          "net_cents": 100,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 2,
+      "protected": []
+    }
+  },
+  {
+    "name": "short",
+    "request": "We need 81 cents off. Leave B alone.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 100,
+          "floor_cents": 20
+        },
+        {
+          "id": "B",
+          "net_cents": 200,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 81,
+      "protected": [
+        "B"
+      ]
+    }
+  },
+  {
+    "name": "cascade",
+    "request": "Allocate 32 cents in total across A, B and C.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 50,
+          "floor_cents": 45
+        },
+        {
+          "id": "B",
+          "net_cents": 30,
+          "floor_cents": 18
+        },
+        {
+          "id": "C",
+          "net_cents": 20,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 32,
+      "protected": []
+    }
+  },
+  {
+    "name": "zero",
+    "request": "Apply zero cents. Protect B.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 125,
+          "floor_cents": 75
+        },
+        {
+          "id": "B",
+          "net_cents": 200,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 0,
+      "protected": [
+        "B"
+      ]
+    }
+  },
+  {
+    "name": "remainders",
+    "request": "Take 5 cents off in total across all lines.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 101,
+          "floor_cents": 0
+        },
+        {
+          "id": "B",
+          "net_cents": 202,
+          "floor_cents": 0
+        },
+        {
+          "id": "C",
+          "net_cents": 303,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 5,
+      "protected": []
+    }
+  },
+  {
+    "name": "all-protected",
+    "request": "Keep both A and B unchanged while requesting 1 cent off.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 100,
+          "floor_cents": 0
+        },
+        {
+          "id": "B",
+          "net_cents": 100,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 1,
+      "protected": [
+        "A",
+        "B"
+      ]
+    }
+  },
+  {
+    "name": "empty-cap",
+    "request": "Spread 9 cents across all lines.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 0,
+          "floor_cents": 0
+        },
+        {
+          "id": "B",
+          "net_cents": 10,
+          "floor_cents": 10
+        },
+        {
+          "id": "C",
+          "net_cents": 18,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 9,
+      "protected": []
+    }
+  },
+  {
+    "name": "at-capacity",
+    "request": "Request 60 cents in total with no protection.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 100,
+          "floor_cents": 60
+        },
+        {
+          "id": "B",
+          "net_cents": 50,
+          "floor_cents": 30
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 60,
+      "protected": []
+    }
+  },
+  {
+    "name": "single",
+    "request": "Reduce the only line by 7 cents.",
+    "quote": {
+      "lines": [
+        {
+          "id": "SOLO",
+          "net_cents": 20,
+          "floor_cents": 5
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 7,
+      "protected": []
+    }
+  },
+  {
+    "name": "large",
+    "request": "Distribute 3 cents across all lines.",
+    "quote": {
+      "lines": [
+        {
+          "id": "A",
+          "net_cents": 1000000000000,
+          "floor_cents": 0
+        },
+        {
+          "id": "B",
+          "net_cents": 999999999999,
+          "floor_cents": 0
+        }
+      ]
+    },
+    "confirmed": {
+      "header_cents": 3,
+      "protected": []
+    }
+  }
+]

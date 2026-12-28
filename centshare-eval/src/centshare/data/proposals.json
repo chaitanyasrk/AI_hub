@@ -1,0 +1,188 @@
+[
+  {
+    "case": "valid-floor",
+    "scenario": "floor",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":100},{\"id\":\"B\",\"cents\":675},{\"id\":\"C\",\"cents\":225}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-protected",
+    "scenario": "protected",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"BASE\",\"cents\":375},{\"id\":\"SVC\",\"cents\":0},{\"id\":\"ADD\",\"cents\":125}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-penny",
+    "scenario": "penny",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"C\",\"cents\":0},{\"id\":\"A\",\"cents\":1},{\"id\":\"B\",\"cents\":1}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-short",
+    "scenario": "short",
+    "raw": "{\"status\":\"insufficient_capacity\",\"lines\":[]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-cascade",
+    "scenario": "cascade",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"C\",\"cents\":15},{\"id\":\"B\",\"cents\":12},{\"id\":\"A\",\"cents\":5}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-zero",
+    "scenario": "zero",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":0},{\"id\":\"B\",\"cents\":0}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-remainders",
+    "scenario": "remainders",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":1},{\"id\":\"B\",\"cents\":2},{\"id\":\"C\",\"cents\":2}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-all-protected",
+    "scenario": "all-protected",
+    "raw": "{\"status\":\"insufficient_capacity\",\"lines\":[]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-empty-cap",
+    "scenario": "empty-cap",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"C\",\"cents\":9},{\"id\":\"B\",\"cents\":0},{\"id\":\"A\",\"cents\":0}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-at-capacity",
+    "scenario": "at-capacity",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":40},{\"id\":\"B\",\"cents\":20}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-single",
+    "scenario": "single",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"SOLO\",\"cents\":7}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "valid-large",
+    "scenario": "large",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":2},{\"id\":\"B\",\"cents\":1}]}",
+    "expected_verified": true
+  },
+  {
+    "case": "cap-ignored",
+    "scenario": "floor",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":600},{\"id\":\"B\",\"cents\":300},{\"id\":\"C\",\"cents\":100}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "unweighted-excess",
+    "scenario": "floor",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":100},{\"id\":\"B\",\"cents\":500},{\"id\":\"C\",\"cents\":400}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "one-cent-swapped",
+    "scenario": "floor",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":100},{\"id\":\"B\",\"cents\":674},{\"id\":\"C\",\"cents\":226}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "protect-ignored",
+    "scenario": "protected",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"BASE\",\"cents\":250},{\"id\":\"ADD\",\"cents\":83},{\"id\":\"SVC\",\"cents\":167}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "tie-in-input-order",
+    "scenario": "penny",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"C\",\"cents\":1},{\"id\":\"B\",\"cents\":1},{\"id\":\"A\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "penny-lost",
+    "scenario": "penny",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":1},{\"id\":\"B\",\"cents\":0},{\"id\":\"C\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "header-discount-is-net",
+    "scenario": "single",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"SOLO\",\"cents\":13}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "partial-instead-of-refusal",
+    "scenario": "short",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":80},{\"id\":\"B\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "false-refusal",
+    "scenario": "floor",
+    "raw": "{\"status\":\"insufficient_capacity\",\"lines\":[]}",
+    "expected_verified": false
+  },
+  {
+    "case": "one-cap-only",
+    "scenario": "cascade",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":5},{\"id\":\"B\",\"cents\":16},{\"id\":\"C\",\"cents\":11}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "unknown-id",
+    "scenario": "zero",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":0},{\"id\":\"X\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "omit-zero",
+    "scenario": "protected",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"BASE\",\"cents\":375},{\"id\":\"ADD\",\"cents\":125}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "duplicate-zero",
+    "scenario": "zero",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":0},{\"id\":\"B\",\"cents\":0},{\"id\":\"B\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "floor-round",
+    "scenario": "remainders",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":0},{\"id\":\"B\",\"cents\":1},{\"id\":\"C\",\"cents\":2}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "all-pennies-last",
+    "scenario": "remainders",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":0},{\"id\":\"B\",\"cents\":1},{\"id\":\"C\",\"cents\":4}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "wrong-large-tie",
+    "scenario": "large",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"A\",\"cents\":1},{\"id\":\"B\",\"cents\":2}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "refusal-has-rows",
+    "scenario": "all-protected",
+    "raw": "{\"status\":\"insufficient_capacity\",\"lines\":[{\"id\":\"A\",\"cents\":0}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "string-cents",
+    "scenario": "single",
+    "raw": "{\"status\":\"allocated\",\"lines\":[{\"id\":\"SOLO\",\"cents\":\"7\"}]}",
+    "expected_verified": false
+  },
+  {
+    "case": "truncated",
+    "scenario": "penny",
+    "raw": "{\"status\":",
+    "expected_verified": false
+  }
+]

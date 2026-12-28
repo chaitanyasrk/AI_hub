@@ -1,0 +1,606 @@
+{
+  "labeled_proposals": 31,
+  "checks": {
+    "balanced": {
+      "correct": 20,
+      "false_accepts": 11,
+      "false_rejects": 0
+    },
+    "within_bounds": {
+      "correct": 26,
+      "false_accepts": 5,
+      "false_rejects": 0
+    },
+    "exact": {
+      "correct": 31,
+      "false_accepts": 0,
+      "false_rejects": 0
+    }
+  },
+  "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+  "modes": {
+    "direct": {
+      "runs": 8,
+      "verified": 0
+    },
+    "delegate": {
+      "runs": 8,
+      "verified": 5
+    }
+  },
+  "cases": [
+    {
+      "case": "valid-floor",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-protected",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-penny",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-short",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-cascade",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-zero",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-remainders",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-all-protected",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-empty-cap",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-at-capacity",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-single",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "valid-large",
+      "expected_verified": true,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": true,
+        "issues": [],
+        "differences": {}
+      }
+    },
+    {
+      "case": "cap-ignored",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "line_capacity",
+          "line_distribution"
+        ],
+        "differences": {
+          "A": 500,
+          "B": -375,
+          "C": -125
+        }
+      }
+    },
+    {
+      "case": "unweighted-excess",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": false,
+        "issues": [
+          "line_distribution"
+        ],
+        "differences": {
+          "B": -175,
+          "C": 175
+        }
+      }
+    },
+    {
+      "case": "one-cent-swapped",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": false,
+        "issues": [
+          "line_distribution"
+        ],
+        "differences": {
+          "B": -1,
+          "C": 1
+        }
+      }
+    },
+    {
+      "case": "protect-ignored",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "line_capacity",
+          "line_distribution"
+        ],
+        "differences": {
+          "ADD": -42,
+          "BASE": -125,
+          "SVC": 167
+        }
+      }
+    },
+    {
+      "case": "tie-in-input-order",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": false,
+        "issues": [
+          "line_distribution"
+        ],
+        "differences": {
+          "A": -1,
+          "C": 1
+        }
+      }
+    },
+    {
+      "case": "penny-lost",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "header_total",
+          "line_distribution"
+        ],
+        "differences": {
+          "B": -1
+        }
+      }
+    },
+    {
+      "case": "header-discount-is-net",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "header_total",
+          "line_distribution"
+        ],
+        "differences": {
+          "SOLO": 6
+        }
+      }
+    },
+    {
+      "case": "partial-instead-of-refusal",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "header_total",
+          "infeasible_request"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "false-refusal",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "unsupported_refusal"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "one-cap-only",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "line_capacity",
+          "line_distribution"
+        ],
+        "differences": {
+          "B": 4,
+          "C": -4
+        }
+      }
+    },
+    {
+      "case": "unknown-id",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "line_set"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "omit-zero",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "line_set"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "duplicate-zero",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "duplicate_line"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "floor-round",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "header_total",
+          "line_distribution"
+        ],
+        "differences": {
+          "A": -1,
+          "B": -1
+        }
+      }
+    },
+    {
+      "case": "all-pennies-last",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": false,
+        "issues": [
+          "line_distribution"
+        ],
+        "differences": {
+          "A": -1,
+          "B": -1,
+          "C": 2
+        }
+      }
+    },
+    {
+      "case": "wrong-large-tie",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": true,
+        "within_bounds": true,
+        "exact": false,
+        "issues": [
+          "line_distribution"
+        ],
+        "differences": {
+          "A": -1,
+          "B": 1
+        }
+      }
+    },
+    {
+      "case": "refusal-has-rows",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "unsupported_refusal"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "string-cents",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "invalid_proposal"
+        ],
+        "differences": {}
+      }
+    },
+    {
+      "case": "truncated",
+      "expected_verified": false,
+      "verdict": {
+        "balanced": false,
+        "within_bounds": false,
+        "exact": false,
+        "issues": [
+          "invalid_proposal"
+        ],
+        "differences": {}
+      }
+    }
+  ],
+  "model_observations": [
+    {
+      "scenario": "floor",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "line_capacity",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "floor",
+      "mode": "delegate",
+      "decision": "verified",
+      "intent_issue": null,
+      "issues": []
+    },
+    {
+      "scenario": "protected",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_capacity",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "protected",
+      "mode": "delegate",
+      "decision": "review",
+      "intent_issue": "instruction_mismatch",
+      "issues": [
+        "line_capacity",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "penny",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "penny",
+      "mode": "delegate",
+      "decision": "verified",
+      "intent_issue": null,
+      "issues": []
+    },
+    {
+      "scenario": "short",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "line_set",
+        "line_capacity",
+        "infeasible_request"
+      ]
+    },
+    {
+      "scenario": "short",
+      "mode": "delegate",
+      "decision": "review",
+      "intent_issue": "instruction_mismatch",
+      "issues": [
+        "line_capacity",
+        "infeasible_request"
+      ]
+    },
+    {
+      "scenario": "cascade",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_capacity",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "cascade",
+      "mode": "delegate",
+      "decision": "verified",
+      "intent_issue": null,
+      "issues": []
+    },
+    {
+      "scenario": "zero",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_capacity",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "zero",
+      "mode": "delegate",
+      "decision": "verified",
+      "intent_issue": null,
+      "issues": []
+    },
+    {
+      "scenario": "remainders",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_distribution"
+      ]
+    },
+    {
+      "scenario": "remainders",
+      "mode": "delegate",
+      "decision": "verified",
+      "intent_issue": null,
+      "issues": []
+    },
+    {
+      "scenario": "all-protected",
+      "mode": "direct",
+      "decision": "review",
+      "intent_issue": null,
+      "issues": [
+        "header_total",
+        "line_capacity",
+        "infeasible_request"
+      ]
+    },
+    {
+      "scenario": "all-protected",
+      "mode": "delegate",
+      "decision": "review",
+      "intent_issue": "instruction_mismatch",
+      "issues": [
+        "header_total",
+        "line_capacity",
+        "infeasible_request"
+      ]
+    }
+  ]
+}

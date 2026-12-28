@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 416" role="img" aria-labelledby="title desc">
+<title id="title">How a binding floor changes a 1,000-cent quote discount</title>
+<desc id="desc">Line A would receive 600 cents by weight but can take only 100. The remaining 900 cents split three to one between B and C: 675 and 225 cents.</desc>
+<rect width="960" height="416" rx="18" fill="#102832"/>
+<g font-family="system-ui,sans-serif">
+<text x="40" y="44" font-size="15" font-weight="700" text-anchor="start" fill="#8fe1c5">CENTSHARE   /   QUOTE AUDIT</text>
+<text x="38" y="96" font-size="38" font-weight="700" text-anchor="start" fill="#fff">Where do the capped 500 cents go?</text>
+<text x="41" y="133" font-size="20" font-weight="500" text-anchor="start" fill="#c3d4d9">A 1,000-cent header discount. Three lines with net weights of 6 : 3 : 1.</text>
+<text x="41" y="178" font-size="17" font-weight="580" text-anchor="start" fill="#d9e5e6">Initial proportional shares</text>
+<rect x="41.0" y="190" width="524.8" height="46" rx="5" fill="#f4c78e"/>
+<text x="304.4" y="219" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">A · 600</text>
+<rect x="567.8" y="190" width="261.4" height="46" rx="5" fill="#83d9bd"/>
+<text x="699.5" y="219" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">B · 300</text>
+<rect x="831.2" y="190" width="85.8" height="46" rx="5" fill="#a9c4e6"/>
+<text x="875.0999999999999" y="219" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">C · 100</text>
+<text x="41" y="269" font-size="17" font-weight="580" text-anchor="start" fill="#d9e5e6">Final shares after enforcing the floor</text>
+<rect x="41.0" y="281" width="85.8" height="46" rx="5" fill="#f4c78e"/>
+<text x="84.9" y="310" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">A · 100</text>
+<rect x="128.8" y="281" width="590.6" height="46" rx="5" fill="#83d9bd"/>
+<text x="425.125" y="310" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">B · 675</text>
+<rect x="721.5" y="281" width="195.6" height="46" rx="5" fill="#a9c4e6"/>
+<text x="820.225" y="310" font-size="17" font-weight="680" text-anchor="middle" fill="#122934">C · 225</text>
+<path d="M41 351H919" stroke="#45616b"/>
+<text x="41" y="384" font-size="18" font-weight="500" text-anchor="start" fill="#e2eaea">Line A has 100 cents of headroom. B and C divide the remaining 900 cents in a 3 : 1 ratio.</text>
+</g></svg>
