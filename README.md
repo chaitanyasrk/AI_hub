@@ -58,6 +58,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [BranchReplay](branchreplay/) · Banking | What changes in a ticket router after six training labels are withdrawn? | Replay two affected slices in 24 updates, compare every checkpoint with a 144-update rebuild, and inspect the held-out ticket both models still miss. |
 | [CorridorLens RAG](corridorlens-rag/) · Healthcare | Will a step-free passage still be open when a visitor needs to use it? | Follow a lift closure minute by minute. Compare 13 of 27 correct journeys on a departure snapshot with 27 of 27 using time-aware graph retrieval and cited notices. |
 | [CentShare Eval](centshare-eval/) · Conga CPQ | Can a quote-level discount reconcile and still put the wrong cents on individual lines? | Inspect capped shares and penny ties, then compare eight local model drafts with eight tool-assisted runs using a DeepEval pricing check. |
+| [LotHoldout](lotholdout/) · Manufacturing | How well can a defect classifier score a lot it has never seen? | Replay 16 lots at a fixed inspection cutoff. Trace the jump from 8 to 16 correct when late labels and sibling readings enter training. |
 
 ## Inside a workflow
 

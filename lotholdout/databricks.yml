@@ -1,0 +1,27 @@
+bundle:
+  name: lotholdout
+  databricks_cli_version: '1.31.0'
+
+resources:
+  jobs:
+    evaluate_lots:
+      name: LotHoldout defect prediction benchmark
+      max_concurrent_runs: 1
+      timeout_seconds: 900
+      tasks:
+        - task_key: compare_training_sets
+          environment_key: python312
+          python_wheel_task:
+            package_name: lotholdout
+            entry_point: lotholdout
+      environments:
+        - environment_key: python312
+          spec:
+            environment_version: '4'
+            dependencies:
+              - ./dist/lotholdout-0.1.0-py3-none-any.whl
+
+targets:
+  sandbox:
+    default: true
+    mode: development

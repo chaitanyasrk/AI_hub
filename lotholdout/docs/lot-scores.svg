@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="278" viewBox="0 0 880 278" role="img" aria-labelledby="title desc">
+  <title id="title">LotHoldout accuracy on the same 16 new lots</title>
+  <desc id="desc">Only inspections available at the cutoff: eight correct. Including late labels: twelve. Adding sibling readings from the test lots: sixteen.</desc>
+  <rect width="880" height="278" rx="16" fill="#102e35"/>
+  <g font-family="system-ui,sans-serif" fill="#f5faf6">
+    <text x="34" y="47" font-size="25" font-weight="650">How much does the training clock matter?</text>
+    <text x="35" y="75" fill="#bed6d4" font-size="15">First-frame defect predictions · 16 synthetic lots · same classifier in every row</text>
+    <g font-size="16">
+      <text x="35" y="125">Available at cutoff</text>
+      <text x="35" y="168">Include late labels</text>
+      <text x="35" y="211">Also include sibling frames</text>
+    </g>
+    <g fill="#29464d">
+      <rect x="288" y="107" width="416" height="22" rx="4"/>
+      <rect x="288" y="150" width="416" height="22" rx="4"/>
+      <rect x="288" y="193" width="416" height="22" rx="4"/>
+    </g>
+    <rect x="288" y="107" width="208" height="22" rx="4" fill="#80d8ba"/>
+    <rect x="288" y="150" width="312" height="22" rx="4" fill="#f1ca80"/>
+    <rect x="288" y="193" width="416" height="22" rx="4" fill="#f1ca80"/>
+    <g x="725" font-size="17" font-weight="650">
+      <text x="728" y="125">8 / 16</text>
+      <text x="728" y="168">12 / 16</text>
+      <text x="728" y="211">16 / 16</text>
+    </g>
+    <text x="35" y="251" font-size="14" fill="#bed6d4">Green uses evidence available at prediction time. Amber shows the two leakage controls.</text>
+  </g>
+</svg>
