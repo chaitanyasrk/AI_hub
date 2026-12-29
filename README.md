@@ -6,7 +6,7 @@ A collection of runnable Python projects that use LangGraph and LangChain to ans
 
 ## Try an example in your browser
 
-**[AI system design interview · Can you stop a RAG data leak?](https://huggingface.co/spaces/chaitanyasrk/ai-system-design-interview)** Take a 12-minute forward deployed engineer mock interview. Pick two questions, design a fix and respond to a surprise. [Free offline case and scoring guide](ai-system-design-interview/)
+**[AI system design interview · Can you stop a RAG data leak?](https://huggingface.co/spaces/chaitanyasrk/ai-system-design-interview)** Try one case free. Pick two questions, design a fix and size a permissions service. [Scoring guide and worked follow-up](ai-system-design-interview/#a-harder-follow-up)
 
 **[Can two reports agree and still be wrong?](https://huggingface.co/spaces/chaitanyasrk/csv-reconcile)** In CSV Reconcile, both totals are ₹5,148.50. Find the two refund errors that cancel each other out. Try three fictional examples or [download the offline demo](csv-reconcile/). Personal, non-commercial use only.
 
@@ -24,6 +24,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 
 | What do you want to test? | Paid download (USD) |
 | --- | --- |
+| Defend an AI design when a production incident changes the facts | [Six AI System Design Decision Drills · $7](https://payhip.com/b/JVxrZ?utm_source=github&utm_medium=readme&utm_campaign=decision_drills&utm_content=hub) |
 | Review a CPQ engineering change | [CPQ Engineering Copilot · $79](https://payhip.com/b/LaMy8?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
 | Investigate a slow pricing cart | [CPQ Cart Performance Lab · $49](https://payhip.com/b/dR9ge?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
 | Compare two n8n agent runs across 20 cases | [Agent Checks for n8n · $19](https://payhip.com/b/JLZ6T?utm_source=github&utm_medium=readme&utm_campaign=practice_kits) |
