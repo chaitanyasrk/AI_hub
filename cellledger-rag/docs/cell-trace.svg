@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-labelledby="title desc">
+  <title id="title">Following the headers to ArchiveRouting cell E5</title>
+  <desc id="desc">Two branches are named Central. Both statement copies and cheque images use a counter. For Lakeview Central cheque images at the counter, the worksheet intersection is E5, Cedar desk.</desc>
+  <rect width="900" height="290" rx="14" fill="#102d3c"/>
+  <g font-family="system-ui,sans-serif" fill="#f3f7f8">
+    <text x="29" y="43" font-size="25" font-weight="650">One counter request, four candidate cells</text>
+    <text x="30" y="74" font-size="16" fill="#c5d9dd">ArchiveRouting worksheet · selected rows and columns</text>
+    <rect x="28" y="94" width="844" height="145" rx="8" fill="#1c3b4b"/>
+    <path d="M28 144H872 M28 190H872 M200 94V239 M380 94V239 M617 94V239" stroke="#486370" fill="none"/>
+    <g font-size="15" font-weight="600">
+      <text x="43" y="125">District</text><text x="216" y="125">Branch</text>
+      <text x="396" y="117">Statement copies</text><text x="396" y="136" font-weight="400">Counter · column C</text>
+      <text x="632" y="117">Cheque images</text><text x="632" y="136" font-weight="400">Counter · column E</text>
+    </g>
+    <g font-size="17">
+      <text x="43" y="175">Northbank</text><text x="216" y="175">Central</text><text x="396" y="175">C3 · Cedar desk</text><text x="632" y="175">E3 · Maple desk</text>
+      <text x="43" y="221">Lakeview</text><text x="216" y="221">Central</text><text x="396" y="221">C5 · Iris desk</text>
+      <rect x="621" y="194" width="247" height="40" rx="5" fill="#a0ead1"/>
+      <text x="632" y="221" fill="#103f3e" font-weight="700">E5 · Cedar desk</text>
+    </g>
+    <text x="30" y="268" font-size="15" fill="#c5d9dd">E5 cites the district at A5, branch at B5, record type at E1 and intake channel at E2.</text>
+  </g>
+</svg>

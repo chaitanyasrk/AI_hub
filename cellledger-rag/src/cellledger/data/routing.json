@@ -1,0 +1,19 @@
+{
+  "sheet": "ArchiveRouting",
+  "cells": [
+    [null, null, "Statement copies", null, "Cheque images", null, "Deposit slips", null],
+    ["District", "Branch", "Counter", "Post", "Counter", "Archive desk", "Post", "Imaging desk"],
+    ["Northbank", "Central",  "Cedar desk", "Ash desk",   "Maple desk", "Iris desk",  "Willow desk", null],
+    [null,        "Millside", "Hazel desk", "Cedar desk", "Fern desk",  "Holly desk", "Iris desk",   "Rowan desk"],
+    ["Lakeview",  "Central",  "Iris desk",  "Birch desk", "Cedar desk", "Elm desk",   "Fern desk",   "Willow desk"],
+    [null,        "Orchard",  "Maple desk", null,         "Holly desk", "Fern desk",  "Rowan desk",  "Iris desk"]
+  ],
+  "row_spans": [[3,4], [5,6]],
+  "column_spans": [[3,4], [5,6], [7,8]],
+  "aliases": {
+    "district": {"Lakeview": ["lake view"], "Northbank": ["north bank"]},
+    "branch": {"Millside": ["mill side"]},
+    "record": {"Statement copies": ["statement", "statements", "account statement"], "Cheque images": ["cheque", "check image", "check images"], "Deposit slips": ["deposit slip", "pay in slip", "pay in slips"]},
+    "channel": {"Counter": ["walk in", "in person"], "Post": ["mail", "postal", "mailed"], "Archive desk": ["archive window"], "Imaging desk": ["imaging window"]}
+  }
+}
