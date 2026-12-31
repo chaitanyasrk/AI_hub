@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="278" viewBox="0 0 900 278" role="img" aria-labelledby="title desc">
+  <title id="title">Two simultaneous welcome requests with one bilingual guide</title>
+  <desc id="desc">First-come assignment gives Alder the Spanish kiosk request and leaves Portuguese video waiting. Planning both together gives Birch the kiosk and reserves Alder for video. Removing Birch leaves just one eligible guide for both requests.</desc>
+  <rect width="900" height="278" rx="15" fill="#142f3d"/>
+  <g font-family="system-ui,sans-serif" fill="#f0f5ef">
+    <text x="30" y="43" font-size="25" font-weight="650">Who can take the video welcome?</text>
+    <text x="31" y="71" font-size="15" fill="#bcd2da">Two requests from the same clinic shift</text>
+    <rect x="28" y="93" width="844" height="124" rx="6" fill="#1d4051"/>
+    <path d="M28 134H872 M28 174H872 M327 93V217 M591 93V217" fill="none" stroke="#50707d"/>
+    <g font-size="16" font-weight="650" fill="#bfe4d4">
+      <text x="43" y="119">Request</text><text x="343" y="119">First come</text><text x="607" y="119">Whole shift</text>
+    </g>
+    <g font-size="17">
+      <text x="43" y="160">Spanish · kiosk at desk</text><text x="343" y="160">Alder</text><text x="607" y="160">Birch</text>
+      <text x="43" y="201">Portuguese · video</text><text x="343" y="201" fill="#ffcf92">Waiting</text><text x="607" y="201" fill="#a9edd2">Alder</text>
+    </g>
+    <text x="30" y="252" font-size="16" fill="#d6e4e7">With Birch absent, both requests need Alder during the same time block.</text>
+  </g>
+</svg>

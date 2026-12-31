@@ -61,6 +61,7 @@ Try the free examples above first. For more practice, we sell these optional dow
 | [CentShare Eval](centshare-eval/) · Conga CPQ | Can a quote-level discount reconcile and still put the wrong cents on individual lines? | Inspect capped shares and penny ties, then compare eight local model drafts with eight tool-assisted runs using a DeepEval pricing check. |
 | [LotHoldout](lotholdout/) · Manufacturing | How well can a defect classifier score a lot it has never seen? | Replay 16 lots at a fixed inspection cutoff. Trace the jump from 8 to 16 correct when late labels and sibling readings enter training. |
 | [CellLedger RAG](cellledger-rag/) · Banking | Which archive desk does a branch worksheet specify when multiple rows and columns share a heading? | Replay 32 requests and trace each answer to a physical cell and its four header anchors. |
+| [WelcomeRoster MCP](welcomeroster-mcp/) · Healthcare | Can a clinic cover every simultaneous visitor request with its available language guides? | Compare first-come and whole-shift assignment on 32 rosters, then inspect which requests share too few eligible guides. |
 
 ## Inside a workflow
 

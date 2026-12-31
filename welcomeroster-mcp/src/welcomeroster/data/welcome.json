@@ -1,0 +1,16 @@
+{
+  "requests": [
+    {"id":"arrival","language":"es","channel":"desk","topic":"arrival kiosk orientation"},
+    {"id":"video","language":"pt","channel":"video","topic":"remote visitor welcome"},
+    {"id":"map","language":"en","channel":"desk","topic":"campus map directions"},
+    {"id":"phone","language":"hi","channel":"phone","topic":"building entrance directions"},
+    {"id":"badges","language":"kn","channel":"desk","topic":"visitor badge collection"}
+  ],
+  "guides": [
+    {"id":"alder","offers":[{"language":"es","channel":"desk"},{"language":"pt","channel":"video"}],"experience":"arrival kiosk orientation"},
+    {"id":"birch","offers":[{"language":"es","channel":"desk"}],"experience":"reception and visitor badges"},
+    {"id":"cedar","offers":[{"language":"en","channel":"desk"},{"language":"hi","channel":"phone"}],"experience":"campus map directions"},
+    {"id":"elm","offers":[{"language":"en","channel":"desk"}],"experience":"reception and parking"},
+    {"id":"ivy","offers":[{"language":"kn","channel":"desk"}],"experience":"visitor badge collection"}
+  ]
+}
