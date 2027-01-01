@@ -1,0 +1,28 @@
+bundle:
+  name: cartcoalition
+  databricks_cli_version: '1.31.0'
+
+resources:
+  jobs:
+    evaluate_quotes:
+      name: CartCoalition quote attribution benchmark
+      max_concurrent_runs: 1
+      timeout_seconds: 900
+      tasks:
+        - task_key: compare_replays
+          environment_key: python312
+          python_wheel_task:
+            package_name: cartcoalition
+            entry_point: cartcoalition
+            parameters: [bench]
+      environments:
+        - environment_key: python312
+          spec:
+            environment_version: '4'
+            dependencies:
+              - ./dist/cartcoalition-0.1.0-py3-none-any.whl
+
+targets:
+  sandbox:
+    default: true
+    mode: development

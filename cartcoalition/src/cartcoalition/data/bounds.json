@@ -1,0 +1,47 @@
+[
+  {
+    "active": [
+      "volume"
+    ],
+    "lower_cents": 94000,
+    "upper_cents": 99500
+  },
+  {
+    "active": [
+      "term"
+    ],
+    "lower_cents": 90000,
+    "upper_cents": 97000
+  },
+  {
+    "active": [
+      "volume",
+      "term"
+    ],
+    "lower_cents": 83000,
+    "upper_cents": 93000
+  },
+  {
+    "active": [
+      "channel"
+    ],
+    "lower_cents": 96500,
+    "upper_cents": 100000
+  },
+  {
+    "active": [
+      "volume",
+      "channel"
+    ],
+    "lower_cents": 94500,
+    "upper_cents": 98500
+  },
+  {
+    "active": [
+      "term",
+      "channel"
+    ],
+    "lower_cents": 92500,
+    "upper_cents": 94000
+  }
+]

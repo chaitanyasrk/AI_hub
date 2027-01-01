@@ -1,0 +1,68 @@
+{
+  "factors": [
+    "volume",
+    "term",
+    "channel"
+  ],
+  "scenarios": [
+    {
+      "active": [],
+      "receipt": "SBX-101",
+      "net_cents": 100000
+    },
+    {
+      "active": [
+        "volume"
+      ],
+      "receipt": "SBX-102",
+      "net_cents": 96000
+    },
+    {
+      "active": [
+        "term"
+      ],
+      "receipt": "SBX-103",
+      "net_cents": 95000
+    },
+    {
+      "active": [
+        "volume",
+        "term"
+      ],
+      "lower_cents": 83000,
+      "upper_cents": 93000
+    },
+    {
+      "active": [
+        "channel"
+      ],
+      "receipt": "SBX-105",
+      "net_cents": 98000
+    },
+    {
+      "active": [
+        "volume",
+        "channel"
+      ],
+      "lower_cents": 94500,
+      "upper_cents": 98500
+    },
+    {
+      "active": [
+        "term",
+        "channel"
+      ],
+      "receipt": "SBX-107",
+      "net_cents": 93000
+    },
+    {
+      "active": [
+        "volume",
+        "term",
+        "channel"
+      ],
+      "receipt": "SBX-108",
+      "net_cents": 89000
+    }
+  ]
+}

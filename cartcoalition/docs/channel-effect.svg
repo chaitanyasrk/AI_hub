@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="306" viewBox="0 0 900 306" role="img" aria-labelledby="title desc">
+  <title id="title">How a twenty-dollar channel discount contributes a five-dollar increase</title>
+  <desc id="desc">Activating channel changes the quote by minus 20 dollars on its own, plus 10 after volume, minus 20 after term, and plus 40 after both. Across six switch orders their weighted mean is plus 5 dollars.</desc>
+  <rect width="900" height="306" rx="16" fill="#142d3c"/>
+  <g font-family="system-ui,sans-serif" fill="#f2f5f4">
+    <text x="30" y="43" font-size="25" font-weight="650">What changes when channel is switched on?</text>
+    <text x="31" y="72" font-size="16" fill="#c8dce0">Same quote and quantity · four receipt comparisons · six possible switch orders</text>
+    <rect x="27" y="92" width="846" height="153" rx="8" fill="#203f50"/>
+    <path d="M27 131H873 M27 168H873 M27 205H873 M442 92V245 M663 92V245" stroke="#4d6877" fill="none"/>
+    <g font-size="17">
+      <text x="43" y="118">No other program active</text><text x="462" y="118" fill="#a0e4d3">−$20</text><text x="686" y="118">2 of 6 orders</text>
+      <text x="43" y="156">Volume already active</text><text x="462" y="156" fill="#ffd395">+$10</text><text x="686" y="156">1 of 6 orders</text>
+      <text x="43" y="193">Term already active</text><text x="462" y="193" fill="#a0e4d3">−$20</text><text x="686" y="193">1 of 6 orders</text>
+      <text x="43" y="231">Volume and term already active</text><text x="462" y="231" fill="#ffd395">+$40</text><text x="686" y="231">2 of 6 orders</text>
+    </g>
+    <text x="30" y="281" font-size="20" fill="#ffdda7" font-weight="650">Average channel contribution across the six orders: +$5</text>
+  </g>
+</svg>
