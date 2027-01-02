@@ -1,0 +1,301 @@
+[
+  {
+    "id": "PK17-corner-1",
+    "query": {
+      "lot": "PK17",
+      "attribute": "corner",
+      "question": "Which corner sleeve does the pallet closeout handoff record?"
+    },
+    "status": "conflict",
+    "value": null,
+    "captures": [
+      "CAM-17",
+      "DOCK-17"
+    ]
+  },
+  {
+    "id": "PK17-corner-2",
+    "query": {
+      "lot": "PK17",
+      "attribute": "corner",
+      "question": "What did the unloading inspection find under the straps?"
+    },
+    "status": "conflict",
+    "value": null,
+    "captures": [
+      "CAM-17",
+      "DOCK-17"
+    ]
+  },
+  {
+    "id": "PK18-corner-1",
+    "query": {
+      "lot": "PK18",
+      "attribute": "corner",
+      "question": "Which corner sleeve does the pallet closeout handoff record?"
+    },
+    "status": "single_source",
+    "value": "blue",
+    "captures": [
+      "CAM-18"
+    ]
+  },
+  {
+    "id": "PK18-corner-2",
+    "query": {
+      "lot": "PK18",
+      "attribute": "corner",
+      "question": "Which color appears at the vertices?"
+    },
+    "status": "single_source",
+    "value": "blue",
+    "captures": [
+      "CAM-18"
+    ]
+  },
+  {
+    "id": "PK19-insert-1",
+    "query": {
+      "lot": "PK19",
+      "attribute": "insert",
+      "question": "Which insert did the final pack summary list?"
+    },
+    "status": "corroborated",
+    "value": "folded",
+    "captures": [
+      "SCAN-19",
+      "OPEN-19"
+    ]
+  },
+  {
+    "id": "PK19-insert-2",
+    "query": {
+      "lot": "PK19",
+      "attribute": "insert",
+      "question": "What did the receiving carton and assembly bench show?"
+    },
+    "status": "corroborated",
+    "value": "folded",
+    "captures": [
+      "SCAN-19",
+      "OPEN-19"
+    ]
+  },
+  {
+    "id": "PK20-wrap-1",
+    "query": {
+      "lot": "PK20",
+      "attribute": "wrap",
+      "question": "Which stretch wrap is on the pallet closeout handoff?"
+    },
+    "status": "open_lineage",
+    "value": null,
+    "captures": []
+  },
+  {
+    "id": "PK20-wrap-2",
+    "query": {
+      "lot": "PK20",
+      "attribute": "wrap",
+      "question": "What was the clear wrapping evidence?"
+    },
+    "status": "open_lineage",
+    "value": null,
+    "captures": []
+  },
+  {
+    "id": "PK21-insert-1",
+    "query": {
+      "lot": "PK21",
+      "attribute": "insert",
+      "question": "Which insert is in the carton paperwork summary?"
+    },
+    "status": "corroborated",
+    "value": "flat",
+    "captures": [
+      "CAM-21",
+      "RECV-21"
+    ]
+  },
+  {
+    "id": "PK21-insert-2",
+    "query": {
+      "lot": "PK21",
+      "attribute": "insert",
+      "question": "What does the photo of the instruction card show?"
+    },
+    "status": "corroborated",
+    "value": "flat",
+    "captures": [
+      "CAM-21",
+      "RECV-21"
+    ]
+  },
+  {
+    "id": "PK22-wrap-1",
+    "query": {
+      "lot": "PK22",
+      "attribute": "wrap",
+      "question": "Which stretch wrap appears in the closeout photo?"
+    },
+    "status": "single_source",
+    "value": "opaque",
+    "captures": [
+      "CAM-22"
+    ]
+  },
+  {
+    "id": "PK22-wrap-2",
+    "query": {
+      "lot": "PK22",
+      "attribute": "wrap",
+      "question": "What did the second crop show?"
+    },
+    "status": "single_source",
+    "value": "opaque",
+    "captures": [
+      "CAM-22"
+    ]
+  },
+  {
+    "id": "PK23-wrap-1",
+    "query": {
+      "lot": "PK23",
+      "attribute": "wrap",
+      "question": "Which wrap does the sealing bench report?"
+    },
+    "status": "conflict",
+    "value": null,
+    "captures": [
+      "CHECK-23"
+    ]
+  },
+  {
+    "id": "PK23-wrap-2",
+    "query": {
+      "lot": "PK23",
+      "attribute": "wrap",
+      "question": "What color appeared in the re-export?"
+    },
+    "status": "conflict",
+    "value": null,
+    "captures": [
+      "CHECK-23"
+    ]
+  },
+  {
+    "id": "PK24-corner-1",
+    "query": {
+      "lot": "PK24",
+      "attribute": "corner",
+      "question": "Which corner does the pallet review memo report?"
+    },
+    "status": "open_lineage",
+    "value": null,
+    "captures": [
+      "CAM-24",
+      "DOCK-24"
+    ]
+  },
+  {
+    "id": "PK24-corner-2",
+    "query": {
+      "lot": "PK24",
+      "attribute": "corner",
+      "question": "What colors did the line camera and dock observer see?"
+    },
+    "status": "open_lineage",
+    "value": null,
+    "captures": [
+      "CAM-24",
+      "DOCK-24"
+    ]
+  },
+  {
+    "id": "PK17-wrap-1",
+    "query": {
+      "lot": "PK17",
+      "attribute": "wrap",
+      "question": "What film is on the wrapped pallet?"
+    },
+    "status": "single_source",
+    "value": "amber",
+    "captures": [
+      "WRAP-17"
+    ]
+  },
+  {
+    "id": "PK17-wrap-2",
+    "query": {
+      "lot": "PK17",
+      "attribute": "wrap",
+      "question": "Which wrap was seen on PK17?"
+    },
+    "status": "single_source",
+    "value": "amber",
+    "captures": [
+      "WRAP-17"
+    ]
+  },
+  {
+    "id": "PK25-corner-1",
+    "query": {
+      "lot": "PK25",
+      "attribute": "corner",
+      "question": "Which corner sleeve does the pallet closeout handoff record?"
+    },
+    "status": "single_source",
+    "value": "kraft",
+    "captures": [
+      "EDGE-25"
+    ]
+  },
+  {
+    "id": "PK25-corner-2",
+    "query": {
+      "lot": "PK25",
+      "attribute": "corner",
+      "question": "What did the hand count record?"
+    },
+    "status": "single_source",
+    "value": "kraft",
+    "captures": [
+      "EDGE-25"
+    ]
+  },
+  {
+    "id": "PK26-wrap-1",
+    "query": {
+      "lot": "PK26",
+      "attribute": "wrap",
+      "question": "Which film did receiving record?"
+    },
+    "status": "open_lineage",
+    "value": null,
+    "captures": [
+      "DOCK-26"
+    ]
+  },
+  {
+    "id": "PK17-insert-1",
+    "query": {
+      "lot": "PK17",
+      "attribute": "insert",
+      "question": "Which original packaging records are available?"
+    },
+    "status": "no_evidence",
+    "value": null,
+    "captures": []
+  },
+  {
+    "id": "NO-LOT-corner-1",
+    "query": {
+      "lot": "NO-LOT",
+      "attribute": "corner",
+      "question": "Which original packaging records are available?"
+    },
+    "status": "no_evidence",
+    "value": null,
+    "captures": []
+  }
+]

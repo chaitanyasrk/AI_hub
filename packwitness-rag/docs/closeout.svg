@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="295" viewBox="0 0 900 295" role="img" aria-labelledby="title desc">
+  <title id="title">Three closeout notes trace to one photo</title>
+  <desc id="desc">The three highest-ranked notes about lot PK17 all repeat the loading photo's claim that the corner sleeve is kraft. A separate receiving inspection says blue. Checking both original records yields a conflict.</desc>
+  <rect width="900" height="295" rx="15" fill="#162c3a"/>
+  <g font-family="system-ui,sans-serif" fill="#f1f7f7">
+    <text x="29" y="43" font-size="25" font-weight="650">Lot PK17 · Which corner sleeve was recorded?</text>
+    <text x="30" y="72" font-size="16" fill="#c4d9dd">Three high-ranking handoff notes repeat a single loading observation.</text>
+    <rect x="27" y="91" width="846" height="134" rx="8" fill="#213f50"/>
+    <path d="M28 134H872 M28 178H872 M305 91V225 M679 91V225" stroke="#526e7a" fill="none"/>
+    <g font-size="15" font-weight="650" fill="#c8dfdf">
+      <text x="43" y="118">Records examined</text><text x="322" y="118">Evidence behind the claim</text><text x="698" y="118">Reported value</text>
+    </g>
+    <g font-size="17">
+      <text x="43" y="161">Three closeout notes</text><text x="322" y="161">CAM-17 · one loading photo</text><text x="698" y="161" fill="#ffdb9c">Kraft</text>
+      <text x="43" y="207">Receiving inspection</text><text x="322" y="207">DOCK-17 · separate observation</text><text x="698" y="207" fill="#a6d5fb">Blue</text>
+    </g>
+    <text x="30" y="264" font-size="19" fill="#f9e3b7" font-weight="650">Register verdict · conflicting observations</text>
+  </g>
+</svg>

@@ -1,0 +1,329 @@
+{
+  "entries": [
+    {
+      "kind": "observation",
+      "id": "O17-L",
+      "lot": "PK17",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "Brown kraft protectors appear at the four vertices in the loading image.",
+      "capture": "CAM-17"
+    },
+    {
+      "kind": "observation",
+      "id": "O17-R",
+      "lot": "PK17",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Unloading inspection: blue cardboard angle pieces visible underneath the straps.",
+      "capture": "DOCK-17"
+    },
+    {
+      "kind": "copy",
+      "id": "N17-A",
+      "lot": "PK17",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "Pallet closeout handoff record: kraft corner sleeve.",
+      "parents": [
+        "O17-L"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N17-B",
+      "lot": "PK17",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "Pallet closeout handoff record confirms kraft corner sleeve.",
+      "parents": [
+        "N17-A"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N17-C",
+      "lot": "PK17",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "Which corner sleeve? Pallet closeout handoff record says kraft.",
+      "parents": [
+        "N17-B"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O18",
+      "lot": "PK18",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Loading image shows blue edge protectors at all four vertices.",
+      "capture": "CAM-18"
+    },
+    {
+      "kind": "copy",
+      "id": "N18-A",
+      "lot": "PK18",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Pallet closeout handoff record: blue corner sleeve.",
+      "parents": [
+        "O18"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N18-B",
+      "lot": "PK18",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Blue corner sleeve in the pallet closeout handoff record.",
+      "parents": [
+        "N18-A"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N18-C",
+      "lot": "PK18",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Pallet closeout handoff record repeats the blue corner sleeve.",
+      "parents": [
+        "O18",
+        "N18-A"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O19-A",
+      "lot": "PK19",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "Assembly bench scan shows the leaflet folded in half.",
+      "capture": "SCAN-19"
+    },
+    {
+      "kind": "observation",
+      "id": "O19-B",
+      "lot": "PK19",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "A receiving carton was opened; its paper insert has a center crease.",
+      "capture": "OPEN-19"
+    },
+    {
+      "kind": "copy",
+      "id": "N19",
+      "lot": "PK19",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "Final pack summary lists the folded insert after reviewing both inspections.",
+      "parents": [
+        "O19-A",
+        "O19-B"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N20-A",
+      "lot": "PK20",
+      "attribute": "wrap",
+      "value": "clear",
+      "text": "Pallet closeout record lists clear stretch wrap.",
+      "parents": [
+        "LOST-20"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N20-B",
+      "lot": "PK20",
+      "attribute": "wrap",
+      "value": "clear",
+      "text": "Clear stretch wrap appears in the pallet closeout handoff.",
+      "parents": [
+        "N20-A"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N20-C",
+      "lot": "PK20",
+      "attribute": "wrap",
+      "value": "clear",
+      "text": "The consolidated pallet closeout handoff repeats clear stretch wrap.",
+      "parents": [
+        "N20-A",
+        "N20-B"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O21-A",
+      "lot": "PK21",
+      "attribute": "insert",
+      "value": "flat",
+      "text": "Loading photo: one flat instruction card on top.",
+      "capture": "CAM-21"
+    },
+    {
+      "kind": "observation",
+      "id": "O21-B",
+      "lot": "PK21",
+      "attribute": "insert",
+      "value": "flat",
+      "text": "Receiving sample contains an unfolded rigid card.",
+      "capture": "RECV-21"
+    },
+    {
+      "kind": "copy",
+      "id": "N21-A",
+      "lot": "PK21",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "Carton paperwork summary: folded insert.",
+      "parents": [
+        "O21-A"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N21-B",
+      "lot": "PK21",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "Carton paperwork summary confirms folded insert.",
+      "parents": [
+        "N21-A"
+      ]
+    },
+    {
+      "kind": "copy",
+      "id": "N21-C",
+      "lot": "PK21",
+      "attribute": "insert",
+      "value": "folded",
+      "text": "Folded insert in the carton paperwork summary.",
+      "parents": [
+        "N21-B"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O22-A",
+      "lot": "PK22",
+      "attribute": "wrap",
+      "value": "opaque",
+      "text": "Opaque stretch wrap on the pallet closeout photo.",
+      "capture": "CAM-22"
+    },
+    {
+      "kind": "observation",
+      "id": "O22-B",
+      "lot": "PK22",
+      "attribute": "wrap",
+      "value": "opaque",
+      "text": "Second crop of the pallet closeout photo shows opaque stretch wrap.",
+      "capture": "CAM-22"
+    },
+    {
+      "kind": "observation",
+      "id": "O23-A",
+      "lot": "PK23",
+      "attribute": "wrap",
+      "value": "clear",
+      "text": "Sealing bench saw clear wrap.",
+      "capture": "CHECK-23"
+    },
+    {
+      "kind": "observation",
+      "id": "O23-B",
+      "lot": "PK23",
+      "attribute": "wrap",
+      "value": "amber",
+      "text": "Re-export of this record describes amber wrap.",
+      "capture": "CHECK-23"
+    },
+    {
+      "kind": "observation",
+      "id": "O24-A",
+      "lot": "PK24",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "Line camera records kraft corners.",
+      "capture": "CAM-24"
+    },
+    {
+      "kind": "observation",
+      "id": "O24-B",
+      "lot": "PK24",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "A dock observer noted kraft angle strips.",
+      "capture": "DOCK-24"
+    },
+    {
+      "kind": "copy",
+      "id": "N24",
+      "lot": "PK24",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "The pallet review memo reports kraft corners and cites a missing attachment.",
+      "parents": [
+        "O24-A",
+        "UNSENT-24"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O17-W",
+      "lot": "PK17",
+      "attribute": "wrap",
+      "value": "amber",
+      "text": "Amber film on a wrapped pallet at closeout.",
+      "capture": "WRAP-17"
+    },
+    {
+      "kind": "observation",
+      "id": "O25",
+      "lot": "PK25",
+      "attribute": "corner",
+      "value": "kraft",
+      "text": "A hand count found kraft corners on the outgoing pallet.",
+      "capture": "EDGE-25"
+    },
+    {
+      "kind": "copy",
+      "id": "N25",
+      "lot": "PK25",
+      "attribute": "corner",
+      "value": "blue",
+      "text": "Blue corner sleeve in the pallet closeout handoff.",
+      "parents": [
+        "O25"
+      ]
+    },
+    {
+      "kind": "observation",
+      "id": "O26",
+      "lot": "PK26",
+      "attribute": "wrap",
+      "value": "opaque",
+      "text": "Receiving check found opaque film.",
+      "capture": "DOCK-26"
+    },
+    {
+      "kind": "copy",
+      "id": "N26",
+      "lot": "PK26",
+      "attribute": "wrap",
+      "value": "opaque",
+      "text": "Receiving check notes opaque film but refers to another form.",
+      "parents": [
+        "O26",
+        "EXT-26"
+      ]
+    }
+  ]
+}
